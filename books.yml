@@ -40,8 +40,8 @@ books:
     edition: Version 1.00（2018）
     publisher: Arpaci-Dusseau Books
     category: systems
-    pages: https://juanniaoxx.github.io/OSTEP_Chinese/
-    repo: https://github.com/juanniaoxx/OSTEP_Chinese
+    pages: https://juanniaoxx-books.github.io/OSTEP_Chinese/
+    repo: https://github.com/juanniaoxx-books/OSTEP_Chinese
     stats:
       chapters: 40
       sections: 314
@@ -78,8 +78,8 @@ books:
     edition: 第三版
     publisher: Addison-Wesley, 2013
     category: systems
-    pages: https://juanniaoxx.github.io/APUN-Chinese/
-    repo: https://github.com/juanniaoxx/APUN-Chinese
+    pages: https://juanniaoxx-books.github.io/APUN-Chinese/
+    repo: https://github.com/juanniaoxx-books/APUN-Chinese
     stats:
       chapters: 21
       sections: 258
@@ -113,8 +113,8 @@ books:
     edition: 第 1 版
     publisher: No Starch Press, 2010
     category: systems
-    pages: https://juanniaoxx.github.io/Linux-UNIX-/
-    repo: https://github.com/juanniaoxx/Linux-UNIX-
+    pages: https://juanniaoxx-books.github.io/Linux-UNIX-/
+    repo: https://github.com/juanniaoxx-books/Linux-UNIX-
     stats:
       chapters: 64
       sections: 532
@@ -155,8 +155,8 @@ books:
     edition: 第 5 版
     publisher: Addison-Wesley, 2013
     category: cpp
-    pages: https://juanniaoxx.github.io/C-Primer_Chinese/
-    repo: https://github.com/juanniaoxx/C-Primer_Chinese
+    pages: https://juanniaoxx-books.github.io/C-Primer_Chinese/
+    repo: https://github.com/juanniaoxx-books/C-Primer_Chinese
     stats:
       chapters: 19
       sections: 116
@@ -193,8 +193,8 @@ books:
     edition: 卷一第 3 版 · 卷二第 1 版
     publisher: Addison-Wesley / O'Reilly
     category: cpp
-    pages: https://juanniaoxx.github.io/Effective-morden-C-Chinese-Version/
-    repo: https://github.com/juanniaoxx/Effective-morden-C-Chinese-Version
+    pages: https://juanniaoxx-books.github.io/Effective-morden-C-Chinese-Version/
+    repo: https://github.com/juanniaoxx-books/Effective-morden-C-Chinese-Version
     stats:
       chapters: 17
       items: 97
@@ -232,8 +232,8 @@ books:
     edition: 第 2 版（2017）
     publisher: Addison-Wesley
     category: cpp
-    pages: https://juanniaoxx.github.io/Cpp_Templates-Chinese-Version/
-    repo: https://github.com/juanniaoxx/Cpp_Templates-Chinese-Version
+    pages: https://juanniaoxx-books.github.io/Cpp_Templates-Chinese-Version/
+    repo: https://github.com/juanniaoxx-books/Cpp_Templates-Chinese-Version
     stats:
       chapters: 28
       appendices: 5
@@ -271,8 +271,8 @@ books:
     edition: 第一版
     publisher: Manning Publications, 2012
     category: cpp
-    pages: https://juanniaoxx.github.io/C-Concurrency-in-Action-Chinese-Version/
-    repo: https://github.com/juanniaoxx/C-Concurrency-in-Action-Chinese-Version
+    pages: https://juanniaoxx-books.github.io/C-Concurrency-in-Action-Chinese-Version/
+    repo: https://github.com/juanniaoxx-books/C-Concurrency-in-Action-Chinese-Version
     stats:
       chapters: 10
       appendices: 4
@@ -310,8 +310,8 @@ books:
     edition: 2002 年 6 月第 1 版
     publisher: 华中科技大学出版社
     category: cpp
-    pages: https://juanniaoxx.github.io/STL-/
-    repo: https://github.com/juanniaoxx/STL-
+    pages: https://juanniaoxx-books.github.io/STL-/
+    repo: https://github.com/juanniaoxx-books/STL-
     stats:
       chapters: 8
       sections: 56
@@ -349,8 +349,8 @@ books:
     edition: 第七版
     publisher: McGraw-Hill, 2020
     category: data
-    pages: https://juanniaoxx.github.io/CMU15445_Book/
-    repo: https://github.com/juanniaoxx/CMU15445_Book
+    pages: https://juanniaoxx-books.github.io/CMU15445_Book/
+    repo: https://github.com/juanniaoxx-books/CMU15445_Book
     stats:
       chapters: 26
       sections: 222
@@ -392,8 +392,8 @@ books:
     edition: 第一版（2017）
     publisher: O'Reilly Media, 2017
     category: data
-    pages: https://juanniaoxx.github.io/DDIA-Chinese/
-    repo: https://github.com/juanniaoxx/DDIA-Chinese
+    pages: https://juanniaoxx-books.github.io/DDIA-Chinese/
+    repo: https://github.com/juanniaoxx-books/DDIA-Chinese
     stats:
       chapters: 12
       sections: 54
@@ -429,8 +429,8 @@ books:
     edition: 第八版
     publisher: Pearson, 2021
     category: data
-    pages: https://juanniaoxx.github.io/ComputerNetwork_Top_to_Down_Chinese/
-    repo: https://github.com/juanniaoxx/ComputerNetwork_Top_to_Down_Chinese
+    pages: https://juanniaoxx-books.github.io/ComputerNetwork_Top_to_Down_Chinese/
+    repo: https://github.com/juanniaoxx-books/ComputerNetwork_Top_to_Down_Chinese
     stats:
       chapters: 8
       sections: 65
@@ -465,8 +465,8 @@ books:
     edition: 第六版
     publisher: CareerCup
     category: data
-    pages: https://juanniaoxx.github.io/CTCI-Chinese-Version/
-    repo: https://github.com/juanniaoxx/CTCI-Chinese-Version
+    pages: https://juanniaoxx-books.github.io/CTCI-Chinese-Version/
+    repo: https://github.com/juanniaoxx-books/CTCI-Chinese-Version
     stats:
       chapters: 29
       sections: 0
