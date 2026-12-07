@@ -1,0 +1,510 @@
+# ===========================================================================
+# 计算机书库 · 书目数据（唯一数据源）
+#
+# 修改本书目后，在仓库根目录运行：
+#   python3 scripts/build_shelf.py
+# 会重新生成 docs/index.md、docs/catalog.md 与各书的 README.md。
+# ===========================================================================
+
+site:
+  title: 计算机书库
+  hero_title: 计算机经典
+  hero_sub: 中文书库
+  en: A Chinese Reading Shelf for Classic Computer Science Books
+  description: 十二本计算机经典的中文译注，按主题排成一架书，一页直达。
+  url: https://juanniaoxx.github.io/CS-Books-Chinese/
+  repo: https://github.com/juanniaoxx/CS-Books-Chinese
+
+categories:
+  - id: systems
+    zh: 系统与底层
+    en: Systems & Systems Programming
+    note: 操作系统、UNIX 系统调用与 Linux 编程接口
+  - id: cpp
+    zh: C++ 语言与工程
+    en: C++ Language & Engineering
+    note: 从语言入门、模板、并发到工程实践与源码剖析
+  - id: data
+    zh: 数据、网络与算法
+    en: Data, Networks & Algorithms
+    note: 数据库、数据系统、计算机网络与算法面试
+
+books:
+  # ---------------------------------------------------------------- 系统与底层
+  - id: ostep
+    dir: OSTEP
+    title: 操作系统：三个简单部分
+    en: "Operating Systems: Three Easy Pieces"
+    abbr: OSTEP
+    authors: Remzi H. Arpaci-Dusseau、Andrea C. Arpaci-Dusseau
+    edition: Version 1.00（2018）
+    publisher: Arpaci-Dusseau Books
+    category: systems
+    pages: https://juanniaoxx.github.io/OSTEP_Chinese/
+    repo: https://github.com/juanniaoxx/OSTEP_Chinese
+    stats:
+      chapters: 40
+      sections: 314
+      words: 35.2
+      figures: 138
+      tables: 21
+      terms: 128
+    tagline: 用对话体讲清虚拟化、并发与持久化，操作系统入门的经典三板斧。
+    tags: 操作系统 虚拟化 并发 持久化 进程 内存 文件系统 OSTEP
+    intro:
+      - 这本书把操作系统拆成三个「简单部分」：虚拟化、并发、持久化。它不急着展示内核源码，而是先问「CPU 和内存怎样被许多程序共享」「多个线程为什么难以协调」「数据怎样在断电后仍然存在」，再用可运行的小程序和对话把答案一步步推出来。
+      - 全书 40 章按三卷编排，保留了原书的参考文献与习题。译文逐段对译，代码图还原为可复制的代码块，读起来更像一本可以连续翻阅的教材，而不是命令与 API 的清单。
+    audience: 计算机专业本科生；准备操作系统课程、考试或面试的读者；想补系统基础的开发者。
+    reading:
+      - 按「虚拟化 → 并发 → 持久化」的顺序读，第 2 章是全书地图。
+      - 每章先看「本章导读」，再进入正文；原书习题与参考文献一并保留，适合边读边练。
+      - 复习时用完整目录按主题跳转，配合术语表查概念。
+    extent: 正文 40 章；11 章对话体与 8 个附录未译。
+    features:
+      - 三卷结构完整：虚拟化 19 章、并发 8 章、持久化 13 章，章节顺序与原书一致。
+      - 保留原书的「参考文献」与「习题」，图、表编号沿用原书。
+      - 代码图还原为可复制代码块，终端输出与命令保持原样。
+    volumes:
+      - {label: 第 1 卷, zh: 虚拟化, en: Virtualization, span: 第 2–23 章, count: 19}
+      - {label: 第 2 卷, zh: 并发, en: Concurrency, span: 第 26–33 章, count: 8}
+      - {label: 第 3 卷, zh: 持久化, en: Persistence, span: 第 36–50 章, count: 13}
+
+  - id: apun
+    dir: APUN
+    title: UNIX 环境高级编程
+    en: Advanced Programming in the UNIX Environment
+    abbr: APUE
+    authors: W. Richard Stevens、Stephen A. Rago
+    edition: 第三版
+    publisher: Addison-Wesley, 2013
+    category: systems
+    pages: https://juanniaoxx.github.io/APUN-Chinese/
+    repo: https://github.com/juanniaoxx/APUN-Chinese
+    stats:
+      chapters: 21
+      sections: 258
+      words: 33.0
+      figures: 218
+      tables: 1
+      terms: 820
+    tagline: 从文件 I/O 到线程与 IPC，逐章讲透 UNIX 系统调用与可移植编程。
+    tags: UNIX Linux 系统编程 系统调用 文件 IO 进程 信号 线程 IPC 套接字 APUE
+    intro:
+      - 《UNIX 环境高级编程》是 UNIX/Linux 系统编程的经典之作。全书以 POSIX 接口为主线，从文件 I/O、文件和目录、标准 I/O 库，一路讲到进程环境与控制、信号、线程、高级 I/O、进程间通信和网络 IPC。
+      - 每个接口都给出函数原型、返回值、errno 语义与可运行示例，并反复提醒不同 UNIX 实现之间的可移植性差异。它既可以作为从头建立知识框架的教材，也可以作为排查系统调用问题的案头参考。
+    audience: 有 C 语言基础、希望理解 libc 与内核边界的人；需要编写守护进程、服务端程序或排查系统调用的工程师。
+    reading:
+      - 第 1–6 章打底：文件 I/O、文件和目录、标准 I/O 与系统数据文件。
+      - 第 7–13 章进入进程、信号、线程与守护进程。
+      - 第 14–17 章高级 I/O 与 IPC，第 18–21 章终端、伪终端与两个完整案例。
+    extent: 正文第 1–21 章；附录 A–C 与索引未收录。
+    features:
+      - 21 章正文全译，示例、errno 与返回值细节完整保留。
+      - 218 幅插图按章归档，编号沿用原书。
+    volumes:
+      - {label: 第一卷, zh: 正文, en: Main, span: 第 1–21 章, count: 21}
+
+  - id: tlpi
+    dir: The Linux Programming Interface
+    title: Linux/UNIX 系统编程接口
+    en: The Linux Programming Interface
+    abbr: TLPI
+    authors: Michael Kerrisk
+    edition: 第 1 版
+    publisher: No Starch Press, 2010
+    category: systems
+    pages: https://juanniaoxx.github.io/Linux-UNIX-/
+    repo: https://github.com/juanniaoxx/Linux-UNIX-
+    stats:
+      chapters: 64
+      sections: 532
+      words: 62.0
+      figures: 115
+      tables: 85
+      terms: 1170
+    tagline: 64 章覆盖 Linux/UNIX 系统编程全貌，示例密集，案头常备的接口手册。
+    tags: Linux UNIX 系统编程 系统调用 文件 IO 进程 线程 信号 IPC 套接字 终端 TLPI
+    intro:
+      - Michael Kerrisk 的《Linux/UNIX 系统编程接口》是系统编程领域的百科全书。64 章、6 卷，从历史与标准、文件 I/O、进程、内存、用户与权限，到信号、线程、进程间通信、套接字与终端，几乎覆盖 Linux 系统调用与库函数的全部常用面。
+      - 它的价值在于「细节密度」：每个接口的系统调用号、错误码、可移植性陷阱与可运行示例都写得很实在。适合通读建立框架，也适合在实现某个功能时按主题查阅。
+    audience: 系统程序员、运维与 SRE、后端工程师；准备深入 Linux 或做系统方向面试的读者。
+    reading:
+      - 第 1–13 章是基础：历史、文件 I/O、进程、内存、用户与时间。
+      - 第 14–19 章文件系统与属性，第 20–28 章信号与进程管理。
+      - 第 29–42 章线程与系统服务，第 43–55 章 IPC，第 56–64 章套接字与终端。
+    extent: 第 1–64 章正文全译，共 6 卷。
+    features:
+      - 64 章、6 卷全译，示例与错误处理细节完整。
+      - 115 幅插图、85 张表格，编号沿用原书。
+      - 示例与接口细节密集，适合按主题查阅。
+    volumes:
+      - {label: 第一卷, zh: 基础与文件 I/O, en: Fundamentals and File I/O, span: 第 1–13 章, count: 13}
+      - {label: 第二卷, zh: 文件系统与属性, en: File Systems and File Attributes, span: 第 14–19 章, count: 6}
+      - {label: 第三卷, zh: 信号与进程管理, en: Signals, Timers, and Process Management, span: 第 20–28 章, count: 9}
+      - {label: 第四卷, zh: 线程与系统服务, en: Threads, Scheduling, and System Services, span: 第 29–42 章, count: 14}
+      - {label: 第五卷, zh: 进程间通信, en: Interprocess Communication, span: 第 43–55 章, count: 13}
+      - {label: 第六卷, zh: 套接字与终端, en: Sockets, Terminals, and Alternative I/O, span: 第 56–64 章, count: 9}
+
+  # ------------------------------------------------------------ C++ 语言与工程
+  - id: primer
+    dir: C++Primer_5th
+    title: C++ Primer 第 5 版
+    en: C++ Primer, Fifth Edition
+    abbr: C++ Primer
+    authors: Stanley B. Lippman、Josée Lajoie、Barbara E. Moo
+    edition: 第 5 版
+    publisher: Addison-Wesley, 2013
+    category: cpp
+    pages: https://juanniaoxx.github.io/C-Primer_Chinese/
+    repo: https://github.com/juanniaoxx/C-Primer_Chinese
+    stats:
+      chapters: 19
+      sections: 116
+      words: 37.6
+      figures: 0
+      tables: 104
+      terms: 452
+    tagline: 从变量与语句到模板与高级特性，系统学习现代 C++ 的完整教程。
+    tags: C++ 语言入门 标准库 容器 泛型 面向对象 模板 C++11 Primer
+    intro:
+      - C++ Primer 第 5 版是公认的现代 C++ 入门与进阶教程。四卷从变量、表达式、语句、函数、类讲起，进入标准库（IO、顺序容器、泛型算法、关联容器、动态内存），再到拷贝控制、重载、面向对象与模板，最后覆盖标准库特殊设施、大型程序工具与特殊工具。
+      - 它不假设读者已经懂 C++，但也不回避语言细节；大量示例与「关键概念」提示让抽象规则落到可运行的代码上。本译本完整覆盖第 1–19 章正文，术语统一收录，适合从头系统学习。
+    audience: 零基础到中级 C++ 学习者；想系统补齐 C++11 知识的人；需要一本可长期查阅的语言参考的开发者。
+    reading:
+      - 第 1–7 章打语言基础，第 8–12 章进入标准库。
+      - 第 13–16 章是类设计与模板，第 17–19 章是高级主题。
+      - 每章先读「本章导读」，再配合原书习题练习；术语表按英文名排序，方便反查。
+    extent: 正文第 1–19 章；各节习题与 Defined Terms 未译，术语集中收录。
+    features:
+      - 19 章按四卷编排：基础、标准库、类设计者工具、高级主题。
+      - 代码、标识符与标准库名称保留原文，只译注释与说明。
+    volumes:
+      - {label: 第 1 卷, zh: 基础, en: The Basics, span: 第 1–7 章, count: 7}
+      - {label: 第 2 卷, zh: C++ 标准库, en: The C++ Library, span: 第 8–12 章, count: 5}
+      - {label: 第 3 卷, zh: 类设计者的工具, en: Tools for Class Authors, span: 第 13–16 章, count: 4}
+      - {label: 第 4 卷, zh: 高级主题, en: Advanced Topics, span: 第 17–19 章, count: 3}
+
+  - id: effective-cpp
+    dir: 高效C++
+    title: Effective C++ 双卷中文译注
+    en: Effective C++ & Effective Modern C++
+    abbr: Effective C++
+    authors: Scott Meyers
+    edition: 卷一第 3 版 · 卷二第 1 版
+    publisher: Addison-Wesley / O'Reilly
+    category: cpp
+    pages: https://juanniaoxx.github.io/Effective-morden-C-Chinese-Version/
+    repo: https://github.com/juanniaoxx/Effective-morden-C-Chinese-Version
+    stats:
+      chapters: 17
+      items: 97
+      blocks: 993
+      words: 24.7
+      figures: 0
+      tables: 0
+      terms: 267
+    tagline: 97 个条款，两卷合璧：从 C++98 工程经验到 C++11/14 现代实践。
+    tags: C++ 工程实践 条款 最佳实践 智能指针 移动语义 lambda 并发 Effective Modern
+    intro:
+      - 两本 Scott Meyers 经典合为一站。卷一《Effective C++（第 3 版）》用 55 个条款讲 C++98/03 的程序设计与工程经验：资源管理、构造析构、继承、模板与异常安全。卷二《Effective Modern C++》用 42 个条款讲 C++11/14：类型推导、auto、智能指针、移动语义、完美转发、lambda 与并发 API。
+      - 每一条都从「你可能会怎么写」出发，给出反例、原因与更好的写法，最后用「要点回顾」收束。既可以按卷通读，也可以把它当作写代码时的检查表。
+    audience: 已经会写 C++、想写出更规范现代代码的开发者；准备 C++ 面试或做代码评审的人。
+    reading:
+      - 先读卷一打底，理解资源管理与接口设计；再读卷二进入 C++11/14。
+      - 每条先看「本条要点」，再读正文与代码，最后用「要点回顾」复查。
+      - 面试或评审前，直接翻两卷末尾的要点列表做快速复习。
+    extent: 两书共 97 个条款与 17 篇章导语；前言、索引与附录未收录。
+    chapter_note: 以下为 17 篇章导语；97 个条款在站内按卷一、卷二顺序排列。
+    features:
+      - 97 个条款按「卷一 / 卷二」独立成书，各自可单独阅读。
+      - 每条含「本条要点」摘要与「要点回顾」，适合通读也适合速查。
+      - 993 个代码块可直接复制，标识符与标准库名称保留原文。
+    volumes:
+      - {label: 卷一, zh: Effective C++, en: Effective C++, span: 55 个条款 · 9 章, count: 9}
+      - {label: 卷二, zh: Effective Modern C++, en: Effective Modern C++, span: 42 个条款 · 8 章, count: 8}
+
+  - id: templates
+    dir: C++模板
+    title: C++ 模板：完整指南
+    en: "C++ Templates: The Complete Guide"
+    abbr: C++ Templates
+    authors: David Vandevoorde、Nicolai M. Josuttis、Douglas Gregor
+    edition: 第 2 版（2017）
+    publisher: Addison-Wesley
+    category: cpp
+    pages: https://juanniaoxx.github.io/Cpp_Templates-Chinese-Version/
+    repo: https://github.com/juanniaoxx/Cpp_Templates-Chinese-Version
+    stats:
+      chapters: 28
+      appendices: 5
+      sections: 194
+      words: 26.7
+      figures: 10
+      tables: 9
+      terms: 598
+    tagline: 从函数模板到元编程与表达式模板，理解模板机制与泛型库设计。
+    tags: C++ 模板 泛型编程 元编程 traits 变参模板 完美转发 模板特化 C++11 C++14 C++17
+    intro:
+      - 《C++ Templates》第 2 版是模板领域的权威著作。它先从函数模板、类模板、非类型参数、可变参数模板讲起，再深入名称查找、实例化、模板实参推导、特化与重载，最后进入 traits、类型列表、元组、判别联合、表达式模板等设计技术。
+      - 这本书同时讲「语言规则」和「库设计」：既解释编译器为什么这样推导，也展示如何把这些规则组织成可复用的泛型组件。附录 A–E 覆盖单一定义规则、值类别、重载解析、标准类型工具与概念，适合随时回查。
+    audience: 想深入理解模板机制、编写泛型库或框架的 C++ 程序员；需要处理模板报错与编译期设计的人。
+    reading:
+      - 第 1–11 章打基础，第 12–17 章深入名称、实例化与推导。
+      - 第 18–28 章进入模板设计：traits、类型列表、元组、表达式模板。
+      - 附录 A–E 当参考手册用，遇到 ODR、值类别、重载解析问题时再翻。
+    extent: 正文 28 章 + 附录 A–E 全译。
+    features:
+      - 28 章正文 + 附录 A–E，覆盖从语法细节到库设计。
+      - 194 节、9 张表、10 幅插图，编号沿用原书。
+    volumes:
+      - {label: 第 1 卷, zh: 基础, en: The Basics, span: 第 1–11 章, count: 11}
+      - {label: 第 2 卷, zh: 深入模板, en: Templates in Depth, span: 第 12–17 章, count: 6}
+      - {label: 第 3 卷, zh: 模板与设计, en: Templates and Design, span: 第 18–28 章, count: 11}
+      - {label: 附录, zh: 参考资料, en: Appendices, span: 附录 A–E, count: 5}
+
+  - id: concurrency
+    dir: C++并发编程
+    title: C++ 并发编程实战
+    en: C++ Concurrency in Action
+    abbr: C++ Concurrency
+    authors: Anthony Williams
+    edition: 第一版
+    publisher: Manning Publications, 2012
+    category: cpp
+    pages: https://juanniaoxx.github.io/C-Concurrency-in-Action-Chinese-Version/
+    repo: https://github.com/juanniaoxx/C-Concurrency-in-Action-Chinese-Version
+    stats:
+      chapters: 10
+      appendices: 4
+      sections: 60
+      words: 20.0
+      figures: 20
+      tables: 7
+      terms: 384
+    tagline: 内存模型、同步原语、无锁结构与并发设计，C++11 多线程实战。
+    tags: C++ 并发 多线程 内存模型 原子操作 无锁 线程池 同步 C++11
+    intro:
+      - 《C++ Concurrency in Action》第 1 版围绕 C++11 线程库与内存模型展开：线程管理、共享数据同步、原子操作与内存序、基于锁与无锁的数据结构、并发代码设计、线程池与测试调试。
+      - 它的示例不是玩具：从线程安全的队列、无锁栈到完整的 ATM 消息传递框架，逐步把「怎样写对」和「怎样写快」放到一起讨论。附录 A–D 还提供 C++11 特性速查、并发库比较与线程库 API 参考。
+    audience: 已掌握 C++、需要编写多线程或高并发程序的工程师；准备并发方向面试的读者。
+    reading:
+      - 第 1–4 章是基础：线程管理、共享数据、同步操作。
+      - 第 5–7 章进入内存模型、原子操作与锁/无锁数据结构。
+      - 第 8–10 章讲并发代码设计、高级线程管理与测试调试；附录 A–D 当参考。
+    extent: 正文 10 章 + 附录 A–D 全译。
+    features:
+      - 10 章正文 + 附录 A–D，附录含 C++11 特性速查、并发库比较与 ATM 完整示例。
+      - 内存模型与原子操作的示例完整保留，便于对照标准。
+    volumes:
+      - {label: 第一卷, zh: 并发基础, en: Concurrency Fundamentals, span: 第 1–4 章, count: 4}
+      - {label: 第二卷, zh: 内存模型与数据结构, en: The Memory Model and Data Structures, span: 第 5–7 章, count: 3}
+      - {label: 第三卷, zh: 设计与实践, en: Design and Practice, span: 第 8–10 章, count: 3}
+      - {label: 附录, zh: 四篇附录, en: Appendices, span: 附录 A–D, count: 4}
+
+  - id: stl
+    dir: STL源码剖析
+    title: STL源码剖析
+    en: The Annotated STL Sources
+    abbr: STL
+    authors: 侯捷
+    edition: 2002 年 6 月第 1 版
+    publisher: 华中科技大学出版社
+    category: cpp
+    pages: https://juanniaoxx.github.io/STL-/
+    repo: https://github.com/juanniaoxx/STL-
+    stats:
+      chapters: 8
+      sections: 56
+      words: 10.1
+      figures: 133
+      tables: 6
+      terms: 43
+    tagline: 逐行剖析 SGI STL 的配置器、迭代器、容器与算法，并标注现代 C++ 差异。
+    tags: STL SGI 源码 配置器 迭代器 traits 容器 算法 仿函数 配接器 侯捷
+    intro:
+      - 侯捷《STL源码剖析》是中文世界理解 STL 实现的经典。它以 SGI STL 为样本，逐层拆解空间配置器、迭代器与 traits 编程、序列式与关联式容器、算法、仿函数与配接器，把「容器如何增长、迭代器如何分类、算法如何泛化」讲透。
+      - 本重排本按原书 8 章编为三卷，扫描页面经 OCR 与版面重建；凡原书结论在 C++11/14/17/20 中已经改变的地方，都用「与现代 C++ 的差异」提示标出，避免照搬旧结论。
+    audience: 已经会用 STL、想进一步理解其实现的 C++ 开发者；准备阅读源码、深入学习泛型编程的人。
+    reading:
+      - 第一卷（第 1–3 章）是地基，尤其第 3 章的 traits 贯穿后续容器与算法。
+      - 第二卷（第 4–5 章）讲容器，第三卷（第 6–8 章）讲算法、仿函数与配接器。
+      - 遇到与现代 C++ 不一致的结论，留意页面中的差异提示。
+    extent: 第 1–8 章正文，附原书引介、自序、前言与附录 A–C、术语表。
+    features:
+      - 8 章正文按三卷重排：基础设施、容器、算法与配接器。
+      - 对 C++11/14/17/20 已改变的结论标注「与现代 C++ 的差异」。
+      - 133 幅原书插图与代码版式重建，可直接检索与复制。
+    volumes:
+      - {label: 第一卷, zh: 基础设施, en: Foundations, span: 第 1–3 章, count: 3}
+      - {label: 第二卷, zh: 容器, en: Containers, span: 第 4–5 章, count: 2}
+      - {label: 第三卷, zh: 算法与配接器, en: Algorithms & Adapters, span: 第 6–8 章, count: 3}
+
+  # -------------------------------------------------------- 数据、网络与算法
+  - id: dbconcepts
+    dir: 数据系统概念
+    title: 数据库系统概念
+    en: Database System Concepts
+    abbr: DB Concepts
+    authors: Abraham Silberschatz、Henry F. Korth、S. Sudarshan
+    edition: 第七版
+    publisher: McGraw-Hill, 2020
+    category: data
+    pages: https://juanniaoxx.github.io/CMU15445_Book/
+    repo: https://github.com/juanniaoxx/CMU15445_Book
+    stats:
+      chapters: 26
+      sections: 222
+      words: 70.0
+      figures: 288
+      tables: 42
+      terms: 919
+    tagline: 关系模型、SQL、存储索引、查询优化与事务，数据库课程与内核入门。
+    tags: 数据库 关系模型 SQL 范式 索引 查询优化 事务 并发控制 恢复 分布式 区块链
+    intro:
+      - Silberschatz 等的《数据库系统概念》是数据库课程的经典教材。它从关系模型与 SQL 出发，讲数据库设计（E-R、函数依赖与范式）、应用开发与大数据、物理存储与索引、查询处理与优化、事务与并发控制、恢复系统，再到并行/分布式数据库、高级索引与区块链数据库等专题。
+      - 这本书的强项是「从使用者到实现者」的连续视角：先学会用 SQL 描述问题，再理解优化器、存储引擎和事务管理器如何把它执行出来。26 章编为 9 卷，适合课程学习，也适合作为数据库内核的入门地图。
+    audience: 计算机专业学生、数据库课程学习者；想理解数据库内核的后端工程师；准备数据库方向面试的读者。
+    reading:
+      - 第 1–5 章 SQL 与关系模型，第 6–7 章数据库设计。
+      - 第 12–16 章存储、索引、查询处理与优化，第 17–19 章事务、并发与恢复。
+      - 第 20–26 章并行/分布式与高级专题；术语表适合反查中英文对照。
+    extent: 第 1–26 章正文全译（9 卷）。
+    features:
+      - 26 章、9 卷，从关系模型与 SQL 到事务、分布式与区块链数据库。
+      - 288 幅插图、42 张表，图表编号沿用原书。
+    volumes:
+      - {label: 第一卷, zh: 关系模型与 SQL, en: Relational Model and SQL, span: 第 1–5 章, count: 5}
+      - {label: 第二卷, zh: 数据库设计, en: Database Design, span: 第 6–7 章, count: 2}
+      - {label: 第三卷, zh: 应用与大数据, en: Applications and Big Data, span: 第 8–10 章, count: 3}
+      - {label: 第四卷, zh: 数据分析, en: Data Analytics, span: 第 11 章, count: 1}
+      - {label: 第五卷, zh: 存储与索引, en: Storage and Indexing, span: 第 12–14 章, count: 3}
+      - {label: 第六卷, zh: 查询处理, en: Query Processing, span: 第 15–16 章, count: 2}
+      - {label: 第七卷, zh: 事务管理, en: Transaction Management, span: 第 17–19 章, count: 3}
+      - {label: 第八卷, zh: 并行与分布式, en: Parallel and Distributed Databases, span: 第 20–23 章, count: 4}
+      - {label: 第九卷, zh: 高级专题, en: Advanced Topics, span: 第 24–26 章, count: 3}
+
+  - id: ddia
+    dir: DDIA
+    title: 数据密集型应用系统设计
+    en: Designing Data-Intensive Applications
+    abbr: DDIA
+    authors: Martin Kleppmann
+    edition: 第一版（2017）
+    publisher: O'Reilly Media, 2017
+    category: data
+    pages: https://juanniaoxx.github.io/DDIA-Chinese/
+    repo: https://github.com/juanniaoxx/DDIA-Chinese
+    stats:
+      chapters: 12
+      sections: 54
+      words: 28.9
+      figures: 89
+      tables: 1
+      terms: 199
+    tagline: 可靠性、可扩展性、可维护性三条主线，串起复制、分区、事务与流处理。
+    tags: 分布式系统 数据系统 复制 分区 事务 一致性 共识 批处理 流处理 架构
+    intro:
+      - DDIA 不教某个具体系统，而是提炼数据系统背后的「大想法」：可靠性、可扩展性、可维护性。全书沿数据模型与查询语言、存储与检索、编码与演化，进入复制、分区、事务、分布式系统的麻烦与一致性共识，最后讨论批处理、流处理与数据系统的未来。
+      - 它把数据库、消息队列、缓存、批处理框架放在同一张地图上比较，解释每种设计在什么条件下成立、代价是什么。读完之后，面对「选型」和「架构评审」会更有判断力。
+    audience: 后端与数据工程师、架构师；准备系统设计面试的读者；想建立数据系统整体地图的人。
+    reading:
+      - 第 1–4 章是单机数据系统的基础：模型、存储、编码。
+      - 第 5–9 章是分布式核心：复制、分区、事务、故障与共识。
+      - 第 10–12 章进入批处理、流处理与未来方向；每章末尾的参考文献值得顺藤摸瓜。
+    extent: 第 1–12 章正文全译（3 卷）。
+    features:
+      - 三卷 12 章：数据系统基础、分布式数据、派生数据。
+      - 89 幅插图与大量案例，把抽象概念落到具体系统。
+    volumes:
+      - {label: 第 1 卷, zh: 数据系统基础, en: Foundations of Data Systems, span: 第 1–4 章, count: 4}
+      - {label: 第 2 卷, zh: 分布式数据, en: Distributed Data, span: 第 5–9 章, count: 5}
+      - {label: 第 3 卷, zh: 派生数据, en: Derived Data, span: 第 10–12 章, count: 3}
+
+  - id: networking
+    dir: 计算机网络自顶向下
+    title: 计算机网络：自顶向下方法
+    en: "Computer Networking: A Top-Down Approach"
+    abbr: Computer Networking
+    authors: James F. Kurose、Keith W. Ross
+    edition: 第八版
+    publisher: Pearson, 2021
+    category: data
+    pages: https://juanniaoxx.github.io/ComputerNetwork_Top_to_Down_Chinese/
+    repo: https://github.com/juanniaoxx/ComputerNetwork_Top_to_Down_Chinese
+    stats:
+      chapters: 8
+      sections: 65
+      words: 32.1
+      figures: 264
+      tables: 51
+      terms: 496
+    tagline: 自顶向下从应用层走到链路层，图解协议与网络设计，配 MathJax 公式。
+    tags: 计算机网络 协议 应用层 运输层 网络层 链路层 无线 网络安全 TCP IP
+    intro:
+      - Kurose 与 Ross 的《计算机网络：自顶向下方法》从应用层开始，沿着应用层—运输层—网络层—链路层—无线与安全的顺序讲网络。它先建立「应用需要什么」，再向下追问「协议如何实现」，让抽象的分层模型和具体的 HTTP、TCP、IP、以太网案例互相印证。
+      - 第 8 版增加了软件定义网络、5G、网络安全等新内容。本译本保留原书图表与编号，公式以 MathJax 渲染，适合课程学习，也适合作为协议栈的案头参考。
+    audience: 网络课程学生、准备网络方向面试的读者；想系统理解协议栈与网络设计的开发者。
+    reading:
+      - 按章顺序读：第 1–3 章建立总览并进入应用层、运输层。
+      - 第 4–6 章网络层与链路层，第 7–8 章无线与安全。
+      - 每章结合原书实验与抓包练习效果更好；术语表可查中英文缩写。
+    extent: 正文第 1–8 章；习题、Wireshark 实验与编程作业未译。
+    features:
+      - 8 章、65 节，自顶向下覆盖应用层到链路层与安全。
+      - 264 幅原书插图，公式以 MathJax 渲染。
+    volumes:
+      - {label: 第一卷, zh: 网络基础, en: Foundations, span: 第 1–3 章, count: 3}
+      - {label: 第二卷, zh: 网络核心、链路与安全, en: Core, Links, and Security, span: 第 4–8 章, count: 5}
+
+  - id: ctci
+    dir: CTCI
+    title: 破解编程面试：189 道编程题与解答
+    en: Cracking the Coding Interview, 6th Edition
+    abbr: CTCI
+    authors: Gayle Laakmann McDowell
+    edition: 第六版
+    publisher: CareerCup
+    category: data
+    pages: https://juanniaoxx.github.io/CTCI-Chinese-Version/
+    repo: https://github.com/juanniaoxx/CTCI-Chinese-Version
+    stats:
+      chapters: 29
+      sections: 0
+      words: 28.6
+      figures: 97
+      tables: 74
+      terms: 460
+      questions: 189
+      hints: 749
+    tagline: 189 道面试题配折叠提示与多解，按专题组织，面试准备的一站式题集。
+    tags: 算法 面试 数据结构 数组 链表 树 图 动态规划 系统设计 题解 CTCI
+    intro:
+      - 《Cracking the Coding Interview》第 6 版是算法面试的经典题集。前 9 章讲面试流程、行为问题、大 O 与技术题的思考方法；后面 17 章按数组与字符串、链表、栈与队列、树与图、位操作、数学与逻辑、面向对象设计、递归、排序、动态规划等专题组织 189 道题，配 749 条提示与逐题解答。
+      - 本译本把题目、提示、解答放在同一页：先自己思考，再逐条展开提示，最后看多解与复杂度分析。这样不必在页码和提示编号之间来回跳转，更接近真实面试的思考节奏。
+    audience: 准备校招/社招算法面试的人；想按专题系统刷题的读者；需要一本面试方法书而不只是题库的人。
+    reading:
+      - 先读第 1–9 章，建立面试流程、复杂度分析与沟通方法。
+      - 按专题刷第 10–26 章的题目：每题先独立思考，再逐条看提示。
+      - 最后读第 27–29 章的进阶话题与附录；用术语表查不熟悉的英文术语。
+    extent: 第 1–29 章；189 道题、749 条提示与全部题解。
+    features:
+      - 189 道题、749 条提示、逐题解答，题目下方折叠展开。
+      - 提示与多解以标签页并列，先思考再看答案。
+      - 97 幅示意图，代码保持原书语言。
+    volumes:
+      - {label: 第一卷, zh: 前言, en: Front Matter, span: 第 1 章, count: 1}
+      - {label: 第二卷, zh: 面试准备, en: Interview Preparation, span: 第 2–9 章, count: 8}
+      - {label: 第三卷, zh: 题目与解答, en: Questions & Solutions, span: 第 10–26 章, count: 17}
+      - {label: 第四卷, zh: 进阶与附录, en: Advanced Topics and Appendices, span: 第 27–29 章, count: 3}
+
+# ---------------------------------------------------------------- 阅读路线
+routes:
+  - name: 系统方向
+    desc: 先理解操作系统为什么这样设计，再落到系统调用与接口手册。
+    books: [ostep, apun, tlpi]
+  - name: C++ 方向
+    desc: 从语言入门到工程实践、模板与并发，最后读 STL 源码。
+    books: [primer, effective-cpp, templates, concurrency, stl]
+  - name: 数据与算法
+    desc: 从数据库与数据系统，到网络协议栈，再到算法面试。
+    books: [dbconcepts, ddia, networking, ctci]

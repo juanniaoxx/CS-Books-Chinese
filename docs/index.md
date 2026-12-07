@@ -1,0 +1,296 @@
+---
+title: 书架
+hide:
+  - navigation
+  - toc
+---
+
+<div class="shelf-hero">
+  <div class="cover-mark">中 文 译 注 · 计 算 机 书 库</div>
+  <h1>计算机经典<span class="hero-dot"> · </span><span class="hero-sub">中文书库</span></h1>
+  <div class="cover-en">A Chinese Reading Shelf for Classic Computer Science Books</div>
+  <div class="cover-rule"></div>
+  <p class="shelf-lead">十二本计算机经典的中文译注，按主题排成一架书，一页直达。</p>
+  <div class="cover-stats">
+    <span><b>12</b> 本书</span>
+    <span><b>282</b> 章</span>
+    <span><b>408.9</b> 万字</span>
+    <span><b>1,372</b> 幅插图</span>
+  </div>
+</div>
+
+<div class="shelf-tools">
+  <div class="shelf-filters" role="group" aria-label="按主题筛选">
+    <button type="button" class="shelf-chip is-on" data-filter="all">全部<i>12</i></button>
+    <button type="button" class="shelf-chip" data-filter="systems">系统与底层<i>3</i></button>
+    <button type="button" class="shelf-chip" data-filter="cpp">C++ 语言与工程<i>5</i></button>
+    <button type="button" class="shelf-chip" data-filter="data">数据、网络与算法<i>4</i></button>
+  </div>
+  <label class="shelf-search">
+    <span class="shelf-search-icon" aria-hidden="true"></span>
+    <input id="shelf-search" type="search" placeholder="搜索书名、作者、主题…" autocomplete="off" aria-label="搜索书目">
+  </label>
+</div>
+
+<p class="shelf-empty" id="shelf-empty" hidden>没有找到匹配的书。换一个关键词，或选择「全部」。</p>
+
+<section class="shelf-section" data-cat="systems">
+  <div class="shelf-section-head">
+    <h2>系统与底层</h2>
+    <span>Systems & Systems Programming</span>
+  </div>
+  <div class="book-grid">
+    <article class="book-card" data-cat="systems" data-search="操作系统：三个简单部分 operating systems: three easy pieces ostep remzi h. arpaci-dusseau、andrea c. arpaci-dusseau 操作系统 虚拟化 并发 持久化 进程 内存 文件系统 ostep 系统与底层">
+      <div class="book-card-top">
+        <span class="book-card-no">01</span>
+        <span class="book-card-abbr">OSTEP</span>
+      </div>
+      <h3 class="book-card-title"><a href="https://juanniaoxx.github.io/OSTEP_Chinese/" target="_blank" rel="noopener">操作系统：三个简单部分</a></h3>
+      <div class="book-card-en">Operating Systems: Three Easy Pieces</div>
+      <div class="book-card-by">Remzi H. Arpaci-Dusseau、Andrea C. Arpaci-Dusseau</div>
+      <p class="book-card-desc">用对话体讲清虚拟化、并发与持久化，操作系统入门的经典三板斧。</p>
+      <div class="book-card-stats">
+<span><b>40</b> 章</span><span><b>35.2</b> 万字</span><span><b>138</b> 幅图</span>      </div>
+      <div class="book-card-actions">
+        <a class="shelf-btn primary" href="https://juanniaoxx.github.io/OSTEP_Chinese/" target="_blank" rel="noopener">开始阅读</a>
+        <a class="shelf-btn" href="https://juanniaoxx.github.io/OSTEP_Chinese/contents/" target="_blank" rel="noopener">目录</a>
+        <a class="shelf-btn" href="https://github.com/juanniaoxx/OSTEP_Chinese" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </article>
+    <article class="book-card" data-cat="systems" data-search="unix 环境高级编程 advanced programming in the unix environment apue w. richard stevens、stephen a. rago unix linux 系统编程 系统调用 文件 io 进程 信号 线程 ipc 套接字 apue 系统与底层">
+      <div class="book-card-top">
+        <span class="book-card-no">02</span>
+        <span class="book-card-abbr">APUE</span>
+      </div>
+      <h3 class="book-card-title"><a href="https://juanniaoxx.github.io/APUN-Chinese/" target="_blank" rel="noopener">UNIX 环境高级编程</a></h3>
+      <div class="book-card-en">Advanced Programming in the UNIX Environment</div>
+      <div class="book-card-by">W. Richard Stevens、Stephen A. Rago</div>
+      <p class="book-card-desc">从文件 I/O 到线程与 IPC，逐章讲透 UNIX 系统调用与可移植编程。</p>
+      <div class="book-card-stats">
+<span><b>21</b> 章</span><span><b>33.0</b> 万字</span><span><b>218</b> 幅图</span>      </div>
+      <div class="book-card-actions">
+        <a class="shelf-btn primary" href="https://juanniaoxx.github.io/APUN-Chinese/" target="_blank" rel="noopener">开始阅读</a>
+        <a class="shelf-btn" href="https://juanniaoxx.github.io/APUN-Chinese/contents/" target="_blank" rel="noopener">目录</a>
+        <a class="shelf-btn" href="https://github.com/juanniaoxx/APUN-Chinese" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </article>
+    <article class="book-card" data-cat="systems" data-search="linux/unix 系统编程接口 the linux programming interface tlpi michael kerrisk linux unix 系统编程 系统调用 文件 io 进程 线程 信号 ipc 套接字 终端 tlpi 系统与底层">
+      <div class="book-card-top">
+        <span class="book-card-no">03</span>
+        <span class="book-card-abbr">TLPI</span>
+      </div>
+      <h3 class="book-card-title"><a href="https://juanniaoxx.github.io/Linux-UNIX-/" target="_blank" rel="noopener">Linux/UNIX 系统编程接口</a></h3>
+      <div class="book-card-en">The Linux Programming Interface</div>
+      <div class="book-card-by">Michael Kerrisk</div>
+      <p class="book-card-desc">64 章覆盖 Linux/UNIX 系统编程全貌，示例密集，案头常备的接口手册。</p>
+      <div class="book-card-stats">
+<span><b>64</b> 章</span><span><b>62.0</b> 万字</span><span><b>115</b> 幅图</span>      </div>
+      <div class="book-card-actions">
+        <a class="shelf-btn primary" href="https://juanniaoxx.github.io/Linux-UNIX-/" target="_blank" rel="noopener">开始阅读</a>
+        <a class="shelf-btn" href="https://juanniaoxx.github.io/Linux-UNIX-/contents/" target="_blank" rel="noopener">目录</a>
+        <a class="shelf-btn" href="https://github.com/juanniaoxx/Linux-UNIX-" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </article>
+  </div>
+</section>
+<section class="shelf-section" data-cat="cpp">
+  <div class="shelf-section-head">
+    <h2>C++ 语言与工程</h2>
+    <span>C++ Language & Engineering</span>
+  </div>
+  <div class="book-grid">
+    <article class="book-card" data-cat="cpp" data-search="c++ primer 第 5 版 c++ primer, fifth edition c++ primer stanley b. lippman、josée lajoie、barbara e. moo c++ 语言入门 标准库 容器 泛型 面向对象 模板 c++11 primer c++ 语言与工程">
+      <div class="book-card-top">
+        <span class="book-card-no">04</span>
+        <span class="book-card-abbr">C++ Primer</span>
+      </div>
+      <h3 class="book-card-title"><a href="https://juanniaoxx.github.io/C-Primer_Chinese/" target="_blank" rel="noopener">C++ Primer 第 5 版</a></h3>
+      <div class="book-card-en">C++ Primer, Fifth Edition</div>
+      <div class="book-card-by">Stanley B. Lippman、Josée Lajoie、Barbara E. Moo</div>
+      <p class="book-card-desc">从变量与语句到模板与高级特性，系统学习现代 C++ 的完整教程。</p>
+      <div class="book-card-stats">
+<span><b>19</b> 章</span><span><b>37.6</b> 万字</span>      </div>
+      <div class="book-card-actions">
+        <a class="shelf-btn primary" href="https://juanniaoxx.github.io/C-Primer_Chinese/" target="_blank" rel="noopener">开始阅读</a>
+        <a class="shelf-btn" href="https://juanniaoxx.github.io/C-Primer_Chinese/contents/" target="_blank" rel="noopener">目录</a>
+        <a class="shelf-btn" href="https://github.com/juanniaoxx/C-Primer_Chinese" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </article>
+    <article class="book-card" data-cat="cpp" data-search="effective c++ 双卷中文译注 effective c++ &amp; effective modern c++ effective c++ scott meyers c++ 工程实践 条款 最佳实践 智能指针 移动语义 lambda 并发 effective modern c++ 语言与工程">
+      <div class="book-card-top">
+        <span class="book-card-no">05</span>
+        <span class="book-card-abbr">Effective C++</span>
+      </div>
+      <h3 class="book-card-title"><a href="https://juanniaoxx.github.io/Effective-morden-C-Chinese-Version/" target="_blank" rel="noopener">Effective C++ 双卷中文译注</a></h3>
+      <div class="book-card-en">Effective C++ & Effective Modern C++</div>
+      <div class="book-card-by">Scott Meyers</div>
+      <p class="book-card-desc">97 个条款，两卷合璧：从 C++98 工程经验到 C++11/14 现代实践。</p>
+      <div class="book-card-stats">
+<span><b>97</b> 条款</span><span><b>24.7</b> 万字</span>      </div>
+      <div class="book-card-actions">
+        <a class="shelf-btn primary" href="https://juanniaoxx.github.io/Effective-morden-C-Chinese-Version/" target="_blank" rel="noopener">开始阅读</a>
+        <a class="shelf-btn" href="https://juanniaoxx.github.io/Effective-morden-C-Chinese-Version/contents/" target="_blank" rel="noopener">目录</a>
+        <a class="shelf-btn" href="https://github.com/juanniaoxx/Effective-morden-C-Chinese-Version" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </article>
+    <article class="book-card" data-cat="cpp" data-search="c++ 模板：完整指南 c++ templates: the complete guide c++ templates david vandevoorde、nicolai m. josuttis、douglas gregor c++ 模板 泛型编程 元编程 traits 变参模板 完美转发 模板特化 c++11 c++14 c++17 c++ 语言与工程">
+      <div class="book-card-top">
+        <span class="book-card-no">06</span>
+        <span class="book-card-abbr">C++ Templates</span>
+      </div>
+      <h3 class="book-card-title"><a href="https://juanniaoxx.github.io/Cpp_Templates-Chinese-Version/" target="_blank" rel="noopener">C++ 模板：完整指南</a></h3>
+      <div class="book-card-en">C++ Templates: The Complete Guide</div>
+      <div class="book-card-by">David Vandevoorde、Nicolai M. Josuttis、Douglas Gregor</div>
+      <p class="book-card-desc">从函数模板到元编程与表达式模板，理解模板机制与泛型库设计。</p>
+      <div class="book-card-stats">
+<span><b>28</b> 章</span><span><b>5</b> 附录</span><span><b>26.7</b> 万字</span><span><b>10</b> 幅图</span>      </div>
+      <div class="book-card-actions">
+        <a class="shelf-btn primary" href="https://juanniaoxx.github.io/Cpp_Templates-Chinese-Version/" target="_blank" rel="noopener">开始阅读</a>
+        <a class="shelf-btn" href="https://juanniaoxx.github.io/Cpp_Templates-Chinese-Version/contents/" target="_blank" rel="noopener">目录</a>
+        <a class="shelf-btn" href="https://github.com/juanniaoxx/Cpp_Templates-Chinese-Version" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </article>
+    <article class="book-card" data-cat="cpp" data-search="c++ 并发编程实战 c++ concurrency in action c++ concurrency anthony williams c++ 并发 多线程 内存模型 原子操作 无锁 线程池 同步 c++11 c++ 语言与工程">
+      <div class="book-card-top">
+        <span class="book-card-no">07</span>
+        <span class="book-card-abbr">C++ Concurrency</span>
+      </div>
+      <h3 class="book-card-title"><a href="https://juanniaoxx.github.io/C-Concurrency-in-Action-Chinese-Version/" target="_blank" rel="noopener">C++ 并发编程实战</a></h3>
+      <div class="book-card-en">C++ Concurrency in Action</div>
+      <div class="book-card-by">Anthony Williams</div>
+      <p class="book-card-desc">内存模型、同步原语、无锁结构与并发设计，C++11 多线程实战。</p>
+      <div class="book-card-stats">
+<span><b>10</b> 章</span><span><b>4</b> 附录</span><span><b>20.0</b> 万字</span><span><b>20</b> 幅图</span>      </div>
+      <div class="book-card-actions">
+        <a class="shelf-btn primary" href="https://juanniaoxx.github.io/C-Concurrency-in-Action-Chinese-Version/" target="_blank" rel="noopener">开始阅读</a>
+        <a class="shelf-btn" href="https://juanniaoxx.github.io/C-Concurrency-in-Action-Chinese-Version/contents/" target="_blank" rel="noopener">目录</a>
+        <a class="shelf-btn" href="https://github.com/juanniaoxx/C-Concurrency-in-Action-Chinese-Version" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </article>
+    <article class="book-card" data-cat="cpp" data-search="stl源码剖析 the annotated stl sources stl 侯捷 stl sgi 源码 配置器 迭代器 traits 容器 算法 仿函数 配接器 侯捷 c++ 语言与工程">
+      <div class="book-card-top">
+        <span class="book-card-no">08</span>
+        <span class="book-card-abbr">STL</span>
+      </div>
+      <h3 class="book-card-title"><a href="https://juanniaoxx.github.io/STL-/" target="_blank" rel="noopener">STL源码剖析</a></h3>
+      <div class="book-card-en">The Annotated STL Sources</div>
+      <div class="book-card-by">侯捷</div>
+      <p class="book-card-desc">逐行剖析 SGI STL 的配置器、迭代器、容器与算法，并标注现代 C++ 差异。</p>
+      <div class="book-card-stats">
+<span><b>8</b> 章</span><span><b>10.1</b> 万字</span><span><b>133</b> 幅图</span>      </div>
+      <div class="book-card-actions">
+        <a class="shelf-btn primary" href="https://juanniaoxx.github.io/STL-/" target="_blank" rel="noopener">开始阅读</a>
+        <a class="shelf-btn" href="https://juanniaoxx.github.io/STL-/contents/" target="_blank" rel="noopener">目录</a>
+        <a class="shelf-btn" href="https://github.com/juanniaoxx/STL-" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </article>
+  </div>
+</section>
+<section class="shelf-section" data-cat="data">
+  <div class="shelf-section-head">
+    <h2>数据、网络与算法</h2>
+    <span>Data, Networks & Algorithms</span>
+  </div>
+  <div class="book-grid">
+    <article class="book-card" data-cat="data" data-search="数据库系统概念 database system concepts db concepts abraham silberschatz、henry f. korth、s. sudarshan 数据库 关系模型 sql 范式 索引 查询优化 事务 并发控制 恢复 分布式 区块链 数据、网络与算法">
+      <div class="book-card-top">
+        <span class="book-card-no">09</span>
+        <span class="book-card-abbr">DB Concepts</span>
+      </div>
+      <h3 class="book-card-title"><a href="https://juanniaoxx.github.io/CMU15445_Book/" target="_blank" rel="noopener">数据库系统概念</a></h3>
+      <div class="book-card-en">Database System Concepts</div>
+      <div class="book-card-by">Abraham Silberschatz、Henry F. Korth、S. Sudarshan</div>
+      <p class="book-card-desc">关系模型、SQL、存储索引、查询优化与事务，数据库课程与内核入门。</p>
+      <div class="book-card-stats">
+<span><b>26</b> 章</span><span><b>70.0</b> 万字</span><span><b>288</b> 幅图</span>      </div>
+      <div class="book-card-actions">
+        <a class="shelf-btn primary" href="https://juanniaoxx.github.io/CMU15445_Book/" target="_blank" rel="noopener">开始阅读</a>
+        <a class="shelf-btn" href="https://juanniaoxx.github.io/CMU15445_Book/contents/" target="_blank" rel="noopener">目录</a>
+        <a class="shelf-btn" href="https://github.com/juanniaoxx/CMU15445_Book" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </article>
+    <article class="book-card" data-cat="data" data-search="数据密集型应用系统设计 designing data-intensive applications ddia martin kleppmann 分布式系统 数据系统 复制 分区 事务 一致性 共识 批处理 流处理 架构 数据、网络与算法">
+      <div class="book-card-top">
+        <span class="book-card-no">10</span>
+        <span class="book-card-abbr">DDIA</span>
+      </div>
+      <h3 class="book-card-title"><a href="https://juanniaoxx.github.io/DDIA-Chinese/" target="_blank" rel="noopener">数据密集型应用系统设计</a></h3>
+      <div class="book-card-en">Designing Data-Intensive Applications</div>
+      <div class="book-card-by">Martin Kleppmann</div>
+      <p class="book-card-desc">可靠性、可扩展性、可维护性三条主线，串起复制、分区、事务与流处理。</p>
+      <div class="book-card-stats">
+<span><b>12</b> 章</span><span><b>28.9</b> 万字</span><span><b>89</b> 幅图</span>      </div>
+      <div class="book-card-actions">
+        <a class="shelf-btn primary" href="https://juanniaoxx.github.io/DDIA-Chinese/" target="_blank" rel="noopener">开始阅读</a>
+        <a class="shelf-btn" href="https://juanniaoxx.github.io/DDIA-Chinese/contents/" target="_blank" rel="noopener">目录</a>
+        <a class="shelf-btn" href="https://github.com/juanniaoxx/DDIA-Chinese" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </article>
+    <article class="book-card" data-cat="data" data-search="计算机网络：自顶向下方法 computer networking: a top-down approach computer networking james f. kurose、keith w. ross 计算机网络 协议 应用层 运输层 网络层 链路层 无线 网络安全 tcp ip 数据、网络与算法">
+      <div class="book-card-top">
+        <span class="book-card-no">11</span>
+        <span class="book-card-abbr">Computer Networking</span>
+      </div>
+      <h3 class="book-card-title"><a href="https://juanniaoxx.github.io/ComputerNetwork_Top_to_Down_Chinese/" target="_blank" rel="noopener">计算机网络：自顶向下方法</a></h3>
+      <div class="book-card-en">Computer Networking: A Top-Down Approach</div>
+      <div class="book-card-by">James F. Kurose、Keith W. Ross</div>
+      <p class="book-card-desc">自顶向下从应用层走到链路层，图解协议与网络设计，配 MathJax 公式。</p>
+      <div class="book-card-stats">
+<span><b>8</b> 章</span><span><b>32.1</b> 万字</span><span><b>264</b> 幅图</span>      </div>
+      <div class="book-card-actions">
+        <a class="shelf-btn primary" href="https://juanniaoxx.github.io/ComputerNetwork_Top_to_Down_Chinese/" target="_blank" rel="noopener">开始阅读</a>
+        <a class="shelf-btn" href="https://juanniaoxx.github.io/ComputerNetwork_Top_to_Down_Chinese/contents/" target="_blank" rel="noopener">目录</a>
+        <a class="shelf-btn" href="https://github.com/juanniaoxx/ComputerNetwork_Top_to_Down_Chinese" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </article>
+    <article class="book-card" data-cat="data" data-search="破解编程面试：189 道编程题与解答 cracking the coding interview, 6th edition ctci gayle laakmann mcdowell 算法 面试 数据结构 数组 链表 树 图 动态规划 系统设计 题解 ctci 数据、网络与算法">
+      <div class="book-card-top">
+        <span class="book-card-no">12</span>
+        <span class="book-card-abbr">CTCI</span>
+      </div>
+      <h3 class="book-card-title"><a href="https://juanniaoxx.github.io/CTCI-Chinese-Version/" target="_blank" rel="noopener">破解编程面试：189 道编程题与解答</a></h3>
+      <div class="book-card-en">Cracking the Coding Interview, 6th Edition</div>
+      <div class="book-card-by">Gayle Laakmann McDowell</div>
+      <p class="book-card-desc">189 道面试题配折叠提示与多解，按专题组织，面试准备的一站式题集。</p>
+      <div class="book-card-stats">
+<span><b>29</b> 章</span><span><b>189</b> 道题</span><span><b>28.6</b> 万字</span><span><b>97</b> 幅图</span>      </div>
+      <div class="book-card-actions">
+        <a class="shelf-btn primary" href="https://juanniaoxx.github.io/CTCI-Chinese-Version/" target="_blank" rel="noopener">开始阅读</a>
+        <a class="shelf-btn" href="https://juanniaoxx.github.io/CTCI-Chinese-Version/contents/" target="_blank" rel="noopener">目录</a>
+        <a class="shelf-btn" href="https://github.com/juanniaoxx/CTCI-Chinese-Version" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="shelf-routes">
+  <div class="shelf-section-head">
+    <h2>三条阅读路线</h2>
+    <span>Reading Paths</span>
+  </div>
+  <div class="route-grid">
+    <div class="route-card">
+      <div class="route-name">系统方向</div>
+      <div class="route-chain">
+<a href="https://juanniaoxx.github.io/OSTEP_Chinese/" target="_blank" rel="noopener" title="操作系统：三个简单部分">OSTEP</a><span>→</span><a href="https://juanniaoxx.github.io/APUN-Chinese/" target="_blank" rel="noopener" title="UNIX 环境高级编程">APUE</a><span>→</span><a href="https://juanniaoxx.github.io/Linux-UNIX-/" target="_blank" rel="noopener" title="Linux/UNIX 系统编程接口">TLPI</a>      </div>
+      <p>先理解操作系统为什么这样设计，再落到系统调用与接口手册。</p>
+    </div>
+    <div class="route-card">
+      <div class="route-name">C++ 方向</div>
+      <div class="route-chain">
+<a href="https://juanniaoxx.github.io/C-Primer_Chinese/" target="_blank" rel="noopener" title="C++ Primer 第 5 版">C++ Primer</a><span>→</span><a href="https://juanniaoxx.github.io/Effective-morden-C-Chinese-Version/" target="_blank" rel="noopener" title="Effective C++ 双卷中文译注">Effective C++</a><span>→</span><a href="https://juanniaoxx.github.io/Cpp_Templates-Chinese-Version/" target="_blank" rel="noopener" title="C++ 模板：完整指南">C++ Templates</a><span>→</span><a href="https://juanniaoxx.github.io/C-Concurrency-in-Action-Chinese-Version/" target="_blank" rel="noopener" title="C++ 并发编程实战">C++ Concurrency</a><span>→</span><a href="https://juanniaoxx.github.io/STL-/" target="_blank" rel="noopener" title="STL源码剖析">STL</a>      </div>
+      <p>从语言入门到工程实践、模板与并发，最后读 STL 源码。</p>
+    </div>
+    <div class="route-card">
+      <div class="route-name">数据与算法</div>
+      <div class="route-chain">
+<a href="https://juanniaoxx.github.io/CMU15445_Book/" target="_blank" rel="noopener" title="数据库系统概念">DB Concepts</a><span>→</span><a href="https://juanniaoxx.github.io/DDIA-Chinese/" target="_blank" rel="noopener" title="数据密集型应用系统设计">DDIA</a><span>→</span><a href="https://juanniaoxx.github.io/ComputerNetwork_Top_to_Down_Chinese/" target="_blank" rel="noopener" title="计算机网络：自顶向下方法">Computer Networking</a><span>→</span><a href="https://juanniaoxx.github.io/CTCI-Chinese-Version/" target="_blank" rel="noopener" title="破解编程面试：189 道编程题与解答">CTCI</a>      </div>
+      <p>从数据库与数据系统，到网络协议栈，再到算法面试。</p>
+    </div>
+  </div>
+</section>
+
+<div class="shelf-foot">
+  <p>所有站点共用一套排版：全文检索、浅色/深色模式、字号调节、插图放大与代码复制。</p>
+  <p>译文仅供学习交流，原书版权归原作者与出版方所有。</p>
+</div>

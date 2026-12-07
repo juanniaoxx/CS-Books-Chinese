@@ -1,0 +1,77 @@
+# 计算机书库
+
+十二本计算机经典教材的中文译注，收进同一架书。
+
+**在线阅读**：<https://juanniaoxx.github.io/CS-Books-Chinese/>　·　**全部书目**：<https://juanniaoxx.github.io/CS-Books-Chinese/catalog/>
+
+书库本身不存放正文，只做索引：每本书都有独立站点，保留封面、分卷目录、术语表与全文检索；这里按主题把它们排好，一页直达。
+
+![计算机书库首页](preview.png)
+
+## 收录书目
+
+| 分类 | 书目 |
+| --- | --- |
+| 系统与底层 | [操作系统：三个简单部分](https://juanniaoxx.github.io/OSTEP_Chinese/) · [UNIX 环境高级编程](https://juanniaoxx.github.io/APUN-Chinese/) · [Linux/UNIX 系统编程接口](https://juanniaoxx.github.io/Linux-UNIX-/) |
+| C++ 语言与工程 | [C++ Primer 第 5 版](https://juanniaoxx.github.io/C-Primer_Chinese/) · [Effective C++ 双卷](https://juanniaoxx.github.io/Effective-morden-C-Chinese-Version/) · [C++ 模板：完整指南](https://juanniaoxx.github.io/Cpp_Templates-Chinese-Version/) · [C++ 并发编程实战](https://juanniaoxx.github.io/C-Concurrency-in-Action-Chinese-Version/) · [STL 源码剖析](https://juanniaoxx.github.io/STL-/) |
+| 数据、网络与算法 | [数据库系统概念](https://juanniaoxx.github.io/CMU15445_Book/) · [数据密集型应用系统设计](https://juanniaoxx.github.io/DDIA-Chinese/) · [计算机网络：自顶向下方法](https://juanniaoxx.github.io/ComputerNetwork_Top_to_Down_Chinese/) · [破解编程面试](https://juanniaoxx.github.io/CTCI-Chinese-Version/) |
+
+共 282 章、约 409 万字、1372 幅插图。
+
+## 目录结构
+
+```text
+books.yml                 书目数据：书名、作者、链接、统计、导读文案（唯一数据源）
+scripts/
+  build_shelf.py          生成 docs/index.md、docs/catalog.md 与各书 README.md
+  templates/              首页、总表、README 模板
+docs/
+  index.md                书架首页（生成）
+  catalog.md              全部书目（生成）
+  about.md                关于书库
+  assets/                 样式、脚本、字体、图标
+overrides/                Material 主题覆写（页头、404）
+mkdocs.yml                站点配置
+.github/workflows/        构建并发布到 GitHub Pages
+```
+
+## 本地预览
+
+```bash
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+
+.venv/bin/mkdocs serve        # http://127.0.0.1:8000/CS-Books-Chinese/
+```
+
+只构建静态文件：
+
+```bash
+.venv/bin/mkdocs build --strict
+```
+
+构建产物在 `site/`。
+
+## 维护书目
+
+1. 在 `books.yml` 中增删或修改书目（分类、链接、统计、导读、阅读路线）。
+2. 在仓库根目录重新生成页面与各书 README：
+
+```bash
+python3 scripts/build_shelf.py             # 生成书库页面 + 各书 README
+python3 scripts/build_shelf.py --site-only # 只生成书库页面
+```
+
+各书的卷、章结构会从相邻项目的 `book.yml`（没有则 `docs/contents.md`）读取；只维护书库站点时可加 `--site-only`。
+
+## 发布到 GitHub Pages
+
+1. 新建仓库 `CS-Books-Chinese`，推送到 `main`；
+2. 仓库 **Settings → Pages → Source** 选择 **GitHub Actions**；
+3. 推送后 `.github/workflows/deploy.yml` 会自动执行 `mkdocs build --strict` 并发布 `site/`。
+
+若仓库名不同，同步修改 `mkdocs.yml` 的 `site_url`、`books.yml` 的 `site.url`，以及各书 `overrides/partials/header.html` 中的「书库」链接；改完运行 `python3 scripts/build_shelf.py` 重写各书 README 中的导航链接。
+
+## 版权
+
+各书译文仅供学习交流，原书版权归原作者与出版方所有，请勿用于商业用途。
