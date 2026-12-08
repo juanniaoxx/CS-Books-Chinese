@@ -10,21 +10,21 @@ hide:
   <h1>计算机经典<span class="hero-dot"> · </span><span class="hero-sub">中文书库</span></h1>
   <div class="cover-en">A Chinese Reading Shelf for Classic Computer Science Books</div>
   <div class="cover-rule"></div>
-  <p class="shelf-lead">十二本计算机经典的中文译注，按主题排成一架书，一页直达。</p>
+  <p class="shelf-lead">十三本计算机经典的中文译注，按主题排成一架书，一页直达。</p>
   <div class="cover-stats">
-    <span><b>12</b> 本书</span>
-    <span><b>282</b> 章</span>
-    <span><b>408.9</b> 万字</span>
-    <span><b>1,372</b> 幅插图</span>
+    <span><b>13</b> 本书</span>
+    <span><b>307</b> 章</span>
+    <span><b>442.2</b> 万字</span>
+    <span><b>1,520</b> 幅插图</span>
   </div>
 </div>
 
 <div class="shelf-tools">
   <div class="shelf-filters" role="group" aria-label="按主题筛选">
-    <button type="button" class="shelf-chip is-on" data-filter="all">全部<i>12</i></button>
+    <button type="button" class="shelf-chip is-on" data-filter="all">全部<i>13</i></button>
     <button type="button" class="shelf-chip" data-filter="systems">系统与底层<i>3</i></button>
     <button type="button" class="shelf-chip" data-filter="cpp">C++ 语言与工程<i>5</i></button>
-    <button type="button" class="shelf-chip" data-filter="data">数据、网络与算法<i>4</i></button>
+    <button type="button" class="shelf-chip" data-filter="data">数据、网络与算法<i>5</i></button>
   </div>
   <label class="shelf-search">
     <span class="shelf-search-icon" aria-hidden="true"></span>
@@ -226,9 +226,26 @@ hide:
         <a class="shelf-btn" href="https://github.com/juanniaoxx-books/DDIA-Chinese" target="_blank" rel="noopener">GitHub</a>
       </div>
     </article>
-    <article class="book-card" data-cat="data" data-search="计算机网络：自顶向下方法 computer networking: a top-down approach computer networking james f. kurose、keith w. ross 计算机网络 协议 应用层 运输层 网络层 链路层 无线 网络安全 tcp ip 数据、网络与算法">
+    <article class="book-card" data-cat="data" data-search="算法导论 introduction to algorithms, fourth edition clrs thomas h. cormen、charles e. leiserson、ronald l. rivest、clifford stein 算法 数据结构 排序 分治 动态规划 贪心 摊还分析 红黑树 b树 图算法 最短路径 最大流 匹配 clrs 数据、网络与算法">
       <div class="book-card-top">
         <span class="book-card-no">11</span>
+        <span class="book-card-abbr">CLRS</span>
+      </div>
+      <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/CLRS-Chinese/" target="_blank" rel="noopener">算法导论</a></h3>
+      <div class="book-card-en">Introduction to Algorithms, Fourth Edition</div>
+      <div class="book-card-by">Thomas H. Cormen、Charles E. Leiserson、Ronald L. Rivest、Clifford Stein</div>
+      <p class="book-card-desc">从插入排序到最大流，用循环不变式、递归式与摊还分析串起算法设计与分析。</p>
+      <div class="book-card-stats">
+<span><b>25</b> 章</span><span><b>33.3</b> 万字</span><span><b>148</b> 幅图</span>      </div>
+      <div class="book-card-actions">
+        <a class="shelf-btn primary" href="https://juanniaoxx-books.github.io/CLRS-Chinese/" target="_blank" rel="noopener">开始阅读</a>
+        <a class="shelf-btn" href="https://juanniaoxx-books.github.io/CLRS-Chinese/contents/" target="_blank" rel="noopener">目录</a>
+        <a class="shelf-btn" href="https://github.com/juanniaoxx-books/CLRS-Chinese" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </article>
+    <article class="book-card" data-cat="data" data-search="计算机网络：自顶向下方法 computer networking: a top-down approach computer networking james f. kurose、keith w. ross 计算机网络 协议 应用层 运输层 网络层 链路层 无线 网络安全 tcp ip 数据、网络与算法">
+      <div class="book-card-top">
+        <span class="book-card-no">12</span>
         <span class="book-card-abbr">Computer Networking</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/ComputerNetwork_Top_to_Down_Chinese/" target="_blank" rel="noopener">计算机网络：自顶向下方法</a></h3>
@@ -245,7 +262,7 @@ hide:
     </article>
     <article class="book-card" data-cat="data" data-search="破解编程面试：189 道编程题与解答 cracking the coding interview, 6th edition ctci gayle laakmann mcdowell 算法 面试 数据结构 数组 链表 树 图 动态规划 系统设计 题解 ctci 数据、网络与算法">
       <div class="book-card-top">
-        <span class="book-card-no">12</span>
+        <span class="book-card-no">13</span>
         <span class="book-card-abbr">CTCI</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/CTCI-Chinese-Version/" target="_blank" rel="noopener">破解编程面试：189 道编程题与解答</a></h3>

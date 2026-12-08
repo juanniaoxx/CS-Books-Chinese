@@ -11,7 +11,7 @@ site:
   hero_title: 计算机经典
   hero_sub: 中文书库
   en: A Chinese Reading Shelf for Classic Computer Science Books
-  description: 十二本计算机经典的中文译注，按主题排成一架书，一页直达。
+  description: 十三本计算机经典的中文译注，按主题排成一架书，一页直达。
   url: https://juanniaoxx.github.io/CS-Books-Chinese/
   repo: https://github.com/juanniaoxx/CS-Books-Chinese
 
@@ -419,6 +419,49 @@ books:
       - {label: 第 1 卷, zh: 数据系统基础, en: Foundations of Data Systems, span: 第 1–4 章, count: 4}
       - {label: 第 2 卷, zh: 分布式数据, en: Distributed Data, span: 第 5–9 章, count: 5}
       - {label: 第 3 卷, zh: 派生数据, en: Derived Data, span: 第 10–12 章, count: 3}
+
+  - id: clrs
+    dir: 算法导论
+    title: 算法导论
+    en: "Introduction to Algorithms, Fourth Edition"
+    abbr: CLRS
+    authors: Thomas H. Cormen、Charles E. Leiserson、Ronald L. Rivest、Clifford Stein
+    edition: 第四版
+    publisher: MIT Press, 2022
+    category: data
+    pages: https://juanniaoxx-books.github.io/CLRS-Chinese/
+    repo: https://github.com/juanniaoxx-books/CLRS-Chinese
+    stats:
+      chapters: 25
+      sections: 169
+      words: 33.3
+      figures: 148
+      tables: 8
+      terms: 1423
+    tagline: 从插入排序到最大流，用循环不变式、递归式与摊还分析串起算法设计与分析。
+    tags: 算法 数据结构 排序 分治 动态规划 贪心 摊还分析 红黑树 B树 图算法 最短路径 最大流 匹配 CLRS
+    intro:
+      - 《算法导论》第四版是算法领域的标准教材。它不只给出算法，还解释怎样证明算法正确、怎样分析运行时间，以及怎样把同一套设计技术迁移到新问题上。全书以伪代码描述算法，强调可读性与可分析性，而不是绑定某一种编程语言。
+      - 本译本保留第 I–VI 部分（第 1–25 章）与附录 A–D，收录全部练习（Exercises）与问题（Problems）。伪代码用自定义 Pygments lexer 高亮，插图按原书编号裁切，公式由 MathJax 渲染。
+    audience: 计算机专业本科生与研究生；准备算法课程、考研或算法面试的读者；想系统补齐算法设计与分析框架的工程师。
+    reading:
+      - 第 1–5 章打基础：插入排序、归并排序、运行时间、递归式与概率分析。
+      - 第 6–9 章排序与顺序统计量，第 10–13 章基本数据结构与平衡树。
+      - 第 14–16 章动态规划、贪心与摊还分析，第 17–19 章高级数据结构。
+      - 第 20–25 章图算法：遍历、最小生成树、最短路径、最大流与匹配；附录 A–D 可随用随查。
+    extent: 正文第 1–25 章与附录 A–D 全译；Preface、第 VII 部分（第 26–35 章）与 Bibliography 未收录。
+    features:
+      - 25 章正文 + 4 个数学附录，全部练习与 Problems 保留，题号沿用原书。
+      - 148 幅插图按原书图号裁切；伪代码使用专用 Pygments lexer 与配色。
+      - 术语表从原书 Index 抽取 1423 条，支持中英文反查。
+    volumes:
+      - {label: 第 1 卷, zh: 基础, en: Foundations, span: 第 1–5 章, count: 5}
+      - {label: 第 2 卷, zh: 排序与顺序统计量, en: Sorting and Order Statistics, span: 第 6–9 章, count: 4}
+      - {label: 第 3 卷, zh: 数据结构, en: Data Structures, span: 第 10–13 章, count: 4}
+      - {label: 第 4 卷, zh: 高级设计与分析技术, en: Advanced Design and Analysis Techniques, span: 第 14–16 章, count: 3}
+      - {label: 第 5 卷, zh: 高级数据结构, en: Advanced Data Structures, span: 第 17–19 章, count: 3}
+      - {label: 第 6 卷, zh: 图算法, en: Graph Algorithms, span: 第 20–25 章, count: 6}
+      - {label: 附录, zh: 数学基础, en: Mathematical Background, span: 附录 A–D, count: 4}
 
   - id: networking
     dir: 计算机网络自顶向下

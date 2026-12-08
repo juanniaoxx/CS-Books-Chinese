@@ -8,7 +8,7 @@ hide:
 
 # 全部书目
 
-<p class="page-lead">12 本书，按主题分为三组。每一行都给出在线阅读、完整目录、术语表与源码入口。</p>
+<p class="page-lead">13 本书，按主题分为三组。每一行都给出在线阅读、完整目录、术语表与源码入口。</p>
 
 ## 系统与底层
 
@@ -40,12 +40,13 @@ hide:
 | --- | --- | --- | --- |
 | **[数据库系统概念](https://juanniaoxx-books.github.io/CMU15445_Book/)**<br><span class="catalog-en">Database System Concepts</span> | Abraham Silberschatz、Henry F. Korth、S. Sudarshan | 26 章 · 70.0 万字<br>288 幅图 · 919 术语 | [阅读](https://juanniaoxx-books.github.io/CMU15445_Book/) · [目录](https://juanniaoxx-books.github.io/CMU15445_Book/contents/) · [术语](https://juanniaoxx-books.github.io/CMU15445_Book/glossary/) · [源码](https://github.com/juanniaoxx-books/CMU15445_Book) |
 | **[数据密集型应用系统设计](https://juanniaoxx-books.github.io/DDIA-Chinese/)**<br><span class="catalog-en">Designing Data-Intensive Applications</span> | Martin Kleppmann | 12 章 · 28.9 万字<br>89 幅图 · 199 术语 | [阅读](https://juanniaoxx-books.github.io/DDIA-Chinese/) · [目录](https://juanniaoxx-books.github.io/DDIA-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/DDIA-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/DDIA-Chinese) |
+| **[算法导论](https://juanniaoxx-books.github.io/CLRS-Chinese/)**<br><span class="catalog-en">Introduction to Algorithms, Fourth Edition</span> | Thomas H. Cormen、Charles E. Leiserson、Ronald L. Rivest、Clifford Stein | 25 章 · 33.3 万字<br>148 幅图 · 1423 术语 | [阅读](https://juanniaoxx-books.github.io/CLRS-Chinese/) · [目录](https://juanniaoxx-books.github.io/CLRS-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/CLRS-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/CLRS-Chinese) |
 | **[计算机网络：自顶向下方法](https://juanniaoxx-books.github.io/ComputerNetwork_Top_to_Down_Chinese/)**<br><span class="catalog-en">Computer Networking: A Top-Down Approach</span> | James F. Kurose、Keith W. Ross | 8 章 · 32.1 万字<br>264 幅图 · 496 术语 | [阅读](https://juanniaoxx-books.github.io/ComputerNetwork_Top_to_Down_Chinese/) · [目录](https://juanniaoxx-books.github.io/ComputerNetwork_Top_to_Down_Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/ComputerNetwork_Top_to_Down_Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/ComputerNetwork_Top_to_Down_Chinese) |
 | **[破解编程面试：189 道编程题与解答](https://juanniaoxx-books.github.io/CTCI-Chinese-Version/)**<br><span class="catalog-en">Cracking the Coding Interview, 6th Edition</span> | Gayle Laakmann McDowell | 29 章 · 28.6 万字<br>97 幅图 · 460 术语 · 189 题 | [阅读](https://juanniaoxx-books.github.io/CTCI-Chinese-Version/) · [目录](https://juanniaoxx-books.github.io/CTCI-Chinese-Version/contents/) · [术语](https://juanniaoxx-books.github.io/CTCI-Chinese-Version/glossary/) · [源码](https://github.com/juanniaoxx-books/CTCI-Chinese-Version) |
 
 
 <div class="shelf-foot">
-  <p>共 12 本 · 282 章 · 408.9 万字 · 1,372 幅插图。</p>
+  <p>共 13 本 · 307 章 · 442.2 万字 · 1,520 幅插图。</p>
   <p>译文仅供学习交流，原书版权归原作者与出版方所有。</p>
 </div>
 </div>
