@@ -10,19 +10,19 @@ hide:
   <h1>计算机经典<span class="hero-dot"> · </span><span class="hero-sub">中文书库</span></h1>
   <div class="cover-en">A Chinese Reading Shelf for Classic Computer Science Books</div>
   <div class="cover-rule"></div>
-  <p class="shelf-lead">十三本计算机经典的中文译注，按主题排成一架书，一页直达。</p>
+  <p class="shelf-lead">十四本计算机经典的中文译注，按主题排成一架书，一页直达。</p>
   <div class="cover-stats">
-    <span><b>13</b> 本书</span>
-    <span><b>307</b> 章</span>
-    <span><b>442.2</b> 万字</span>
-    <span><b>1,520</b> 幅插图</span>
+    <span><b>14</b> 本书</span>
+    <span><b>319</b> 章</span>
+    <span><b>477.9</b> 万字</span>
+    <span><b>1,851</b> 幅插图</span>
   </div>
 </div>
 
 <div class="shelf-tools">
   <div class="shelf-filters" role="group" aria-label="按主题筛选">
-    <button type="button" class="shelf-chip is-on" data-filter="all">全部<i>13</i></button>
-    <button type="button" class="shelf-chip" data-filter="systems">系统与底层<i>3</i></button>
+    <button type="button" class="shelf-chip is-on" data-filter="all">全部<i>14</i></button>
+    <button type="button" class="shelf-chip" data-filter="systems">系统与底层<i>4</i></button>
     <button type="button" class="shelf-chip" data-filter="cpp">C++ 语言与工程<i>5</i></button>
     <button type="button" class="shelf-chip" data-filter="data">数据、网络与算法<i>5</i></button>
   </div>
@@ -91,6 +91,23 @@ hide:
         <a class="shelf-btn" href="https://github.com/juanniaoxx-books/Linux-UNIX-" target="_blank" rel="noopener">GitHub</a>
       </div>
     </article>
+    <article class="book-card" data-cat="systems" data-search="深入理解计算机系统 computer systems: a programmer&#x27;s perspective csapp randal e. bryant、david r. o&#x27; hallaron 计算机系统 csapp 体系结构 汇编 存储层次 链接 虚拟内存 网络编程 并发编程 系统与底层">
+      <div class="book-card-top">
+        <span class="book-card-no">04</span>
+        <span class="book-card-abbr">CSAPP</span>
+      </div>
+      <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/CSAPP-Chinese/" target="_blank" rel="noopener">深入理解计算机系统</a></h3>
+      <div class="book-card-en">Computer Systems: A Programmer's Perspective</div>
+      <div class="book-card-by">Randal E. Bryant、David R. O' Hallaron</div>
+      <p class="book-card-desc">从一条 hello 程序到并发与网络，沿「程序员视角」把计算机系统跑通一遍。</p>
+      <div class="book-card-stats">
+<span><b>12</b> 章</span><span><b>35.7</b> 万字</span><span><b>331</b> 幅图</span>      </div>
+      <div class="book-card-actions">
+        <a class="shelf-btn primary" href="https://juanniaoxx-books.github.io/CSAPP-Chinese/" target="_blank" rel="noopener">开始阅读</a>
+        <a class="shelf-btn" href="https://juanniaoxx-books.github.io/CSAPP-Chinese/contents/" target="_blank" rel="noopener">目录</a>
+        <a class="shelf-btn" href="https://github.com/juanniaoxx-books/CSAPP-Chinese" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </article>
   </div>
 </section>
 <section class="shelf-section" data-cat="cpp">
@@ -101,7 +118,7 @@ hide:
   <div class="book-grid">
     <article class="book-card" data-cat="cpp" data-search="c++ primer 第 5 版 c++ primer, fifth edition c++ primer stanley b. lippman、josée lajoie、barbara e. moo c++ 语言入门 标准库 容器 泛型 面向对象 模板 c++11 primer c++ 语言与工程">
       <div class="book-card-top">
-        <span class="book-card-no">04</span>
+        <span class="book-card-no">05</span>
         <span class="book-card-abbr">C++ Primer</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/C-Primer_Chinese/" target="_blank" rel="noopener">C++ Primer 第 5 版</a></h3>
@@ -118,7 +135,7 @@ hide:
     </article>
     <article class="book-card" data-cat="cpp" data-search="effective c++ 双卷中文译注 effective c++ &amp; effective modern c++ effective c++ scott meyers c++ 工程实践 条款 最佳实践 智能指针 移动语义 lambda 并发 effective modern c++ 语言与工程">
       <div class="book-card-top">
-        <span class="book-card-no">05</span>
+        <span class="book-card-no">06</span>
         <span class="book-card-abbr">Effective C++</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Effective-morden-C-Chinese-Version/" target="_blank" rel="noopener">Effective C++ 双卷中文译注</a></h3>
@@ -135,7 +152,7 @@ hide:
     </article>
     <article class="book-card" data-cat="cpp" data-search="c++ 模板：完整指南 c++ templates: the complete guide c++ templates david vandevoorde、nicolai m. josuttis、douglas gregor c++ 模板 泛型编程 元编程 traits 变参模板 完美转发 模板特化 c++11 c++14 c++17 c++ 语言与工程">
       <div class="book-card-top">
-        <span class="book-card-no">06</span>
+        <span class="book-card-no">07</span>
         <span class="book-card-abbr">C++ Templates</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Cpp_Templates-Chinese-Version/" target="_blank" rel="noopener">C++ 模板：完整指南</a></h3>
@@ -152,7 +169,7 @@ hide:
     </article>
     <article class="book-card" data-cat="cpp" data-search="c++ 并发编程实战 c++ concurrency in action c++ concurrency anthony williams c++ 并发 多线程 内存模型 原子操作 无锁 线程池 同步 c++11 c++ 语言与工程">
       <div class="book-card-top">
-        <span class="book-card-no">07</span>
+        <span class="book-card-no">08</span>
         <span class="book-card-abbr">C++ Concurrency</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/C-Concurrency-in-Action-Chinese-Version/" target="_blank" rel="noopener">C++ 并发编程实战</a></h3>
@@ -169,7 +186,7 @@ hide:
     </article>
     <article class="book-card" data-cat="cpp" data-search="stl源码剖析 the annotated stl sources stl 侯捷 stl sgi 源码 配置器 迭代器 traits 容器 算法 仿函数 配接器 侯捷 c++ 语言与工程">
       <div class="book-card-top">
-        <span class="book-card-no">08</span>
+        <span class="book-card-no">09</span>
         <span class="book-card-abbr">STL</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/STL-/" target="_blank" rel="noopener">STL源码剖析</a></h3>
@@ -194,7 +211,7 @@ hide:
   <div class="book-grid">
     <article class="book-card" data-cat="data" data-search="数据库系统概念 database system concepts db concepts abraham silberschatz、henry f. korth、s. sudarshan 数据库 关系模型 sql 范式 索引 查询优化 事务 并发控制 恢复 分布式 区块链 数据、网络与算法">
       <div class="book-card-top">
-        <span class="book-card-no">09</span>
+        <span class="book-card-no">10</span>
         <span class="book-card-abbr">DB Concepts</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/CMU15445_Book/" target="_blank" rel="noopener">数据库系统概念</a></h3>
@@ -211,7 +228,7 @@ hide:
     </article>
     <article class="book-card" data-cat="data" data-search="数据密集型应用系统设计 designing data-intensive applications ddia martin kleppmann 分布式系统 数据系统 复制 分区 事务 一致性 共识 批处理 流处理 架构 数据、网络与算法">
       <div class="book-card-top">
-        <span class="book-card-no">10</span>
+        <span class="book-card-no">11</span>
         <span class="book-card-abbr">DDIA</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/DDIA-Chinese/" target="_blank" rel="noopener">数据密集型应用系统设计</a></h3>
@@ -228,7 +245,7 @@ hide:
     </article>
     <article class="book-card" data-cat="data" data-search="算法导论 introduction to algorithms, fourth edition clrs thomas h. cormen、charles e. leiserson、ronald l. rivest、clifford stein 算法 数据结构 排序 分治 动态规划 贪心 摊还分析 红黑树 b树 图算法 最短路径 最大流 匹配 clrs 数据、网络与算法">
       <div class="book-card-top">
-        <span class="book-card-no">11</span>
+        <span class="book-card-no">12</span>
         <span class="book-card-abbr">CLRS</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/CLRS-Chinese/" target="_blank" rel="noopener">算法导论</a></h3>
@@ -245,7 +262,7 @@ hide:
     </article>
     <article class="book-card" data-cat="data" data-search="计算机网络：自顶向下方法 computer networking: a top-down approach computer networking james f. kurose、keith w. ross 计算机网络 协议 应用层 运输层 网络层 链路层 无线 网络安全 tcp ip 数据、网络与算法">
       <div class="book-card-top">
-        <span class="book-card-no">12</span>
+        <span class="book-card-no">13</span>
         <span class="book-card-abbr">Computer Networking</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/ComputerNetwork_Top_to_Down_Chinese/" target="_blank" rel="noopener">计算机网络：自顶向下方法</a></h3>
@@ -262,7 +279,7 @@ hide:
     </article>
     <article class="book-card" data-cat="data" data-search="破解编程面试：189 道编程题与解答 cracking the coding interview, 6th edition ctci gayle laakmann mcdowell 算法 面试 数据结构 数组 链表 树 图 动态规划 系统设计 题解 ctci 数据、网络与算法">
       <div class="book-card-top">
-        <span class="book-card-no">13</span>
+        <span class="book-card-no">14</span>
         <span class="book-card-abbr">CTCI</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/CTCI-Chinese-Version/" target="_blank" rel="noopener">破解编程面试：189 道编程题与解答</a></h3>

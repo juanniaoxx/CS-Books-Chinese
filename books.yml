@@ -11,7 +11,7 @@ site:
   hero_title: 计算机经典
   hero_sub: 中文书库
   en: A Chinese Reading Shelf for Classic Computer Science Books
-  description: 十三本计算机经典的中文译注，按主题排成一架书，一页直达。
+  description: 十四本计算机经典的中文译注，按主题排成一架书，一页直达。
   url: https://juanniaoxx.github.io/CS-Books-Chinese/
   repo: https://github.com/juanniaoxx/CS-Books-Chinese
 
@@ -462,6 +462,45 @@ books:
       - {label: 第 5 卷, zh: 高级数据结构, en: Advanced Data Structures, span: 第 17–19 章, count: 3}
       - {label: 第 6 卷, zh: 图算法, en: Graph Algorithms, span: 第 20–25 章, count: 6}
       - {label: 附录, zh: 数学基础, en: Mathematical Background, span: 附录 A–D, count: 4}
+
+  - id: csapp
+    dir: CSAPP
+    title: 深入理解计算机系统
+    en: "Computer Systems: A Programmer's Perspective"
+    abbr: CSAPP
+    authors: Randal E. Bryant、David R. O' Hallaron
+    edition: 第三版
+    publisher: Pearson, 2016
+    category: systems
+    pages: https://juanniaoxx-books.github.io/CSAPP-Chinese/
+    repo: https://github.com/juanniaoxx-books/CSAPP-Chinese
+    stats:
+      chapters: 12
+      sections: 117
+      words: 35.7
+      figures: 331
+      tables: 78
+      terms: 372
+    tagline: 从一条 hello 程序到并发与网络，沿「程序员视角」把计算机系统跑通一遍。
+    tags: 计算机系统 CSAPP 体系结构 汇编 存储层次 链接 虚拟内存 网络编程 并发编程
+    intro:
+      - 《深入理解计算机系统》从程序员的角度讲计算机怎样执行程序：数据如何表示，指令如何生成，处理器、缓存、链接器与操作系统如何协作，再到虚拟内存、I/O、网络与并发。它把抽象概念落到真实机器与可运行代码上，是系统方向最著名的入门书之一。
+      - 本译本收录第三版第 1–12 章正文、Summary 与文献注记；原书的练习题（Practice Problem）、练习题解答与家庭作业不译。插图按原书图号裁切，代码清单（C、x86-64、Y86-64、HCL）转成可复制的代码块。
+    audience: 计算机专业本科生与研究生；准备操作系统、计算机组成等课程的读者；想补系统底层的程序员。
+    reading:
+      - 第 1 章是全书地图；第 2–6 章讲程序在单机上的表示与执行。
+      - 第 7–9 章 链接、异常控制流与虚拟内存，是理解程序生命周期的关键。
+      - 第 10–12 章 系统级 I/O、网络编程与并发编程，把程序放进更大的系统里。
+    extent: 正文第 1–12 章全译（3 卷 + 导览）；练习题、练习题解答、家庭作业未收录。
+    features:
+      - 12 章正文 + 331 幅插图，图、表编号沿用原书。
+      - C、x86-64、Y86-64 与 HCL 代码统一为带行号的代码块。
+      - 术语表 372 条，支持中英文反查。
+    volumes:
+      - {label: 导览, zh: 计算机系统漫游, en: A Tour of Computer Systems, span: 第 1 章, count: 1}
+      - {label: 第 1 卷, zh: 程序结构与执行, en: Program Structure and Execution, span: 第 2–6 章, count: 5}
+      - {label: 第 2 卷, zh: 在系统上运行程序, en: Running Programs on a System, span: 第 7–9 章, count: 3}
+      - {label: 第 3 卷, zh: 程序间的交互与通信, en: Interaction and Communication between Programs, span: 第 10–12 章, count: 3}
 
   - id: networking
     dir: 计算机网络自顶向下

@@ -8,7 +8,7 @@ hide:
 
 # 全部书目
 
-<p class="page-lead">13 本书，按主题分为三组。每一行都给出在线阅读、完整目录、术语表与源码入口。</p>
+<p class="page-lead">14 本书，按主题分为三组。每一行都给出在线阅读、完整目录、术语表与源码入口。</p>
 
 ## 系统与底层
 
@@ -19,6 +19,7 @@ hide:
 | **[操作系统：三个简单部分](https://juanniaoxx-books.github.io/OSTEP_Chinese/)**<br><span class="catalog-en">Operating Systems: Three Easy Pieces</span> | Remzi H. Arpaci-Dusseau、Andrea C. Arpaci-Dusseau | 40 章 · 35.2 万字<br>138 幅图 · 128 术语 | [阅读](https://juanniaoxx-books.github.io/OSTEP_Chinese/) · [目录](https://juanniaoxx-books.github.io/OSTEP_Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/OSTEP_Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/OSTEP_Chinese) |
 | **[UNIX 环境高级编程](https://juanniaoxx-books.github.io/APUN-Chinese/)**<br><span class="catalog-en">Advanced Programming in the UNIX Environment</span> | W. Richard Stevens、Stephen A. Rago | 21 章 · 33.0 万字<br>218 幅图 · 820 术语 | [阅读](https://juanniaoxx-books.github.io/APUN-Chinese/) · [目录](https://juanniaoxx-books.github.io/APUN-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/APUN-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/APUN-Chinese) |
 | **[Linux/UNIX 系统编程接口](https://juanniaoxx-books.github.io/Linux-UNIX-/)**<br><span class="catalog-en">The Linux Programming Interface</span> | Michael Kerrisk | 64 章 · 62.0 万字<br>115 幅图 · 1170 术语 | [阅读](https://juanniaoxx-books.github.io/Linux-UNIX-/) · [目录](https://juanniaoxx-books.github.io/Linux-UNIX-/contents/) · [术语](https://juanniaoxx-books.github.io/Linux-UNIX-/glossary/) · [源码](https://github.com/juanniaoxx-books/Linux-UNIX-) |
+| **[深入理解计算机系统](https://juanniaoxx-books.github.io/CSAPP-Chinese/)**<br><span class="catalog-en">Computer Systems: A Programmer's Perspective</span> | Randal E. Bryant、David R. O' Hallaron | 12 章 · 35.7 万字<br>331 幅图 · 372 术语 | [阅读](https://juanniaoxx-books.github.io/CSAPP-Chinese/) · [目录](https://juanniaoxx-books.github.io/CSAPP-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/CSAPP-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/CSAPP-Chinese) |
 
 ## C++ 语言与工程
 
@@ -46,7 +47,7 @@ hide:
 
 
 <div class="shelf-foot">
-  <p>共 13 本 · 307 章 · 442.2 万字 · 1,520 幅插图。</p>
+  <p>共 14 本 · 319 章 · 477.9 万字 · 1,851 幅插图。</p>
   <p>译文仅供学习交流，原书版权归原作者与出版方所有。</p>
 </div>
 </div>
