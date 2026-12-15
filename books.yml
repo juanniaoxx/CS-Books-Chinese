@@ -11,7 +11,7 @@ site:
   hero_title: 计算机经典
   hero_sub: 中文书库
   en: A Chinese Reading Shelf for Classic Computer Science Books
-  description: 十四本计算机经典的中文译注，按主题排成一架书，一页直达。
+  description: 十五本计算机经典的中文译注，按主题排成一架书，一页直达。
   url: https://juanniaoxx.github.io/CS-Books-Chinese/
   repo: https://github.com/juanniaoxx/CS-Books-Chinese
 
@@ -501,6 +501,42 @@ books:
       - {label: 第 1 卷, zh: 程序结构与执行, en: Program Structure and Execution, span: 第 2–6 章, count: 5}
       - {label: 第 2 卷, zh: 在系统上运行程序, en: Running Programs on a System, span: 第 7–9 章, count: 3}
       - {label: 第 3 卷, zh: 程序间的交互与通信, en: Interaction and Communication between Programs, span: 第 10–12 章, count: 3}
+
+  - id: sicp
+    dir: SICP
+    title: 计算机程序的构造和解释
+    en: "Structure and Interpretation of Computer Programs"
+    abbr: SICP
+    authors: Harold Abelson、Gerald Jay Sussman、Julie Sussman
+    edition: 第二版
+    publisher: MIT Press, 1996
+    category: systems
+    pages: https://juanniaoxx-books.github.io/SICP-Chinese/
+    repo: https://github.com/juanniaoxx-books/SICP-Chinese
+    stats:
+      chapters: 5
+      sections: 22
+      words: 23.4
+      figures: 83
+      tables: 5
+      terms: 267
+    tagline: 用 Scheme 从过程抽象、数据抽象一路走到元语言与寄存器机器，理解程序如何构造、语言如何被构造。
+    tags: 计算机程序 程序设计 抽象 递归 元语言 寄存器机器 并发 Scheme SICP
+    intro:
+      - 《计算机程序的构造和解释》是计算机科学教育的经典。它不把编程讲成语言语法和 API 清单，而是围绕「控制复杂度」讲抽象：过程抽象、数据抽象、模块化与状态、元语言抽象，最后构造寄存器机器与编译器。
+      - 本译本完整收录第二版第 1–5 章正文、脚注与**原书全部习题（1.1–5.52，共 356 题）**；五章按章平铺，不分卷。插图按原书图号裁切，Scheme 代码以可复制的代码块呈现。
+    audience: 计算机专业本科生与研究生；想真正理解程序设计与编程语言的人；愿意慢慢读、做习题的读者。
+    reading:
+      - 第 1 章 构造过程抽象：把程序设计当作构造抽象的过程。
+      - 第 2 章 构造数据抽象：从数据如何组合，到泛型操作与多层表示。
+      - 第 3 章 模块化、对象和状态：赋值、环境模型、可变数据、并发与流。
+      - 第 4 章 元语言抽象：元循环求值器、惰性求值与非确定性计算、逻辑编程。
+      - 第 5 章 寄存器机器里的计算：从寄存器机器模拟器到显式控制求值器与编译器。
+    extent: 正文第 1–5 章全译；原书全部习题保留；五章按章平铺，不分卷。
+    features:
+      - 5 章 22 节，23.4 万字；原书全部 356 道习题逐题译出。
+      - 83 幅插图、5 张表，图号沿用原书；Scheme 代码统一为代码块。
+      - 术语表 267 条，支持中英文反查。
 
   - id: networking
     dir: 计算机网络自顶向下
