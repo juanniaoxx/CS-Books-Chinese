@@ -10,21 +10,21 @@ hide:
   <h1>计算机经典<span class="hero-dot"> · </span><span class="hero-sub">中文书库</span></h1>
   <div class="cover-en">A Chinese Reading Shelf for Classic Computer Science Books</div>
   <div class="cover-rule"></div>
-  <p class="shelf-lead">十五本计算机经典的中文译注，按主题排成一架书，一页直达。</p>
+  <p class="shelf-lead">十六本计算机经典的中文译注，按主题排成一架书，一页直达。</p>
   <div class="cover-stats">
-    <span><b>15</b> 本书</span>
-    <span><b>324</b> 章</span>
-    <span><b>501.3</b> 万字</span>
+    <span><b>16</b> 本书</span>
+    <span><b>336</b> 章</span>
+    <span><b>511.8</b> 万字</span>
     <span><b>1,934</b> 幅插图</span>
   </div>
 </div>
 
 <div class="shelf-tools">
   <div class="shelf-filters" role="group" aria-label="按主题筛选">
-    <button type="button" class="shelf-chip is-on" data-filter="all">全部<i>15</i></button>
+    <button type="button" class="shelf-chip is-on" data-filter="all">全部<i>16</i></button>
     <button type="button" class="shelf-chip" data-filter="systems">系统与底层<i>5</i></button>
     <button type="button" class="shelf-chip" data-filter="cpp">C++ 语言与工程<i>5</i></button>
-    <button type="button" class="shelf-chip" data-filter="data">数据、网络与算法<i>5</i></button>
+    <button type="button" class="shelf-chip" data-filter="data">数据、网络与算法<i>6</i></button>
   </div>
   <label class="shelf-search">
     <span class="shelf-search-icon" aria-hidden="true"></span>
@@ -277,9 +277,26 @@ hide:
         <a class="shelf-btn" href="https://github.com/juanniaoxx-books/CLRS-Chinese" target="_blank" rel="noopener">GitHub</a>
       </div>
     </article>
-    <article class="book-card" data-cat="data" data-search="计算机网络：自顶向下方法 computer networking: a top-down approach computer networking james f. kurose、keith w. ross 计算机网络 协议 应用层 运输层 网络层 链路层 无线 网络安全 tcp ip 数据、网络与算法">
+    <article class="book-card" data-cat="data" data-search="深入浅出 sql head first sql head first sql lynn beighley sql 数据库 mysql 查询 表设计 连接 子查询 事务 安全 head first 数据、网络与算法">
       <div class="book-card-top">
         <span class="book-card-no">14</span>
+        <span class="book-card-abbr">Head First SQL</span>
+      </div>
+      <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Head-First-SQL-Chinese/" target="_blank" rel="noopener">深入浅出 SQL</a></h3>
+      <div class="book-card-en">Head First SQL</div>
+      <div class="book-card-by">Lynn Beighley</div>
+      <p class="book-card-desc">用对话、练习和接地气的例子学 SQL：从第一张表到 SELECT、连接、子查询、事务与安全。</p>
+      <div class="book-card-stats">
+<span><b>12</b> 章</span><span><b>10.5</b> 万字</span>      </div>
+      <div class="book-card-actions">
+        <a class="shelf-btn primary" href="https://juanniaoxx-books.github.io/Head-First-SQL-Chinese/" target="_blank" rel="noopener">开始阅读</a>
+        <a class="shelf-btn" href="https://juanniaoxx-books.github.io/Head-First-SQL-Chinese/contents/" target="_blank" rel="noopener">目录</a>
+        <a class="shelf-btn" href="https://github.com/juanniaoxx-books/Head-First-SQL-Chinese" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </article>
+    <article class="book-card" data-cat="data" data-search="计算机网络：自顶向下方法 computer networking: a top-down approach computer networking james f. kurose、keith w. ross 计算机网络 协议 应用层 运输层 网络层 链路层 无线 网络安全 tcp ip 数据、网络与算法">
+      <div class="book-card-top">
+        <span class="book-card-no">15</span>
         <span class="book-card-abbr">Computer Networking</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/ComputerNetwork_Top_to_Down_Chinese/" target="_blank" rel="noopener">计算机网络：自顶向下方法</a></h3>
@@ -296,7 +313,7 @@ hide:
     </article>
     <article class="book-card" data-cat="data" data-search="破解编程面试：189 道编程题与解答 cracking the coding interview, 6th edition ctci gayle laakmann mcdowell 算法 面试 数据结构 数组 链表 树 图 动态规划 系统设计 题解 ctci 数据、网络与算法">
       <div class="book-card-top">
-        <span class="book-card-no">15</span>
+        <span class="book-card-no">16</span>
         <span class="book-card-abbr">CTCI</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/CTCI-Chinese-Version/" target="_blank" rel="noopener">破解编程面试：189 道编程题与解答</a></h3>
@@ -335,7 +352,7 @@ hide:
     <div class="route-card">
       <div class="route-name">数据与算法</div>
       <div class="route-chain">
-<a href="https://juanniaoxx-books.github.io/CMU15445_Book/" target="_blank" rel="noopener" title="数据库系统概念">DB Concepts</a><span>→</span><a href="https://juanniaoxx-books.github.io/DDIA-Chinese/" target="_blank" rel="noopener" title="数据密集型应用系统设计">DDIA</a><span>→</span><a href="https://juanniaoxx-books.github.io/ComputerNetwork_Top_to_Down_Chinese/" target="_blank" rel="noopener" title="计算机网络：自顶向下方法">Computer Networking</a><span>→</span><a href="https://juanniaoxx-books.github.io/CTCI-Chinese-Version/" target="_blank" rel="noopener" title="破解编程面试：189 道编程题与解答">CTCI</a>      </div>
+<a href="https://juanniaoxx-books.github.io/CMU15445_Book/" target="_blank" rel="noopener" title="数据库系统概念">DB Concepts</a><span>→</span><a href="https://juanniaoxx-books.github.io/DDIA-Chinese/" target="_blank" rel="noopener" title="数据密集型应用系统设计">DDIA</a><span>→</span><a href="https://juanniaoxx-books.github.io/Head-First-SQL-Chinese/" target="_blank" rel="noopener" title="深入浅出 SQL">Head First SQL</a><span>→</span><a href="https://juanniaoxx-books.github.io/ComputerNetwork_Top_to_Down_Chinese/" target="_blank" rel="noopener" title="计算机网络：自顶向下方法">Computer Networking</a><span>→</span><a href="https://juanniaoxx-books.github.io/CTCI-Chinese-Version/" target="_blank" rel="noopener" title="破解编程面试：189 道编程题与解答">CTCI</a>      </div>
       <p>从数据库与数据系统，到网络协议栈，再到算法面试。</p>
     </div>
   </div>
