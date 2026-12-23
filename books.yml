@@ -11,7 +11,7 @@ site:
   hero_title: 计算机经典
   hero_sub: 中文书库
   en: A Chinese Reading Shelf for Classic Computer Science Books
-  description: 十七本计算机经典的中文译注，按主题排成一架书，一页直达。
+  description: 十八本计算机经典的中文译注，按主题排成一架书，一页直达。
   url: https://juanniaoxx.github.io/CS-Books-Chinese/
   repo: https://github.com/juanniaoxx/CS-Books-Chinese
 
@@ -32,6 +32,10 @@ categories:
     zh: 数学基础
     en: Mathematics & Foundations
     note: 离散数学、组合数学与算法的数学工具
+  - id: compilers
+    zh: 编译与语言
+    en: Compilers & Language Implementation
+    note: 编译原理、程序分析、代码生成与语言实现
 
 books:
   # ---------------------------------------------------------------- 系统与底层
@@ -690,6 +694,43 @@ books:
       - 术语表 324 条，支持中英文反查。
     volumes:
       - {label: 第 1 卷, zh: 正文, en: Main Text, span: 第 1–9 章, count: 9}
+
+  - id: compiler
+    dir: 编译器设计
+    title: 编译器设计
+    en: "Engineering a Compiler, Third Edition"
+    abbr: EaC
+    authors: Keith D. Cooper、Linda Torczon
+    edition: 第三版
+    publisher: Morgan Kaufmann, 2023
+    category: compilers
+    pages: https://juanniaoxx-books.github.io/Engineering-a-Compiler-Chinese/
+    repo: https://github.com/juanniaoxx-books/Engineering-a-Compiler-Chinese
+    stats:
+      chapters: 14
+      sections: 96
+      words: 38.8
+      figures: 383
+      tables: 44
+      terms: 912
+    tagline: 从扫描器到运行时优化：把一条源程序送过编译器前、中、后端的完整工程课。
+    tags: 编译器 编译原理 词法分析 语法分析 中间表示 语法制导翻译 数据流分析 标量优化 指令选择 指令调度 寄存器分配 运行时优化
+    intro:
+      - 《Engineering a Compiler》第三版把编译器写成一项可亲手构造的工程：从扫描器与语法分析器起步，经过中间表示、语法制导翻译、数据流分析与优化，再落到指令选择、指令调度、寄存器分配与运行时优化。原书在算法、数据结构与工程取舍之间保持平衡，插图与页边旁注也常把抽象机制落到一张小图或一段 ILOC 上。
+      - 本译本译出第 1–14 章正文与章末注记，保留章首摘要与关键词；216 幅编号插图及 167 幅无编号示意图均按原书位置保留，原书页边旁注改为随文注释块，并附 912 条中英术语对照。原书习题（Exercises 与 REVIEW QUESTIONS）、附录 A/B、参考文献和索引未译。
+    audience: 计算机专业本科生与研究生；学习编译原理、程序分析或编译器构造课程的读者；想理解编译器各阶段算法与工程取舍的工程师。
+    reading:
+      - 第 1 章总览编译流程；第 2–3 章是扫描器与语法分析器，讲清词法与语法分析。
+      - 第 4–7 章连接中间表示、语法制导翻译、过程实现与代码形状。
+      - 第 8–10 章进入优化导论、数据流分析与标量优化；第 11–14 章处理指令选择、调度、寄存器分配与运行时优化。
+    extent: 第 1–14 章正文与章末注记，章首摘要与关键词；原书习题（Exercises、REVIEW QUESTIONS）、附录 A/B、参考文献与索引未译。
+    features:
+      - 14 章 96 节，38.8 万字；章首摘要与关键词照录，不另写导读。
+      - 216 幅编号插图与 167 幅无编号示意图（共 383 幅）按原书位置保留；页边旁注改为随文注释块。
+      - 44 张表格、公式与代码块保留原貌；术语表 912 条，支持中英文反查。
+      - 原书习题（Exercises、REVIEW QUESTIONS）不译；13 幅仅出现在习题中的编号插图与少量无编号文字碎片亦未纳入正文。
+    volumes:
+      - {label: 第 1 卷, zh: 正文, en: Main Text, span: 第 1–14 章, count: 14}
 
 # ---------------------------------------------------------------- 阅读路线
 routes:

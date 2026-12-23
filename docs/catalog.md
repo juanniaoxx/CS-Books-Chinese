@@ -8,7 +8,7 @@ hide:
 
 # 全部书目
 
-<p class="page-lead">17 本书，按主题分为 4 组。每一行都给出在线阅读、完整目录、术语表与源码入口。</p>
+<p class="page-lead">18 本书，按主题分为 5 组。每一行都给出在线阅读、完整目录、术语表与源码入口。</p>
 
 ## 系统与底层
 
@@ -55,9 +55,17 @@ hide:
 | --- | --- | --- | --- |
 | **[具体数学](https://juanniaoxx-books.github.io/Concrete-Mathematics-Chinese/)**<br><span class="catalog-en">Concrete Mathematics: A Foundation for Computer Science, Second Edition</span> | Ronald L. Graham、Donald E. Knuth、Oren Patashnik | 9 章 · 17.2 万字<br>129 幅图 · 324 术语 · 587 题 | [阅读](https://juanniaoxx-books.github.io/Concrete-Mathematics-Chinese/) · [目录](https://juanniaoxx-books.github.io/Concrete-Mathematics-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/Concrete-Mathematics-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/Concrete-Mathematics-Chinese) |
 
+## 编译与语言
+
+<p class="toc-vol-en">Compilers & Language Implementation · 编译原理、程序分析、代码生成与语言实现</p>
+
+| 书名 | 作者 | 规模 | 入口 |
+| --- | --- | --- | --- |
+| **[编译器设计](https://juanniaoxx-books.github.io/Engineering-a-Compiler-Chinese/)**<br><span class="catalog-en">Engineering a Compiler, Third Edition</span> | Keith D. Cooper、Linda Torczon | 14 章 · 38.8 万字<br>383 幅图 · 912 术语 | [阅读](https://juanniaoxx-books.github.io/Engineering-a-Compiler-Chinese/) · [目录](https://juanniaoxx-books.github.io/Engineering-a-Compiler-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/Engineering-a-Compiler-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/Engineering-a-Compiler-Chinese) |
+
 
 <div class="shelf-foot">
-  <p>共 17 本 · 345 章 · 529.0 万字 · 2,063 幅插图。</p>
+  <p>共 18 本 · 359 章 · 567.8 万字 · 2,446 幅插图。</p>
   <p>译文仅供学习交流，原书版权归原作者与出版方所有。</p>
 </div>
 </div>

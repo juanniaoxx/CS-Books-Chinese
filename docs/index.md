@@ -10,22 +10,23 @@ hide:
   <h1>计算机经典<span class="hero-dot"> · </span><span class="hero-sub">中文书库</span></h1>
   <div class="cover-en">A Chinese Reading Shelf for Classic Computer Science Books</div>
   <div class="cover-rule"></div>
-  <p class="shelf-lead">十七本计算机经典的中文译注，按主题排成一架书，一页直达。</p>
+  <p class="shelf-lead">十八本计算机经典的中文译注，按主题排成一架书，一页直达。</p>
   <div class="cover-stats">
-    <span><b>17</b> 本书</span>
-    <span><b>345</b> 章</span>
-    <span><b>529.0</b> 万字</span>
-    <span><b>2,063</b> 幅插图</span>
+    <span><b>18</b> 本书</span>
+    <span><b>359</b> 章</span>
+    <span><b>567.8</b> 万字</span>
+    <span><b>2,446</b> 幅插图</span>
   </div>
 </div>
 
 <div class="shelf-tools">
   <div class="shelf-filters" role="group" aria-label="按主题筛选">
-    <button type="button" class="shelf-chip is-on" data-filter="all">全部<i>17</i></button>
+    <button type="button" class="shelf-chip is-on" data-filter="all">全部<i>18</i></button>
     <button type="button" class="shelf-chip" data-filter="systems">系统与底层<i>5</i></button>
     <button type="button" class="shelf-chip" data-filter="cpp">C++ 语言与工程<i>5</i></button>
     <button type="button" class="shelf-chip" data-filter="data">数据、网络与算法<i>6</i></button>
     <button type="button" class="shelf-chip" data-filter="math">数学基础<i>1</i></button>
+    <button type="button" class="shelf-chip" data-filter="compilers">编译与语言<i>1</i></button>
   </div>
   <label class="shelf-search">
     <span class="shelf-search-icon" aria-hidden="true"></span>
@@ -352,6 +353,31 @@ hide:
         <a class="shelf-btn primary" href="https://juanniaoxx-books.github.io/Concrete-Mathematics-Chinese/" target="_blank" rel="noopener">开始阅读</a>
         <a class="shelf-btn" href="https://juanniaoxx-books.github.io/Concrete-Mathematics-Chinese/contents/" target="_blank" rel="noopener">目录</a>
         <a class="shelf-btn" href="https://github.com/juanniaoxx-books/Concrete-Mathematics-Chinese" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </article>
+  </div>
+</section>
+<section class="shelf-section" data-cat="compilers">
+  <div class="shelf-section-head">
+    <h2>编译与语言</h2>
+    <span>Compilers & Language Implementation</span>
+  </div>
+  <div class="book-grid">
+    <article class="book-card" data-cat="compilers" data-search="编译器设计 engineering a compiler, third edition eac keith d. cooper、linda torczon 编译器 编译原理 词法分析 语法分析 中间表示 语法制导翻译 数据流分析 标量优化 指令选择 指令调度 寄存器分配 运行时优化 编译与语言">
+      <div class="book-card-top">
+        <span class="book-card-no">18</span>
+        <span class="book-card-abbr">EaC</span>
+      </div>
+      <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Engineering-a-Compiler-Chinese/" target="_blank" rel="noopener">编译器设计</a></h3>
+      <div class="book-card-en">Engineering a Compiler, Third Edition</div>
+      <div class="book-card-by">Keith D. Cooper、Linda Torczon</div>
+      <p class="book-card-desc">从扫描器到运行时优化：把一条源程序送过编译器前、中、后端的完整工程课。</p>
+      <div class="book-card-stats">
+<span><b>14</b> 章</span><span><b>38.8</b> 万字</span><span><b>383</b> 幅图</span>      </div>
+      <div class="book-card-actions">
+        <a class="shelf-btn primary" href="https://juanniaoxx-books.github.io/Engineering-a-Compiler-Chinese/" target="_blank" rel="noopener">开始阅读</a>
+        <a class="shelf-btn" href="https://juanniaoxx-books.github.io/Engineering-a-Compiler-Chinese/contents/" target="_blank" rel="noopener">目录</a>
+        <a class="shelf-btn" href="https://github.com/juanniaoxx-books/Engineering-a-Compiler-Chinese" target="_blank" rel="noopener">GitHub</a>
       </div>
     </article>
   </div>
