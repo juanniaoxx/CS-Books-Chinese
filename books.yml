@@ -730,7 +730,9 @@ books:
       - 44 张表格、公式与代码块保留原貌；术语表 912 条，支持中英文反查。
       - 原书习题（Exercises、REVIEW QUESTIONS）不译；13 幅仅出现在习题中的编号插图与少量无编号文字碎片亦未纳入正文。
     volumes:
-      - {label: 第 1 卷, zh: 正文, en: Main Text, span: 第 1–14 章, count: 14}
+      - {label: 第 1 卷, zh: 编译基础与前端, en: Foundations and Front End, span: 第 1–4 章, count: 4}
+      - {label: 第 2 卷, zh: 中端与优化, en: Middle End and Optimization, span: 第 5–10 章, count: 6}
+      - {label: 第 3 卷, zh: 后端与运行时, en: Back End and Runtime, span: 第 11–14 章, count: 4}
 
 # ---------------------------------------------------------------- 阅读路线
 routes:
