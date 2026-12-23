@@ -345,7 +345,7 @@ hide:
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Concrete-Mathematics-Chinese/" target="_blank" rel="noopener">具体数学</a></h3>
       <div class="book-card-en">Concrete Mathematics: A Foundation for Computer Science, Second Edition</div>
       <div class="book-card-by">Ronald L. Graham、Donald E. Knuth、Oren Patashnik</div>
-      <p class="book-card-desc">用递推、和式与生成函数，把离散数学和计算机科学中的具体问题连成一体。</p>
+      <p class="book-card-desc">在离散与连续之间架桥：从递推、和式到生成函数与渐近性。</p>
       <div class="book-card-stats">
 <span><b>9</b> 章</span><span><b>587</b> 道题</span><span><b>17.2</b> 万字</span><span><b>129</b> 幅图</span>      </div>
       <div class="book-card-actions">
