@@ -11,7 +11,7 @@ site:
   hero_title: 计算机经典
   hero_sub: 中文书库
   en: A Chinese Reading Shelf for Classic Computer Science Books
-  description: 十六本计算机经典的中文译注，按主题排成一架书，一页直达。
+  description: 十七本计算机经典的中文译注，按主题排成一架书，一页直达。
   url: https://juanniaoxx.github.io/CS-Books-Chinese/
   repo: https://github.com/juanniaoxx/CS-Books-Chinese
 
@@ -28,6 +28,10 @@ categories:
     zh: 数据、网络与算法
     en: Data, Networks & Algorithms
     note: 数据库、数据系统、计算机网络与算法面试
+  - id: math
+    zh: 数学基础
+    en: Mathematics & Foundations
+    note: 离散数学、组合数学与算法的数学工具
 
 books:
   # ---------------------------------------------------------------- 系统与底层
@@ -648,6 +652,44 @@ books:
       - {label: 第二卷, zh: 面试准备, en: Interview Preparation, span: 第 2–9 章, count: 8}
       - {label: 第三卷, zh: 题目与解答, en: Questions & Solutions, span: 第 10–26 章, count: 17}
       - {label: 第四卷, zh: 进阶与附录, en: Advanced Topics and Appendices, span: 第 27–29 章, count: 3}
+
+  - id: concrete
+    dir: 具体数学
+    title: 具体数学
+    en: "Concrete Mathematics: A Foundation for Computer Science, Second Edition"
+    abbr: CM
+    authors: Ronald L. Graham、Donald E. Knuth、Oren Patashnik
+    edition: 第二版
+    publisher: Addison-Wesley, 1994
+    category: math
+    pages: https://juanniaoxx-books.github.io/Concrete-Mathematics-Chinese/
+    repo: https://github.com/juanniaoxx-books/Concrete-Mathematics-Chinese
+    stats:
+      chapters: 9
+      sections: 57
+      words: 17.2
+      figures: 129
+      tables: 30
+      terms: 324
+      questions: 587
+    tagline: 用递推、和式与生成函数，把离散数学和计算机科学中的具体问题连成一体。
+    tags: 具体数学 离散数学 递推 和式 二项式系数 生成函数 渐近性 组合数学 数学基础 Graham Knuth Patashnik
+    intro:
+      - 《具体数学》由 Ronald Graham、Donald Knuth 与 Oren Patashnik 在斯坦福课程的讲义基础上写成。它讨论计算机科学里反复出现的数学工具：递推与归纳、和式、取整函数、数论、二项式系数、特殊数、生成函数、离散概率与渐近性。书名中的「具体数学」既指具体的数学问题，也指把抽象技巧落到可计算的答案上。
+      - 本译本完整翻译第 1–9 章正文和每章的全部 587 道习题，保留原书公式编号、表号与题号；原书 451 条页边旁批改为紧贴正文的注释块，插图按原位置裁切并重新编号。原书附录（习题答案、参考文献等）不译。
+    audience: 计算机专业本科生与研究生；准备离散数学、组合数学或算法分析课程的读者；想为算法学习补齐组合与渐近分析工具的工程师。
+    reading:
+      - 第 1–2 章先建立递推与和式的基本功：汉诺塔、约瑟夫问题与 Σ 记号。
+      - 第 3–5 章进入取整函数、数论与二项式系数，这是全书的核心工具箱。
+      - 第 6–9 章讨论特殊数、生成函数、离散概率与渐近性；例题与习题最好边读边做。
+    extent: 第 1–9 章正文与全部习题（587 题）；附录（习题答案、参考文献等）与前言未收录。
+    features:
+      - 9 章 57 节，17.2 万字；587 道习题保留原题号、小问与提示。
+      - 767 个编号公式用 LaTeX 重排并保留原编号；451 条页边旁批改为随文注释块。
+      - 127 个插图文件、30 张表；原 PDF 缺失的插图据正文重绘并注明。
+      - 术语表 324 条，支持中英文反查。
+    volumes:
+      - {label: 第 1 卷, zh: 正文, en: Main Text, span: 第 1–9 章, count: 9}
 
 # ---------------------------------------------------------------- 阅读路线
 routes:

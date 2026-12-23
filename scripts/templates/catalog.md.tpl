@@ -8,7 +8,7 @@ hide:
 
 # 全部书目
 
-<p class="page-lead">{{ shelf.totals.books }} 本书，按主题分为三组。每一行都给出在线阅读、完整目录、术语表与源码入口。</p>
+<p class="page-lead">{{ shelf.totals.books }} 本书，按主题分为 {{ shelf.categories|length }} 组。每一行都给出在线阅读、完整目录、术语表与源码入口。</p>
 
 {% for category in shelf.categories %}
 ## {{ category.zh }}

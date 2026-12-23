@@ -8,7 +8,7 @@ hide:
 
 # 全部书目
 
-<p class="page-lead">16 本书，按主题分为三组。每一行都给出在线阅读、完整目录、术语表与源码入口。</p>
+<p class="page-lead">17 本书，按主题分为 4 组。每一行都给出在线阅读、完整目录、术语表与源码入口。</p>
 
 ## 系统与底层
 
@@ -47,9 +47,17 @@ hide:
 | **[计算机网络：自顶向下方法](https://juanniaoxx-books.github.io/ComputerNetwork_Top_to_Down_Chinese/)**<br><span class="catalog-en">Computer Networking: A Top-Down Approach</span> | James F. Kurose、Keith W. Ross | 8 章 · 32.1 万字<br>264 幅图 · 496 术语 | [阅读](https://juanniaoxx-books.github.io/ComputerNetwork_Top_to_Down_Chinese/) · [目录](https://juanniaoxx-books.github.io/ComputerNetwork_Top_to_Down_Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/ComputerNetwork_Top_to_Down_Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/ComputerNetwork_Top_to_Down_Chinese) |
 | **[破解编程面试：189 道编程题与解答](https://juanniaoxx-books.github.io/CTCI-Chinese-Version/)**<br><span class="catalog-en">Cracking the Coding Interview, 6th Edition</span> | Gayle Laakmann McDowell | 29 章 · 28.6 万字<br>97 幅图 · 460 术语 · 189 题 | [阅读](https://juanniaoxx-books.github.io/CTCI-Chinese-Version/) · [目录](https://juanniaoxx-books.github.io/CTCI-Chinese-Version/contents/) · [术语](https://juanniaoxx-books.github.io/CTCI-Chinese-Version/glossary/) · [源码](https://github.com/juanniaoxx-books/CTCI-Chinese-Version) |
 
+## 数学基础
+
+<p class="toc-vol-en">Mathematics & Foundations · 离散数学、组合数学与算法的数学工具</p>
+
+| 书名 | 作者 | 规模 | 入口 |
+| --- | --- | --- | --- |
+| **[具体数学](https://juanniaoxx-books.github.io/Concrete-Mathematics-Chinese/)**<br><span class="catalog-en">Concrete Mathematics: A Foundation for Computer Science, Second Edition</span> | Ronald L. Graham、Donald E. Knuth、Oren Patashnik | 9 章 · 17.2 万字<br>129 幅图 · 324 术语 · 587 题 | [阅读](https://juanniaoxx-books.github.io/Concrete-Mathematics-Chinese/) · [目录](https://juanniaoxx-books.github.io/Concrete-Mathematics-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/Concrete-Mathematics-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/Concrete-Mathematics-Chinese) |
+
 
 <div class="shelf-foot">
-  <p>共 16 本 · 336 章 · 511.8 万字 · 1,934 幅插图。</p>
+  <p>共 17 本 · 345 章 · 529.0 万字 · 2,063 幅插图。</p>
   <p>译文仅供学习交流，原书版权归原作者与出版方所有。</p>
 </div>
 </div>
