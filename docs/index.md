@@ -10,23 +10,23 @@ hide:
   <h1>计算机经典<span class="hero-dot"> · </span><span class="hero-sub">中文书库</span></h1>
   <div class="cover-en">A Chinese Reading Shelf for Classic Computer Science Books</div>
   <div class="cover-rule"></div>
-  <p class="shelf-lead">二十本计算机经典的中文译注，按主题排成一架书，一页直达。</p>
+  <p class="shelf-lead">二十一本计算机经典的中文译注，按主题排成一架书，一页直达。</p>
   <div class="cover-stats">
-    <span><b>20</b> 本书</span>
-    <span><b>378</b> 章</span>
-    <span><b>592.7</b> 万字</span>
-    <span><b>2,500</b> 幅插图</span>
+    <span><b>21</b> 本书</span>
+    <span><b>391</b> 章</span>
+    <span><b>655.6</b> 万字</span>
+    <span><b>2,905</b> 幅插图</span>
   </div>
 </div>
 
 <div class="shelf-tools">
   <div class="shelf-filters" role="group" aria-label="按主题筛选">
-    <button type="button" class="shelf-chip is-on" data-filter="all">全部<i>20</i></button>
+    <button type="button" class="shelf-chip is-on" data-filter="all">全部<i>21</i></button>
     <button type="button" class="shelf-chip" data-filter="systems">系统与底层<i>5</i></button>
     <button type="button" class="shelf-chip" data-filter="cpp">C++ 语言与工程<i>5</i></button>
     <button type="button" class="shelf-chip" data-filter="go">Go 语言与并发<i>2</i></button>
     <button type="button" class="shelf-chip" data-filter="data">数据、网络与算法<i>6</i></button>
-    <button type="button" class="shelf-chip" data-filter="math">数学基础<i>1</i></button>
+    <button type="button" class="shelf-chip" data-filter="math">数学基础<i>2</i></button>
     <button type="button" class="shelf-chip" data-filter="compilers">编译与语言<i>1</i></button>
   </div>
   <label class="shelf-search">
@@ -398,6 +398,23 @@ hide:
         <a class="shelf-btn" href="https://github.com/juanniaoxx-books/Concrete-Mathematics-Chinese" target="_blank" rel="noopener">GitHub</a>
       </div>
     </article>
+    <article class="book-card" data-cat="math" data-search="离散数学及其应用 discrete mathematics and its applications, eighth edition dmia kenneth h. rosen 离散数学 逻辑 集合 计数 概率 关系 图论 树 布尔代数 自动机 算法 kenneth rosen dmia 数学基础">
+      <div class="book-card-top">
+        <span class="book-card-no">20</span>
+        <span class="book-card-abbr">DMIA</span>
+      </div>
+      <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Discrete-Mathematics-Chinese/" target="_blank" rel="noopener">离散数学及其应用</a></h3>
+      <div class="book-card-en">Discrete Mathematics and Its Applications, Eighth Edition</div>
+      <div class="book-card-by">Kenneth H. Rosen</div>
+      <p class="book-card-desc">从命题逻辑到图灵机：把证明、计数、图论与计算模型连成一条主线的离散数学经典。</p>
+      <div class="book-card-stats">
+<span><b>13</b> 章</span><span><b>4830</b> 道题</span><span><b>62.9</b> 万字</span><span><b>405</b> 幅图</span>      </div>
+      <div class="book-card-actions">
+        <a class="shelf-btn primary" href="https://juanniaoxx-books.github.io/Discrete-Mathematics-Chinese/" target="_blank" rel="noopener">开始阅读</a>
+        <a class="shelf-btn" href="https://juanniaoxx-books.github.io/Discrete-Mathematics-Chinese/contents/" target="_blank" rel="noopener">目录</a>
+        <a class="shelf-btn" href="https://github.com/juanniaoxx-books/Discrete-Mathematics-Chinese" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </article>
   </div>
 </section>
 <section class="shelf-section" data-cat="compilers">
@@ -408,7 +425,7 @@ hide:
   <div class="book-grid">
     <article class="book-card" data-cat="compilers" data-search="编译器设计 engineering a compiler, third edition eac keith d. cooper、linda torczon 编译器 编译原理 词法分析 语法分析 中间表示 语法制导翻译 数据流分析 标量优化 指令选择 指令调度 寄存器分配 运行时优化 编译与语言">
       <div class="book-card-top">
-        <span class="book-card-no">20</span>
+        <span class="book-card-no">21</span>
         <span class="book-card-abbr">EaC</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Engineering-a-Compiler-Chinese/" target="_blank" rel="noopener">编译器设计</a></h3>
