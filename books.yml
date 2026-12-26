@@ -11,7 +11,7 @@ site:
   hero_title: 计算机经典
   hero_sub: 中文书库
   en: A Chinese Reading Shelf for Classic Computer Science Books
-  description: 十八本计算机经典的中文译注，按主题排成一架书，一页直达。
+  description: 二十本计算机经典的中文译注，按主题排成一架书，一页直达。
   url: https://juanniaoxx.github.io/CS-Books-Chinese/
   repo: https://github.com/juanniaoxx/CS-Books-Chinese
 
@@ -24,6 +24,10 @@ categories:
     zh: C++ 语言与工程
     en: C++ Language & Engineering
     note: 从语言入门、模板、并发到工程实践与源码剖析
+  - id: go
+    zh: Go 语言与并发
+    en: Go Language & Concurrency
+    note: Go 并发模型、工程模式与运行时
   - id: data
     zh: 数据、网络与算法
     en: Data, Networks & Algorithms
@@ -346,6 +350,87 @@ books:
       - {label: 第一卷, zh: 基础设施, en: Foundations, span: 第 1–3 章, count: 3}
       - {label: 第二卷, zh: 容器, en: Containers, span: 第 4–5 章, count: 2}
       - {label: 第三卷, zh: 算法与配接器, en: Algorithms & Adapters, span: 第 6–8 章, count: 3}
+
+  # ------------------------------------------------------- Go 语言与并发
+  - id: goconcurrency
+    dir: Go并发编程
+    title: Go 并发编程
+    en: Concurrency in Go
+    abbr: Go Concurrency
+    authors: Katherine Cox-Buday
+    edition: 第一版
+    publisher: O'Reilly Media, 2017
+    category: go
+    pages: https://juanniaoxx-books.github.io/Concurrency-in-Go-Chinese/
+    repo: https://github.com/juanniaoxx-books/Concurrency-in-Go-Chinese
+    stats:
+      chapters: 6
+      sections: 36
+      words: 8.0
+      figures: 20
+      tables: 57
+      terms: 153
+    tagline: 从竞争条件、通道与并发模式，到 context、限流与工作窃取调度。
+    tags: Go goroutine channel CSP 并发 并行 运行时 调度 限流 context
+    intro:
+      - 《Concurrency in Go》把并发当成一门需要建模的工程：先解释竞争条件、原子性与死锁，再以 CSP 的视角比较共享内存和消息传递，随后用 goroutine、sync 包、channel 与 select 搭建基础构件。
+      - 后半本从约束、流水线、扇出扇入、context 等模式进入生产问题：错误传播、超时取消、心跳、请求副本、限流与 goroutine 自愈；最后钻进 Go 运行时，解释 M:N 调度与工作窃取。
+    audience: 已经会写 Go、希望把并发写对写清楚的开发者；准备系统设计或 Go 方向面试的读者。
+    reading:
+      - 第 1–2 章先建立问题意识：并发与并行的区别、CSP 与 Go 的取舍。
+      - 第 3–4 章是工具与模式手册：sync、channel、select、流水线、扇出扇入、context。
+      - 第 5–6 章进入规模与运行时：错误、超时、心跳、限流、自愈、工作窃取。
+    extent: 正文 6 章，分为 3 卷；省略原书前言、附录 A、索引与版权页。
+    features:
+      - 三卷各两章：概念与建模、原语与模式、规模与运行时。
+      - 原书 20 幅正文示意图全部保留并重新裁切；代码、示例输出与表格按原位置整理。
+      - PDF 中的无编号示意图与代码圈号均显式还原，脚注与引文完整保留。
+      - 原书印刷页码引用改为章节名，适合网页连续阅读。
+    volumes:
+      - {label: 第一卷, zh: 概念与建模, en: Concepts and Modeling, span: 第 1–2 章, count: 2}
+      - {label: 第二卷, zh: 原语与模式, en: Primitives and Patterns, span: 第 3–4 章, count: 2}
+      - {label: 第三卷, zh: 规模与运行时, en: Scale and Runtime, span: 第 5–6 章, count: 2}
+
+  - id: gopl
+    dir: Go语言圣经
+    title: Go 语言圣经
+    en: The Go Programming Language
+    abbr: GoPL
+    authors: Alan A. A. Donovan、Brian W. Kernighan
+    edition: 第 1 版
+    publisher: Addison-Wesley, 2016
+    category: go
+    pages: https://juanniaoxx-books.github.io/Go-Programming-Language-Chinese/
+    repo: https://github.com/juanniaoxx-books/Go-Programming-Language-Chinese
+    stats:
+      chapters: 13
+      appendices: 1
+      sections: 108
+      words: 16.9
+      figures: 34
+      tables: 3
+      terms: 195
+    tagline: 从 hello world 到并发、测试、反射与 unsafe，读懂 Go 的设计，也把 1.5 时代的旧代码迁到 1.27。
+    tags: Go Golang goroutine channel 并发 接口 泛型 测试 反射 unsafe 版本迁补
+    intro:
+      - 《The Go Programming Language》用一条从 hello world 通向并发服务器、接口、测试、反射与 unsafe 的路线，把语言规则落到可运行的程序上。它篇幅克制、例子密集，是系统学习 Go 的经典入门书。
+      - 本译本将 13 章编为 3 / 4 / 4 / 3 的四卷，逐段对照原书校订，保留代码、输出、图像与全部练习。正文仍以 Go 1.5 为语境，另用随文版本注记和附录 A 补齐 Go 1.6 至 1.27 的变化。
+    audience: Go 初学者与有经验的开发者；准备系统学习 Go、重读经典或把旧版代码迁到 Go 1.27 的人。
+    reading:
+      - 第 1–3 章从程序、类型与字符串打底；第 4 章起进入切片、映射、结构体和 JSON。
+      - 第 5–7 章讨论函数、方法与接口；第 8–11 章进入 goroutine、共享内存、包工具与测试。
+      - 第 12–13 章深入反射、unsafe 与 cgo；需要把旧代码带到现在时，先查附录 A。
+    extent: 正文第 1–13 章与新增附录 A；原书前言、书后索引等前后附件未收录。全套 135 道练习保留。
+    features:
+      - 13 章 + 1 个版本迁补附录，四卷篇幅 3 / 4 / 4 / 3，章序与原书一致。
+      - 34 张随文图像（含动画）、全部代码块、输出与 135 道练习；图号、例号沿用原书。
+      - Go 1.5→1.27 版本迁补覆盖 22 个版本，38 条随文注记与 6 条主题迁移路线相互索引，不含 1.28 RC。
+      - 195 条中英术语对照；全文可检索，代码可复制，插图可放大。
+    volumes:
+      - {label: 第一卷, zh: 语言基础, en: Language Foundations, span: 第 1–3 章, count: 3}
+      - {label: 第二卷, zh: 抽象建模, en: "Abstractions and Organization", span: 第 4–7 章, count: 4}
+      - {label: 第三卷, zh: 并发工程, en: "Concurrency and Engineering", span: 第 8–11 章, count: 4}
+      - {label: 第四卷, zh: 进阶演进, en: "Advanced Topics and Evolution", span: 第 12–13 章与附录 A, count: 3}
 
   # -------------------------------------------------------- 数据、网络与算法
   - id: dbconcepts

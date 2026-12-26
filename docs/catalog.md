@@ -8,7 +8,7 @@ hide:
 
 # 全部书目
 
-<p class="page-lead">18 本书，按主题分为 5 组。每一行都给出在线阅读、完整目录、术语表与源码入口。</p>
+<p class="page-lead">20 本书，按主题分为 6 组。每一行都给出在线阅读、完整目录、术语表与源码入口。</p>
 
 ## 系统与底层
 
@@ -33,6 +33,15 @@ hide:
 | **[C++ 模板：完整指南](https://juanniaoxx-books.github.io/Cpp_Templates-Chinese-Version/)**<br><span class="catalog-en">C++ Templates: The Complete Guide</span> | David Vandevoorde、Nicolai M. Josuttis、Douglas Gregor | 28 章 · 5 附录 · 26.7 万字<br>10 幅图 · 598 术语 | [阅读](https://juanniaoxx-books.github.io/Cpp_Templates-Chinese-Version/) · [目录](https://juanniaoxx-books.github.io/Cpp_Templates-Chinese-Version/contents/) · [术语](https://juanniaoxx-books.github.io/Cpp_Templates-Chinese-Version/glossary/) · [源码](https://github.com/juanniaoxx-books/Cpp_Templates-Chinese-Version) |
 | **[C++ 并发编程实战](https://juanniaoxx-books.github.io/C-Concurrency-in-Action-Chinese-Version/)**<br><span class="catalog-en">C++ Concurrency in Action</span> | Anthony Williams | 10 章 · 4 附录 · 20.0 万字<br>20 幅图 · 384 术语 | [阅读](https://juanniaoxx-books.github.io/C-Concurrency-in-Action-Chinese-Version/) · [目录](https://juanniaoxx-books.github.io/C-Concurrency-in-Action-Chinese-Version/contents/) · [术语](https://juanniaoxx-books.github.io/C-Concurrency-in-Action-Chinese-Version/glossary/) · [源码](https://github.com/juanniaoxx-books/C-Concurrency-in-Action-Chinese-Version) |
 | **[STL源码剖析](https://juanniaoxx-books.github.io/STL-/)**<br><span class="catalog-en">The Annotated STL Sources</span> | 侯捷 | 8 章 · 10.1 万字<br>133 幅图 · 43 术语 | [阅读](https://juanniaoxx-books.github.io/STL-/) · [目录](https://juanniaoxx-books.github.io/STL-/contents/) · [术语](https://juanniaoxx-books.github.io/STL-/glossary/) · [源码](https://github.com/juanniaoxx-books/STL-) |
+
+## Go 语言与并发
+
+<p class="toc-vol-en">Go Language & Concurrency · Go 并发模型、工程模式与运行时</p>
+
+| 书名 | 作者 | 规模 | 入口 |
+| --- | --- | --- | --- |
+| **[Go 并发编程](https://juanniaoxx-books.github.io/Concurrency-in-Go-Chinese/)**<br><span class="catalog-en">Concurrency in Go</span> | Katherine Cox-Buday | 6 章 · 8.0 万字<br>20 幅图 · 153 术语 | [阅读](https://juanniaoxx-books.github.io/Concurrency-in-Go-Chinese/) · [目录](https://juanniaoxx-books.github.io/Concurrency-in-Go-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/Concurrency-in-Go-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/Concurrency-in-Go-Chinese) |
+| **[Go 语言圣经](https://juanniaoxx-books.github.io/Go-Programming-Language-Chinese/)**<br><span class="catalog-en">The Go Programming Language</span> | Alan A. A. Donovan、Brian W. Kernighan | 13 章 · 1 附录 · 16.9 万字<br>34 幅图 · 195 术语 | [阅读](https://juanniaoxx-books.github.io/Go-Programming-Language-Chinese/) · [目录](https://juanniaoxx-books.github.io/Go-Programming-Language-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/Go-Programming-Language-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/Go-Programming-Language-Chinese) |
 
 ## 数据、网络与算法
 
@@ -65,7 +74,7 @@ hide:
 
 
 <div class="shelf-foot">
-  <p>共 18 本 · 359 章 · 567.8 万字 · 2,446 幅插图。</p>
+  <p>共 20 本 · 378 章 · 592.7 万字 · 2,500 幅插图。</p>
   <p>译文仅供学习交流，原书版权归原作者与出版方所有。</p>
 </div>
 </div>

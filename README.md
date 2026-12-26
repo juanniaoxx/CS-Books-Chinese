@@ -1,6 +1,6 @@
 # 计算机书库
 
-十八本计算机经典教材的中文译注，收进同一架书。
+二十本计算机经典教材的中文译注，收进同一架书。
 
 **在线阅读**：<https://juanniaoxx.github.io/CS-Books-Chinese/>　·　**全部书目**：<https://juanniaoxx.github.io/CS-Books-Chinese/catalog/>
 

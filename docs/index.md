@@ -10,20 +10,21 @@ hide:
   <h1>计算机经典<span class="hero-dot"> · </span><span class="hero-sub">中文书库</span></h1>
   <div class="cover-en">A Chinese Reading Shelf for Classic Computer Science Books</div>
   <div class="cover-rule"></div>
-  <p class="shelf-lead">十八本计算机经典的中文译注，按主题排成一架书，一页直达。</p>
+  <p class="shelf-lead">二十本计算机经典的中文译注，按主题排成一架书，一页直达。</p>
   <div class="cover-stats">
-    <span><b>18</b> 本书</span>
-    <span><b>359</b> 章</span>
-    <span><b>567.8</b> 万字</span>
-    <span><b>2,446</b> 幅插图</span>
+    <span><b>20</b> 本书</span>
+    <span><b>378</b> 章</span>
+    <span><b>592.7</b> 万字</span>
+    <span><b>2,500</b> 幅插图</span>
   </div>
 </div>
 
 <div class="shelf-tools">
   <div class="shelf-filters" role="group" aria-label="按主题筛选">
-    <button type="button" class="shelf-chip is-on" data-filter="all">全部<i>18</i></button>
+    <button type="button" class="shelf-chip is-on" data-filter="all">全部<i>20</i></button>
     <button type="button" class="shelf-chip" data-filter="systems">系统与底层<i>5</i></button>
     <button type="button" class="shelf-chip" data-filter="cpp">C++ 语言与工程<i>5</i></button>
+    <button type="button" class="shelf-chip" data-filter="go">Go 语言与并发<i>2</i></button>
     <button type="button" class="shelf-chip" data-filter="data">数据、网络与算法<i>6</i></button>
     <button type="button" class="shelf-chip" data-filter="math">数学基础<i>1</i></button>
     <button type="button" class="shelf-chip" data-filter="compilers">编译与语言<i>1</i></button>
@@ -222,6 +223,48 @@ hide:
     </article>
   </div>
 </section>
+<section class="shelf-section" data-cat="go">
+  <div class="shelf-section-head">
+    <h2>Go 语言与并发</h2>
+    <span>Go Language & Concurrency</span>
+  </div>
+  <div class="book-grid">
+    <article class="book-card" data-cat="go" data-search="go 并发编程 concurrency in go go concurrency katherine cox-buday go goroutine channel csp 并发 并行 运行时 调度 限流 context go 语言与并发">
+      <div class="book-card-top">
+        <span class="book-card-no">11</span>
+        <span class="book-card-abbr">Go Concurrency</span>
+      </div>
+      <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Concurrency-in-Go-Chinese/" target="_blank" rel="noopener">Go 并发编程</a></h3>
+      <div class="book-card-en">Concurrency in Go</div>
+      <div class="book-card-by">Katherine Cox-Buday</div>
+      <p class="book-card-desc">从竞争条件、通道与并发模式，到 context、限流与工作窃取调度。</p>
+      <div class="book-card-stats">
+<span><b>6</b> 章</span><span><b>8.0</b> 万字</span><span><b>20</b> 幅图</span>      </div>
+      <div class="book-card-actions">
+        <a class="shelf-btn primary" href="https://juanniaoxx-books.github.io/Concurrency-in-Go-Chinese/" target="_blank" rel="noopener">开始阅读</a>
+        <a class="shelf-btn" href="https://juanniaoxx-books.github.io/Concurrency-in-Go-Chinese/contents/" target="_blank" rel="noopener">目录</a>
+        <a class="shelf-btn" href="https://github.com/juanniaoxx-books/Concurrency-in-Go-Chinese" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </article>
+    <article class="book-card" data-cat="go" data-search="go 语言圣经 the go programming language gopl alan a. a. donovan、brian w. kernighan go golang goroutine channel 并发 接口 泛型 测试 反射 unsafe 版本迁补 go 语言与并发">
+      <div class="book-card-top">
+        <span class="book-card-no">12</span>
+        <span class="book-card-abbr">GoPL</span>
+      </div>
+      <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Go-Programming-Language-Chinese/" target="_blank" rel="noopener">Go 语言圣经</a></h3>
+      <div class="book-card-en">The Go Programming Language</div>
+      <div class="book-card-by">Alan A. A. Donovan、Brian W. Kernighan</div>
+      <p class="book-card-desc">从 hello world 到并发、测试、反射与 unsafe，读懂 Go 的设计，也把 1.5 时代的旧代码迁到 1.27。</p>
+      <div class="book-card-stats">
+<span><b>13</b> 章</span><span><b>1</b> 附录</span><span><b>16.9</b> 万字</span><span><b>34</b> 幅图</span>      </div>
+      <div class="book-card-actions">
+        <a class="shelf-btn primary" href="https://juanniaoxx-books.github.io/Go-Programming-Language-Chinese/" target="_blank" rel="noopener">开始阅读</a>
+        <a class="shelf-btn" href="https://juanniaoxx-books.github.io/Go-Programming-Language-Chinese/contents/" target="_blank" rel="noopener">目录</a>
+        <a class="shelf-btn" href="https://github.com/juanniaoxx-books/Go-Programming-Language-Chinese" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </article>
+  </div>
+</section>
 <section class="shelf-section" data-cat="data">
   <div class="shelf-section-head">
     <h2>数据、网络与算法</h2>
@@ -230,7 +273,7 @@ hide:
   <div class="book-grid">
     <article class="book-card" data-cat="data" data-search="数据库系统概念 database system concepts db concepts abraham silberschatz、henry f. korth、s. sudarshan 数据库 关系模型 sql 范式 索引 查询优化 事务 并发控制 恢复 分布式 区块链 数据、网络与算法">
       <div class="book-card-top">
-        <span class="book-card-no">11</span>
+        <span class="book-card-no">13</span>
         <span class="book-card-abbr">DB Concepts</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/CMU15445_Book/" target="_blank" rel="noopener">数据库系统概念</a></h3>
@@ -247,7 +290,7 @@ hide:
     </article>
     <article class="book-card" data-cat="data" data-search="数据密集型应用系统设计 designing data-intensive applications ddia martin kleppmann 分布式系统 数据系统 复制 分区 事务 一致性 共识 批处理 流处理 架构 数据、网络与算法">
       <div class="book-card-top">
-        <span class="book-card-no">12</span>
+        <span class="book-card-no">14</span>
         <span class="book-card-abbr">DDIA</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/DDIA-Chinese/" target="_blank" rel="noopener">数据密集型应用系统设计</a></h3>
@@ -264,7 +307,7 @@ hide:
     </article>
     <article class="book-card" data-cat="data" data-search="算法导论 introduction to algorithms, fourth edition clrs thomas h. cormen、charles e. leiserson、ronald l. rivest、clifford stein 算法 数据结构 排序 分治 动态规划 贪心 摊还分析 红黑树 b树 图算法 最短路径 最大流 匹配 clrs 数据、网络与算法">
       <div class="book-card-top">
-        <span class="book-card-no">13</span>
+        <span class="book-card-no">15</span>
         <span class="book-card-abbr">CLRS</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/CLRS-Chinese/" target="_blank" rel="noopener">算法导论</a></h3>
@@ -281,7 +324,7 @@ hide:
     </article>
     <article class="book-card" data-cat="data" data-search="深入浅出 sql head first sql head first sql lynn beighley sql 数据库 mysql 查询 表设计 连接 子查询 事务 安全 head first 数据、网络与算法">
       <div class="book-card-top">
-        <span class="book-card-no">14</span>
+        <span class="book-card-no">16</span>
         <span class="book-card-abbr">Head First SQL</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Head-First-SQL-Chinese/" target="_blank" rel="noopener">深入浅出 SQL</a></h3>
@@ -298,7 +341,7 @@ hide:
     </article>
     <article class="book-card" data-cat="data" data-search="计算机网络：自顶向下方法 computer networking: a top-down approach computer networking james f. kurose、keith w. ross 计算机网络 协议 应用层 运输层 网络层 链路层 无线 网络安全 tcp ip 数据、网络与算法">
       <div class="book-card-top">
-        <span class="book-card-no">15</span>
+        <span class="book-card-no">17</span>
         <span class="book-card-abbr">Computer Networking</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/ComputerNetwork_Top_to_Down_Chinese/" target="_blank" rel="noopener">计算机网络：自顶向下方法</a></h3>
@@ -315,7 +358,7 @@ hide:
     </article>
     <article class="book-card" data-cat="data" data-search="破解编程面试：189 道编程题与解答 cracking the coding interview, 6th edition ctci gayle laakmann mcdowell 算法 面试 数据结构 数组 链表 树 图 动态规划 系统设计 题解 ctci 数据、网络与算法">
       <div class="book-card-top">
-        <span class="book-card-no">16</span>
+        <span class="book-card-no">18</span>
         <span class="book-card-abbr">CTCI</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/CTCI-Chinese-Version/" target="_blank" rel="noopener">破解编程面试：189 道编程题与解答</a></h3>
@@ -340,7 +383,7 @@ hide:
   <div class="book-grid">
     <article class="book-card" data-cat="math" data-search="具体数学 concrete mathematics: a foundation for computer science, second edition cm ronald l. graham、donald e. knuth、oren patashnik 具体数学 离散数学 递推 和式 二项式系数 生成函数 渐近性 组合数学 数学基础 graham knuth patashnik 数学基础">
       <div class="book-card-top">
-        <span class="book-card-no">17</span>
+        <span class="book-card-no">19</span>
         <span class="book-card-abbr">CM</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Concrete-Mathematics-Chinese/" target="_blank" rel="noopener">具体数学</a></h3>
@@ -365,7 +408,7 @@ hide:
   <div class="book-grid">
     <article class="book-card" data-cat="compilers" data-search="编译器设计 engineering a compiler, third edition eac keith d. cooper、linda torczon 编译器 编译原理 词法分析 语法分析 中间表示 语法制导翻译 数据流分析 标量优化 指令选择 指令调度 寄存器分配 运行时优化 编译与语言">
       <div class="book-card-top">
-        <span class="book-card-no">18</span>
+        <span class="book-card-no">20</span>
         <span class="book-card-abbr">EaC</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Engineering-a-Compiler-Chinese/" target="_blank" rel="noopener">编译器设计</a></h3>
