@@ -63,7 +63,7 @@ hide:
 | 书名 | 作者 | 规模 | 入口 |
 | --- | --- | --- | --- |
 | **[具体数学](https://juanniaoxx-books.github.io/Concrete-Mathematics-Chinese/)**<br><span class="catalog-en">Concrete Mathematics: A Foundation for Computer Science, Second Edition</span> | Ronald L. Graham、Donald E. Knuth、Oren Patashnik | 9 章 · 17.2 万字<br>129 幅图 · 324 术语 · 587 题 | [阅读](https://juanniaoxx-books.github.io/Concrete-Mathematics-Chinese/) · [目录](https://juanniaoxx-books.github.io/Concrete-Mathematics-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/Concrete-Mathematics-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/Concrete-Mathematics-Chinese) |
-| **[离散数学及其应用](https://juanniaoxx-books.github.io/Discrete-Mathematics-Chinese/)**<br><span class="catalog-en">Discrete Mathematics and Its Applications, Eighth Edition</span> | Kenneth H. Rosen | 13 章 · 62.9 万字<br>405 幅图 · 297 术语 · 4830 题 | [阅读](https://juanniaoxx-books.github.io/Discrete-Mathematics-Chinese/) · [目录](https://juanniaoxx-books.github.io/Discrete-Mathematics-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/Discrete-Mathematics-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/Discrete-Mathematics-Chinese) |
+| **[离散数学及其应用](https://juanniaoxx-books.github.io/Discrete-Mathematics-Chinese/)**<br><span class="catalog-en">Discrete Mathematics and Its Applications, Eighth Edition</span> | Kenneth H. Rosen | 13 章 · 62.9 万字<br>434 幅图 · 297 术语 · 4830 题 | [阅读](https://juanniaoxx-books.github.io/Discrete-Mathematics-Chinese/) · [目录](https://juanniaoxx-books.github.io/Discrete-Mathematics-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/Discrete-Mathematics-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/Discrete-Mathematics-Chinese) |
 
 ## 编译与语言
 
@@ -75,7 +75,7 @@ hide:
 
 
 <div class="shelf-foot">
-  <p>共 21 本 · 391 章 · 655.6 万字 · 2,905 幅插图。</p>
+  <p>共 21 本 · 391 章 · 655.6 万字 · 2,934 幅插图。</p>
   <p>译文仅供学习交流，原书版权归原作者与出版方所有。</p>
 </div>
 </div>

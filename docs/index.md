@@ -15,7 +15,7 @@ hide:
     <span><b>21</b> 本书</span>
     <span><b>391</b> 章</span>
     <span><b>655.6</b> 万字</span>
-    <span><b>2,905</b> 幅插图</span>
+    <span><b>2,934</b> 幅插图</span>
   </div>
 </div>
 
@@ -408,7 +408,7 @@ hide:
       <div class="book-card-by">Kenneth H. Rosen</div>
       <p class="book-card-desc">从命题逻辑到图灵机：把证明、计数、图论与计算模型连成一条主线的离散数学经典。</p>
       <div class="book-card-stats">
-<span><b>13</b> 章</span><span><b>4830</b> 道题</span><span><b>62.9</b> 万字</span><span><b>405</b> 幅图</span>      </div>
+<span><b>13</b> 章</span><span><b>4830</b> 道题</span><span><b>62.9</b> 万字</span><span><b>434</b> 幅图</span>      </div>
       <div class="book-card-actions">
         <a class="shelf-btn primary" href="https://juanniaoxx-books.github.io/Discrete-Mathematics-Chinese/" target="_blank" rel="noopener">开始阅读</a>
         <a class="shelf-btn" href="https://juanniaoxx-books.github.io/Discrete-Mathematics-Chinese/contents/" target="_blank" rel="noopener">目录</a>
