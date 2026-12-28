@@ -11,7 +11,7 @@ site:
   hero_title: 计算机经典
   hero_sub: 中文书库
   en: A Chinese Reading Shelf for Classic Computer Science Books
-  description: 二十二本计算机经典的中文译注，按主题排成一架书，一页直达。
+  description: 二十三本计算机经典的中文译注，按主题排成一架书，一页直达。
   url: https://juanniaoxx.github.io/CS-Books-Chinese/
   repo: https://github.com/juanniaoxx/CS-Books-Chinese
 
@@ -35,7 +35,7 @@ categories:
   - id: math
     zh: 数学基础
     en: Mathematics & Foundations
-    note: 离散数学、组合数学、计算理论与算法的数学工具
+    note: 离散数学、组合数学、计算理论、信息论与算法的数学工具
   - id: compilers
     zh: 编译与语言
     en: Compilers & Language Implementation
@@ -865,6 +865,50 @@ books:
       - {label: 第 1 卷, zh: 自动机与语言, en: Automata and Languages, span: 第 0–2 章, count: 3}
       - {label: 第 2 卷, zh: 可计算性理论, en: Computability Theory, span: 第 3–6 章, count: 4}
       - {label: 第 3 卷, zh: 复杂性理论, en: Complexity Theory, span: 第 7–10 章, count: 4}
+
+  - id: mackay
+    dir: 信息论入门
+    title: 信息论入门
+    en: "Information Theory, Inference, and Learning Algorithms"
+    abbr: MacKay
+    authors: David J. C. MacKay
+    edition: 2003 年 6.0 版
+    publisher: Cambridge University Press
+    category: math
+    pages: https://juanniaoxx-books.github.io/Information-Theory-Chinese/
+    repo: https://github.com/juanniaoxx-books/Information-Theory-Chinese
+    stats:
+      chapters: 50
+      sections: 294
+      words: 30.6
+      figures: 356
+      tables: 95
+      terms: 64
+    tagline: 从压缩到推断再到学习：用概率、熵与算法把信息论连成一张完整的地图。
+    tags: 信息论 熵 数据压缩 信道编码 贝叶斯推断 机器学习 神经网络 稀疏图码 MacKay 推断
+    intro:
+      - 本书从「通信为什么可靠」出发，把信源编码、有噪信道编码、贝叶斯推断与机器学习放在同一套概率语言中：熵与互信息是度量，编码定理给出极限，推断算法把极限变成可以运行的方法。MacKay 用大量图示、算法框、习题与边注把信息论连成一张地图。
+      - 本译本译出第 1–50 章正文、习题与解答，省略前言、附录 A–C、参考文献与索引。原书置于页边的 356 幅插图与说明完整保留在网页右栏；公式与图表编号沿用原书，书末术语表收录 64 条。
+    audience: 信息论、通信、机器学习与数据科学方向的学生和研究者；已掌握概率论基础，想理解熵、编码、贝叶斯推断与神经网络之间联系的读者；希望把抽象定理落到算法上的工程师。
+    reading:
+      - 第 1–3 章建立「信息、概率、推断」的共同语言；第 4–7 章转向数据压缩；第 8–11 章进入有噪信道。
+      - 第 12–19 章是信息论专题，第 20–37 章进入概率与推断，第 38–46 章讨论神经网络，第 47–50 章回到稀疏图码。
+      - 每章末的习题与解答、右侧旁注和插图建议配合正文阅读；附录未译，遇到交叉引用可按完整目录检索。
+    extent: 第 1–50 章正文、习题与部分解答；原书前言、附录 A–C、参考文献与索引未译。
+    features:
+      - 7 卷 50 章、294 节；从压缩、信道编码到贝叶斯推断与稀疏图码完整编排。
+      - 356 幅插图、95 张表格、全部编号公式与算法框按原书顺序编排；插图统一置于页面右侧旁注栏。
+      - 保留每章习题与解答；术语首次出现写作「中文（English）」，书末术语表收录 64 条。
+      - 使用 LaTeX 书写公式，页面由 MathJax 渲染；代码块保留语言高亮。
+      - 全文可检索，支持浅色/深色模式、字号调节与阅读进度；插图可点击放大。
+    volumes:
+      - {label: 第 1 卷, zh: 信息论与概率基础, en: 'Foundations: Information and Inference', span: 第 1–3 章, count: 3}
+      - {label: 第 2 卷, zh: 数据压缩, en: Data Compression, span: 第 4–7 章, count: 4}
+      - {label: 第 3 卷, zh: 噪声信道编码, en: Noisy-Channel Coding, span: 第 8–11 章, count: 4}
+      - {label: 第 4 卷, zh: 信息论进一步主题, en: Further Topics in Information Theory, span: 第 12–19 章, count: 8}
+      - {label: 第 5 卷, zh: 概率与推断, en: Probabilities and Inference, span: 第 20–37 章, count: 18}
+      - {label: 第 6 卷, zh: 神经网络, en: Neural Networks, span: 第 38–46 章, count: 9}
+      - {label: 第 7 卷, zh: 稀疏图编码, en: Sparse Graph Codes, span: 第 47–50 章, count: 4}
 
   - id: compiler
     dir: 编译器设计
