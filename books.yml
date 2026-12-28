@@ -11,7 +11,7 @@ site:
   hero_title: 计算机经典
   hero_sub: 中文书库
   en: A Chinese Reading Shelf for Classic Computer Science Books
-  description: 二十一本计算机经典的中文译注，按主题排成一架书，一页直达。
+  description: 二十二本计算机经典的中文译注，按主题排成一架书，一页直达。
   url: https://juanniaoxx.github.io/CS-Books-Chinese/
   repo: https://github.com/juanniaoxx/CS-Books-Chinese
 
@@ -35,7 +35,7 @@ categories:
   - id: math
     zh: 数学基础
     en: Mathematics & Foundations
-    note: 离散数学、组合数学与算法的数学工具
+    note: 离散数学、组合数学、计算理论与算法的数学工具
   - id: compilers
     zh: 编译与语言
     en: Compilers & Language Implementation
@@ -825,6 +825,46 @@ books:
       - {label: 第 3 卷, zh: 计数、概率与递推, en: Counting, Probability, and Recurrence, span: 第 6–8 章, count: 3}
       - {label: 第 4 卷, zh: 关系与图论, en: Relations and Graph Theory, span: 第 9–10 章, count: 2}
       - {label: 第 5 卷, zh: 树、布尔代数与自动机, en: Trees, Boolean Algebra, and Automata, span: 第 11–13 章, count: 3}
+
+  - id: sipser
+    dir: 计算理论入门
+    title: 计算理论入门
+    en: "Introduction to the Theory of Computation, Third Edition"
+    abbr: Sipser
+    authors: Michael Sipser
+    edition: 第 3 版（2012）
+    publisher: Cengage Learning
+    category: math
+    pages: https://juanniaoxx-books.github.io/Theory-of-Computation-Chinese/
+    repo: https://github.com/juanniaoxx-books/Theory-of-Computation-Chinese
+    stats:
+      chapters: 11
+      sections: 44
+      words: 21.0
+      figures: 128
+      tables: 23
+      terms: 51
+    tagline: 从有限自动机到 NP 完全性：把「计算机能做什么、不能做什么」讲成一套清晰的定义与证明。
+    tags: 计算理论 自动机 正则语言 上下文无关语言 图灵机 可计算性 可判定性 NP完全性 复杂度 Sipser
+    intro:
+      - 《计算理论入门》把计算理论分成三个彼此相连的层次：自动机与语言、可计算性、复杂性。Sipser 的写法图例先行，再用定义、定理与证明把直觉收紧；有限自动机、正则语言、上下文无关文法、图灵机、可判定性与归约、P 与 NP、PSPACE 与空间层次依次展开。
+      - 本译本译出第 0–10 章正文，并完整保留每章末的练习、问题与部分习题解答；128 幅插图、23 张表格与全部编号公式按原书顺序编排。原书前言、参考书目与索引未译。
+    audience: 计算机专业本科生与研究生；准备计算理论、形式语言与自动机、复杂度课程或研究生入学考试的读者；希望补齐可计算性与复杂度基础的工程师。
+    reading:
+      - 第 0 章先复习集合、关系、图和证明方法；之后的每一章都以定义、例子和定理的方式推进。
+      - 第 1–2 章进入自动机与形式语言；第 3–6 章讨论图灵机、可判定性、可归约性与可计算性；第 7–10 章进入时间/空间复杂度、NP 完全性、层次定理与高级主题。
+      - 每章末的练习、问题和部分解答建议配合正文使用；书末术语表按卷汇总核心概念。
+    extent: 第 0–10 章正文、练习、问题与部分习题解答；原书前言、参考书目与索引未译。
+    features:
+      - 3 卷 11 章、44 节；自动机与语言、可计算性、复杂性三条主线连续编排。
+      - 126 幅编号插图、2 幅习题插图与 23 张表格；图题、表题和公式沿用原书编号。
+      - 每章末保留练习、问题与部分习题解答；题目前的 A 标记与部分解答对应。
+      - 术语首次出现写作「中文（English）」；书末术语表收录 51 条。
+      - 全文可检索，支持浅色/深色模式、字号调节与阅读进度；插图可点击放大。
+    volumes:
+      - {label: 第 1 卷, zh: 自动机与语言, en: Automata and Languages, span: 第 0–2 章, count: 3}
+      - {label: 第 2 卷, zh: 可计算性理论, en: Computability Theory, span: 第 3–6 章, count: 4}
+      - {label: 第 3 卷, zh: 复杂性理论, en: Complexity Theory, span: 第 7–10 章, count: 4}
 
   - id: compiler
     dir: 编译器设计

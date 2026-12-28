@@ -8,7 +8,7 @@ hide:
 
 # 全部书目
 
-<p class="page-lead">21 本书，按主题分为 6 组。每一行都给出在线阅读、完整目录、术语表与源码入口。</p>
+<p class="page-lead">22 本书，按主题分为 6 组。每一行都给出在线阅读、完整目录、术语表与源码入口。</p>
 
 ## 系统与底层
 
@@ -58,12 +58,13 @@ hide:
 
 ## 数学基础
 
-<p class="toc-vol-en">Mathematics & Foundations · 离散数学、组合数学与算法的数学工具</p>
+<p class="toc-vol-en">Mathematics & Foundations · 离散数学、组合数学、计算理论与算法的数学工具</p>
 
 | 书名 | 作者 | 规模 | 入口 |
 | --- | --- | --- | --- |
 | **[具体数学](https://juanniaoxx-books.github.io/Concrete-Mathematics-Chinese/)**<br><span class="catalog-en">Concrete Mathematics: A Foundation for Computer Science, Second Edition</span> | Ronald L. Graham、Donald E. Knuth、Oren Patashnik | 9 章 · 17.2 万字<br>129 幅图 · 324 术语 · 587 题 | [阅读](https://juanniaoxx-books.github.io/Concrete-Mathematics-Chinese/) · [目录](https://juanniaoxx-books.github.io/Concrete-Mathematics-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/Concrete-Mathematics-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/Concrete-Mathematics-Chinese) |
 | **[离散数学及其应用](https://juanniaoxx-books.github.io/Discrete-Mathematics-Chinese/)**<br><span class="catalog-en">Discrete Mathematics and Its Applications, Eighth Edition</span> | Kenneth H. Rosen | 13 章 · 62.9 万字<br>558 幅图 · 297 术语 · 4830 题 | [阅读](https://juanniaoxx-books.github.io/Discrete-Mathematics-Chinese/) · [目录](https://juanniaoxx-books.github.io/Discrete-Mathematics-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/Discrete-Mathematics-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/Discrete-Mathematics-Chinese) |
+| **[计算理论入门](https://juanniaoxx-books.github.io/Theory-of-Computation-Chinese/)**<br><span class="catalog-en">Introduction to the Theory of Computation, Third Edition</span> | Michael Sipser | 11 章 · 21.0 万字<br>128 幅图 · 51 术语 | [阅读](https://juanniaoxx-books.github.io/Theory-of-Computation-Chinese/) · [目录](https://juanniaoxx-books.github.io/Theory-of-Computation-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/Theory-of-Computation-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/Theory-of-Computation-Chinese) |
 
 ## 编译与语言
 
@@ -75,7 +76,7 @@ hide:
 
 
 <div class="shelf-foot">
-  <p>共 21 本 · 391 章 · 655.6 万字 · 3,058 幅插图。</p>
+  <p>共 22 本 · 402 章 · 676.6 万字 · 3,186 幅插图。</p>
   <p>译文仅供学习交流，原书版权归原作者与出版方所有。</p>
 </div>
 </div>
