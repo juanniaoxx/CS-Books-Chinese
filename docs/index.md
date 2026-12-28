@@ -10,22 +10,23 @@ hide:
   <h1>计算机经典<span class="hero-dot"> · </span><span class="hero-sub">中文书库</span></h1>
   <div class="cover-en">A Chinese Reading Shelf for Classic Computer Science Books</div>
   <div class="cover-rule"></div>
-  <p class="shelf-lead">二十三本计算机经典的中文译注，按主题排成一架书，一页直达。</p>
+  <p class="shelf-lead">二十四本计算机经典的中文译注，按主题排成一架书，一页直达。</p>
   <div class="cover-stats">
-    <span><b>23</b> 本书</span>
-    <span><b>452</b> 章</span>
-    <span><b>707.2</b> 万字</span>
-    <span><b>3,542</b> 幅插图</span>
+    <span><b>24</b> 本书</span>
+    <span><b>478</b> 章</span>
+    <span><b>740.6</b> 万字</span>
+    <span><b>3,583</b> 幅插图</span>
   </div>
 </div>
 
 <div class="shelf-tools">
   <div class="shelf-filters" role="group" aria-label="按主题筛选">
-    <button type="button" class="shelf-chip is-on" data-filter="all">全部<i>23</i></button>
+    <button type="button" class="shelf-chip is-on" data-filter="all">全部<i>24</i></button>
     <button type="button" class="shelf-chip" data-filter="systems">系统与底层<i>5</i></button>
     <button type="button" class="shelf-chip" data-filter="cpp">C++ 语言与工程<i>5</i></button>
     <button type="button" class="shelf-chip" data-filter="go">Go 语言与并发<i>2</i></button>
     <button type="button" class="shelf-chip" data-filter="data">数据、网络与算法<i>6</i></button>
+    <button type="button" class="shelf-chip" data-filter="engineering">工程实践<i>1</i></button>
     <button type="button" class="shelf-chip" data-filter="math">数学基础<i>4</i></button>
     <button type="button" class="shelf-chip" data-filter="compilers">编译与语言<i>1</i></button>
   </div>
@@ -375,6 +376,31 @@ hide:
     </article>
   </div>
 </section>
+<section class="shelf-section" data-cat="engineering">
+  <div class="shelf-section-head">
+    <h2>工程实践</h2>
+    <span>Engineering Practice</span>
+  </div>
+  <div class="book-grid">
+    <article class="book-card" data-cat="engineering" data-search="google 软件工程 software engineering at google: lessons learned from programming over time swe@google titus winters、tom manshreck、hyrum wright 软件工程 google 代码评审 测试 构建系统 持续集成 依赖管理 工程文化 可维护性 工程实践">
+      <div class="book-card-top">
+        <span class="book-card-no">19</span>
+        <span class="book-card-abbr">SWE@Google</span>
+      </div>
+      <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Google-Software-Engineering-Chinese/" target="_blank" rel="noopener">Google 软件工程</a></h3>
+      <div class="book-card-en">Software Engineering at Google: Lessons Learned from Programming Over Time</div>
+      <div class="book-card-by">Titus Winters、Tom Manshreck、Hyrum Wright</div>
+      <p class="book-card-desc">把软件工程放进时间里：从文化、流程到工具，看 Google 如何在大规模代码库中维护可持续的工程实践。</p>
+      <div class="book-card-stats">
+<span><b>26</b> 章</span><span><b>33.4</b> 万字</span><span><b>41</b> 幅图</span>      </div>
+      <div class="book-card-actions">
+        <a class="shelf-btn primary" href="https://juanniaoxx-books.github.io/Google-Software-Engineering-Chinese/" target="_blank" rel="noopener">开始阅读</a>
+        <a class="shelf-btn" href="https://juanniaoxx-books.github.io/Google-Software-Engineering-Chinese/contents/" target="_blank" rel="noopener">目录</a>
+        <a class="shelf-btn" href="https://github.com/juanniaoxx-books/Google-Software-Engineering-Chinese" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </article>
+  </div>
+</section>
 <section class="shelf-section" data-cat="math">
   <div class="shelf-section-head">
     <h2>数学基础</h2>
@@ -383,7 +409,7 @@ hide:
   <div class="book-grid">
     <article class="book-card" data-cat="math" data-search="具体数学 concrete mathematics: a foundation for computer science, second edition cm ronald l. graham、donald e. knuth、oren patashnik 具体数学 离散数学 递推 和式 二项式系数 生成函数 渐近性 组合数学 数学基础 graham knuth patashnik 数学基础">
       <div class="book-card-top">
-        <span class="book-card-no">19</span>
+        <span class="book-card-no">20</span>
         <span class="book-card-abbr">CM</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Concrete-Mathematics-Chinese/" target="_blank" rel="noopener">具体数学</a></h3>
@@ -400,7 +426,7 @@ hide:
     </article>
     <article class="book-card" data-cat="math" data-search="离散数学及其应用 discrete mathematics and its applications, eighth edition dmia kenneth h. rosen 离散数学 逻辑 集合 计数 概率 关系 图论 树 布尔代数 自动机 算法 kenneth rosen dmia 数学基础">
       <div class="book-card-top">
-        <span class="book-card-no">20</span>
+        <span class="book-card-no">21</span>
         <span class="book-card-abbr">DMIA</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Discrete-Mathematics-Chinese/" target="_blank" rel="noopener">离散数学及其应用</a></h3>
@@ -417,7 +443,7 @@ hide:
     </article>
     <article class="book-card" data-cat="math" data-search="计算理论入门 introduction to the theory of computation, third edition sipser michael sipser 计算理论 自动机 正则语言 上下文无关语言 图灵机 可计算性 可判定性 np完全性 复杂度 sipser 数学基础">
       <div class="book-card-top">
-        <span class="book-card-no">21</span>
+        <span class="book-card-no">22</span>
         <span class="book-card-abbr">Sipser</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Theory-of-Computation-Chinese/" target="_blank" rel="noopener">计算理论入门</a></h3>
@@ -434,7 +460,7 @@ hide:
     </article>
     <article class="book-card" data-cat="math" data-search="信息论入门 information theory, inference, and learning algorithms mackay david j. c. mackay 信息论 熵 数据压缩 信道编码 贝叶斯推断 机器学习 神经网络 稀疏图码 mackay 推断 数学基础">
       <div class="book-card-top">
-        <span class="book-card-no">22</span>
+        <span class="book-card-no">23</span>
         <span class="book-card-abbr">MacKay</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Information-Theory-Chinese/" target="_blank" rel="noopener">信息论入门</a></h3>
@@ -459,7 +485,7 @@ hide:
   <div class="book-grid">
     <article class="book-card" data-cat="compilers" data-search="编译器设计 engineering a compiler, third edition eac keith d. cooper、linda torczon 编译器 编译原理 词法分析 语法分析 中间表示 语法制导翻译 数据流分析 标量优化 指令选择 指令调度 寄存器分配 运行时优化 编译与语言">
       <div class="book-card-top">
-        <span class="book-card-no">23</span>
+        <span class="book-card-no">24</span>
         <span class="book-card-abbr">EaC</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Engineering-a-Compiler-Chinese/" target="_blank" rel="noopener">编译器设计</a></h3>

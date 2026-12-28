@@ -11,7 +11,7 @@ site:
   hero_title: 计算机经典
   hero_sub: 中文书库
   en: A Chinese Reading Shelf for Classic Computer Science Books
-  description: 二十三本计算机经典的中文译注，按主题排成一架书，一页直达。
+  description: 二十四本计算机经典的中文译注，按主题排成一架书，一页直达。
   url: https://juanniaoxx.github.io/CS-Books-Chinese/
   repo: https://github.com/juanniaoxx/CS-Books-Chinese
 
@@ -32,6 +32,10 @@ categories:
     zh: 数据、网络与算法
     en: Data, Networks & Algorithms
     note: 数据库、数据系统、计算机网络与算法面试
+  - id: engineering
+    zh: 工程实践
+    en: Engineering Practice
+    note: 软件工程、团队协作、代码质量与大规模开发工具
   - id: math
     zh: 数学基础
     en: Mathematics & Foundations
@@ -741,6 +745,49 @@ books:
       - {label: 第二卷, zh: 面试准备, en: Interview Preparation, span: 第 2–9 章, count: 8}
       - {label: 第三卷, zh: 题目与解答, en: Questions & Solutions, span: 第 10–26 章, count: 17}
       - {label: 第四卷, zh: 进阶与附录, en: Advanced Topics and Appendices, span: 第 27–29 章, count: 3}
+
+  - id: google-swe
+    dir: Google软件工程
+    title: Google 软件工程
+    en: "Software Engineering at Google: Lessons Learned from Programming Over Time"
+    abbr: SWE@Google
+    authors: Titus Winters、Tom Manshreck、Hyrum Wright
+    edition: 2020
+    publisher: O’Reilly Media
+    category: engineering
+    pages: https://juanniaoxx-books.github.io/Google-Software-Engineering-Chinese/
+    repo: https://github.com/juanniaoxx-books/Google-Software-Engineering-Chinese
+    stats:
+      chapters: 26
+      sections: 200
+      words: 33.4
+      figures: 41
+      tables: 3
+      terms: 62
+    tagline: 把软件工程放进时间里：从文化、流程到工具，看 Google 如何在大规模代码库中维护可持续的工程实践。
+    tags: 软件工程 Google 代码评审 测试 构建系统 持续集成 依赖管理 工程文化 可维护性
+    intro:
+      - 《Google 软件工程》不是一本语言或框架手册，而是把软件工程看作编程在时间维度上的延伸：代码会长期存在，组织会不断扩大，每一个技术选择都要在时间、规模与权衡之间作出取舍。Google 的工程师从文化、流程和工具三个层次，讲述他们如何让庞大的代码库与团队保持可持续。
+      - 本译本译出第 1–26 章正文，按「论题—文化—流程—工具—结语」五卷编排。原书每章末尾的脚注、代码示例与编号图表按原顺序保留；全书 41 幅插图、3 张表格与 62 条术语均可检索。
+    audience: 软件工程师、技术负责人与工程管理者；想了解 Google 如何做代码评审、测试、构建、依赖管理与持续交付的读者；正在面对代码库规模、团队协作或技术债问题的开发者。
+    reading:
+      - 第 1 章先建立软件工程与编程的差异，说明时间、规模与权衡三个核心变量。
+      - 第 2–7 章讨论文化：团队协作、知识共享、工程公平与领导力；第 8–15 章讨论流程：风格指南、代码评审、文档、测试与废弃。
+      - 第 16–25 章进入工具：版本控制、代码搜索、构建、静态分析、依赖管理、大规模变更、持续集成与持续交付；第 26 章收束全书。
+      - 每章末的脚注、代码示例与要点速览适合边读边查；书末术语表按卷汇总核心概念。
+    extent: 第 1–26 章正文、脚注、代码示例与章末要点；原书前言、附录与索引未译。
+    features:
+      - 5 卷 26 章、200 节；从论题、文化、流程到工具与结语完整编排。
+      - 41 幅插图、3 张表格与全部编号代码示例按原书顺序编排；图注、脚注与代码围栏完整保留。
+      - 代码块可复制，脚注可跳转；命令、变量与系统名保留原文。
+      - 术语首次出现写作「中文（English）」；书末术语表收录 62 条。
+      - 全文可检索，支持浅色/深色模式、字号调节与阅读进度；插图可点击放大。
+    volumes:
+      - {label: 第 1 卷, zh: 论题, en: Thesis, span: 第 1 章, count: 1}
+      - {label: 第 2 卷, zh: 文化, en: Culture, span: 第 2–7 章, count: 6}
+      - {label: 第 3 卷, zh: 流程, en: Processes, span: 第 8–15 章, count: 8}
+      - {label: 第 4 卷, zh: 工具, en: Tools, span: 第 16–25 章, count: 10}
+      - {label: 第 5 卷, zh: 结语, en: Conclusion, span: 第 26 章, count: 1}
 
   - id: concrete
     dir: 具体数学
