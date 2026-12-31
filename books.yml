@@ -11,7 +11,7 @@ site:
   hero_title: 计算机经典
   hero_sub: 中文书库
   en: A Chinese Reading Shelf for Classic Computer Science Books
-  description: 三十三本计算机经典的中文译注，按主题排成一架书，一页直达。
+  description: 三十四本计算机经典的中文译注，按主题排成一架书，一页直达。
   url: https://juanniaoxx.github.io/CS-Books-Chinese/
   repo: https://github.com/juanniaoxx/CS-Books-Chinese
 
@@ -28,6 +28,10 @@ categories:
     zh: Go 语言与并发
     en: Go Language & Concurrency
     note: Go 并发模型、工程模式与运行时
+  - id: typescript
+    zh: TypeScript 与 JavaScript
+    en: TypeScript & JavaScript
+    note: TypeScript 类型系统、JavaScript 互操作与工程实践
   - id: data
     zh: 数据、网络与算法
     en: Data, Networks & Algorithms
@@ -560,6 +564,52 @@ books:
       - {label: 第四部分, zh: 内存, en: "Memory", span: 第 12–14 章, count: 3}
       - {label: 第五部分, zh: 编译器与工具链, en: "Compiler and Toolchain", span: 第 15–17 章, count: 3}
       - {label: 第六部分, zh: 异构计算与 AI 时代的 Go, en: "Heterogeneous Computing and Go in the AI Era", span: 第 18–21 章, count: 4}
+
+  # ------------------------------------------------- TypeScript 与 JavaScript
+  - id: effective-typescript
+    dir: Effective TypeScript
+    title: Effective TypeScript（第 2 版）
+    en: "Effective TypeScript: 83 Specific Ways to Improve Your TypeScript"
+    abbr: Effective TypeScript
+    authors: Dan Vanderkam
+    edition: 第 2 版
+    publisher: O’Reilly Media，2024
+    category: typescript
+    pages: https://juanniaoxx-books.github.io/Effective-TypeScript-Chinese/
+    repo: https://github.com/juanniaoxx-books/Effective-TypeScript-Chinese
+    stats:
+      chapters: 10
+      sections: 83
+      words: 12.6
+      figures: 47
+      tables: 2
+      terms: 126
+    tagline: 83 个条款，从类型系统、类型推断与类型设计到泛型、声明文件和项目迁移，把 TypeScript 写得更精确、更可靠。
+    tags: TypeScript JavaScript 类型系统 类型推断 类型设计 泛型 类型安全 声明文件 源码映射 迁移
+    intro:
+      - 《Effective TypeScript》第 2 版以 83 个可独立查阅的条款组织内容：先建立类型系统与类型推断的心智模型，再讨论类型设计、不健全性与 any 类型、泛型与类型级编程，最后进入类型声明、运行调试和大型项目迁移。
+      - 本译本完整译出献词、两版前言及致谢、第 1–10 章与全部 83 个条款，保留每条后的要点总结、22 条脚注、47 幅编辑器截图与示意图、2 张表格和 935 个代码块，按每两章一卷编为五卷。原书附录（Item Mapping between First and Second Editions）与索引未译。
+    audience: 能读写基本 TypeScript、希望深入理解类型系统、类型设计、声明文件与大型项目迁移的开发者、技术负责人和 JavaScript 工程师。
+    reading:
+      - 前言（献词、两版前言与致谢）交代成书背景、著作缘起与代码示例约定，可按需选读。
+      - 第一卷（第 1–2 章）认识 TypeScript 类型系统，学会利用编辑器探查类型。
+      - 第二卷（第 3–4 章）掌握类型推断、控制流分析与类型设计。
+      - 第三卷（第 5–6 章）讨论 any 带来的不健全性，以及泛型和类型级编程。
+      - 第四卷（第 7–8 章）学习日常类型技巧、类型声明与 @types 实践。
+      - 第五卷（第 9–10 章）关注代码编写、运行调试、编译器性能和项目现代化。
+    extent: 献词、两版前言及致谢；正文第 1–10 章、83 个条款与各条要点总结；省略原书附录（Item Mapping between First and Second Editions）与索引。
+    chapter_note: 前言（献词、两版前言与致谢）单列一页，下列为正文 10 章。
+    features:
+      - 10 章 83 个条款加两版前言，约 12.6 万字；每两章一卷，共五卷，目录列出全部 83 个条款。
+      - 47 幅编辑器截图与类型示意图、2 张表格、935 个 TypeScript/JavaScript 代码块按原文顺序保留。
+      - 原书 Item 统一译为「条款」；代码示例、要点总结、NOTE/WARNING 提示框和脚注完整保留，图像与表格逐项核对。
+      - 前言单列一页，含献词、两版前言、图 P-1、O’Reilly 在线学习与第一版致谢。
+    volumes:
+      - {label: 第一卷, zh: 基础与类型系统, en: "Foundations and the Type System", span: 第 1–2 章, count: 2}
+      - {label: 第二卷, zh: 类型推断与类型设计, en: "Type Inference and Type Design", span: 第 3–4 章, count: 2}
+      - {label: 第三卷, zh: 不健全性与泛型, en: "Unsoundness and Generics", span: 第 5–6 章, count: 2}
+      - {label: 第四卷, zh: 实战技巧与类型声明, en: "Recipes and Type Declarations", span: 第 7–8 章, count: 2}
+      - {label: 第五卷, zh: 代码运行与项目迁移, en: "Running Code and Migration", span: 第 9–10 章, count: 2}
 
   # -------------------------------------------------------- 数据、网络与算法
   - id: dbconcepts
