@@ -11,7 +11,7 @@ site:
   hero_title: 计算机经典
   hero_sub: 中文书库
   en: A Chinese Reading Shelf for Classic Computer Science Books
-  description: 二十九本计算机经典的中文译注，按主题排成一架书，一页直达。
+  description: 三十本计算机经典的中文译注，按主题排成一架书，一页直达。
   url: https://juanniaoxx.github.io/CS-Books-Chinese/
   repo: https://github.com/juanniaoxx/CS-Books-Chinese
 
@@ -794,6 +794,44 @@ books:
       - 566 个 SQL 代码块、281 张表；SQL 可复制，查询结果以表格重排。
       - 术语表 60 条，支持中英文反查。
 
+  - id: sql-performance-explained
+    dir: SQL Performance Explained
+    title: SQL 性能详解
+    en: SQL Performance Explained
+    abbr: SQL Performance
+    authors: Markus Winand
+    edition: 英文版（2014 年更新）
+    publisher: Markus Winand（自出版），2012
+    category: data
+    pages: https://juanniaoxx-books.github.io/SQL-Performance-Explained-Chinese/
+    repo: https://github.com/juanniaoxx-books/SQL-Performance-Explained-Chinese
+    stats:
+      chapters: 8
+      sections: 28
+      words: 4.7
+      figures: 26
+      tables: 2
+      terms: 59
+    tagline: 从 B 树索引到 WHERE、连接、排序与分页，把 SQL 性能问题讲成可以验证的执行计划。
+    tags: SQL 数据库 索引 执行计划 查询优化 B树 MySQL Oracle PostgreSQL SQLServer 性能调优
+    intro:
+      - 《SQL Performance Explained》面向应用开发者，不从数据库管理员视角罗列参数，而是从一条 SQL 如何走索引讲起：B 树的叶节点与搜索树、复合索引的列顺序、`where` 谓词、函数与参数化查询、范围扫描与模糊匹配；再推进到连接算法、聚簇、排序与分组、Top-N 与分页，最后讨论插入、删除和更新如何被索引拖慢。
+      - 本译本译出第 1–8 章正文与旁注，按内容编为 3 / 3 / 2 三卷；保留 26 幅索引与执行示意图、2 张对照表以及 213 个可复制的 SQL 与执行计划代码块。原书前言、附录 A（各数据库的执行计划）与索引未译。
+    audience: 已有 SQL 基础、需要排查慢查询的开发者；经常编写查询与设计索引的后端工程师；想理解不同数据库执行计划和索引行为的数据库学习者。
+    reading:
+      - 第 1–3 章建立基础：索引结构、`where` 子句的使用方式，以及数据量、系统负载与吞吐量的关系。
+      - 第 4–6 章解释连接算法、聚簇与仅索引扫描、排序与分组如何借助或受限于索引。
+      - 第 7–8 章讨论 Top-N、分页、窗口函数，以及写入和修改数据时的索引维护开销。
+    extent: 正文第 1–8 章，编为三卷；省略原书前言、附录 A（Execution Plans）与索引。
+    features:
+      - 8 章 28 节、4.7 万字；按 3 / 3 / 2 章分为三卷，目录逐章列出全部小节。
+      - 26 幅示意图（含 1 幅由原书版面裁出的矢量示意图）、2 张对照表、213 个 SQL/执行计划代码块按原文顺序完整保留。
+      - 执行计划用等宽代码块呈现，图题、图号与正文交叉引用沿用原书；术语表收录 59 条。
+    volumes:
+      - {label: 第一卷, zh: 索引与查询, en: Indexes and Queries, span: 第 1–3 章, count: 3}
+      - {label: 第二卷, zh: 连接与排序, en: "Joins, Clustering and Sorting", span: 第 4–6 章, count: 3}
+      - {label: 第三卷, zh: 结果与修改, en: Partial Results and Modifications, span: 第 7–8 章, count: 2}
+
   - id: networking
     dir: 计算机网络自顶向下
     title: 计算机网络：自顶向下方法
@@ -1210,7 +1248,7 @@ routes:
     books: [primer, effective-cpp, templates, concurrency, stl]
   - name: 数据与算法
     desc: 从数据库与数据系统，到网络协议栈，再到算法面试。
-    books: [dbconcepts, ddia, hfsql, networking, ctci]
+    books: [dbconcepts, ddia, hfsql, sql-performance-explained, networking, ctci]
   - name: Go 工程方向
     desc: 从语言基础与并发模型，到工程实践、完整项目与运行时源码实现。
     books: [goconcurrency, gopl, 100-go-mistakes, go-blueprints, under-the-hood]
