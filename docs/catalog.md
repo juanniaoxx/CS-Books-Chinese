@@ -8,7 +8,7 @@ hide:
 
 # 全部书目
 
-<p class="page-lead">26 本书，按主题分为 7 组。每一行都给出在线阅读、完整目录、术语表与源码入口。</p>
+<p class="page-lead">28 本书，按主题分为 7 组。每一行都给出在线阅读、完整目录、术语表与源码入口。</p>
 
 ## 系统与底层
 
@@ -43,6 +43,7 @@ hide:
 | **[Go 并发编程](https://juanniaoxx-books.github.io/Concurrency-in-Go-Chinese/)**<br><span class="catalog-en">Concurrency in Go</span> | Katherine Cox-Buday | 6 章 · 8.0 万字<br>20 幅图 · 153 术语 | [阅读](https://juanniaoxx-books.github.io/Concurrency-in-Go-Chinese/) · [目录](https://juanniaoxx-books.github.io/Concurrency-in-Go-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/Concurrency-in-Go-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/Concurrency-in-Go-Chinese) |
 | **[Go 语言圣经](https://juanniaoxx-books.github.io/Go-Programming-Language-Chinese/)**<br><span class="catalog-en">The Go Programming Language</span> | Alan A. A. Donovan、Brian W. Kernighan | 13 章 · 1 附录 · 16.9 万字<br>34 幅图 · 195 术语 | [阅读](https://juanniaoxx-books.github.io/Go-Programming-Language-Chinese/) · [目录](https://juanniaoxx-books.github.io/Go-Programming-Language-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/Go-Programming-Language-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/Go-Programming-Language-Chinese) |
 | **[100 个 Go 错误](https://juanniaoxx-books.github.io/100-Go-Mistakes-Chinese/)**<br><span class="catalog-en">100 Go Mistakes and How to Avoid Them</span> | Teiva Harsanyi | 12 章 · 14.3 万字<br>127 幅图 · 199 术语 | [阅读](https://juanniaoxx-books.github.io/100-Go-Mistakes-Chinese/) · [目录](https://juanniaoxx-books.github.io/100-Go-Mistakes-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/100-Go-Mistakes-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/100-Go-Mistakes-Chinese) |
+| **[Go 编程蓝图](https://juanniaoxx-books.github.io/Go-Programming-Blueprints-Chinese/)**<br><span class="catalog-en">Go Programming Blueprints</span> | Mat Ryer | 11 章 · 10.8 万字<br>29 幅图 · 98 术语 | [阅读](https://juanniaoxx-books.github.io/Go-Programming-Blueprints-Chinese/) · [目录](https://juanniaoxx-books.github.io/Go-Programming-Blueprints-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/Go-Programming-Blueprints-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/Go-Programming-Blueprints-Chinese) |
 
 ## 数据、网络与算法
 
@@ -64,6 +65,7 @@ hide:
 | 书名 | 作者 | 规模 | 入口 |
 | --- | --- | --- | --- |
 | **[Google 软件工程](https://juanniaoxx-books.github.io/Google-Software-Engineering-Chinese/)**<br><span class="catalog-en">Software Engineering at Google: Lessons Learned from Programming Over Time</span> | Titus Winters、Tom Manshreck、Hyrum Wright | 26 章 · 33.4 万字<br>41 幅图 · 62 术语 | [阅读](https://juanniaoxx-books.github.io/Google-Software-Engineering-Chinese/) · [目录](https://juanniaoxx-books.github.io/Google-Software-Engineering-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/Google-Software-Engineering-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/Google-Software-Engineering-Chinese) |
+| **[程序员修炼之道](https://juanniaoxx-books.github.io/The-Pragmatic-Programmer-Chinese/)**<br><span class="catalog-en">The Pragmatic Programmer: Your Journey to Mastery, 20th Anniversary Edition</span> | Andrew Hunt、David Thomas | 9 章 · 13.5 万字<br>19 幅图 · 148 术语 | [阅读](https://juanniaoxx-books.github.io/The-Pragmatic-Programmer-Chinese/) · [目录](https://juanniaoxx-books.github.io/The-Pragmatic-Programmer-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/The-Pragmatic-Programmer-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/The-Pragmatic-Programmer-Chinese) |
 | **[设计模式](https://juanniaoxx-books.github.io/Design-Patterns-Chinese/)**<br><span class="catalog-en">Design Patterns: Elements of Reusable Object-Oriented Software</span> | Erich Gamma、Richard Helm、Ralph Johnson、John Vlissides | 6 章 · 13.8 万字<br>129 幅图 · 85 术语 | [阅读](https://juanniaoxx-books.github.io/Design-Patterns-Chinese/) · [目录](https://juanniaoxx-books.github.io/Design-Patterns-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/Design-Patterns-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/Design-Patterns-Chinese) |
 
 ## 数学基础
@@ -87,7 +89,7 @@ hide:
 
 
 <div class="shelf-foot">
-  <p>共 26 本 · 496 章 · 768.7 万字 · 3,839 幅插图。</p>
+  <p>共 28 本 · 516 章 · 793.0 万字 · 3,887 幅插图。</p>
   <p>译文仅供学习交流，原书版权归原作者与出版方所有。</p>
 </div>
 </div>

@@ -11,7 +11,7 @@ site:
   hero_title: 计算机经典
   hero_sub: 中文书库
   en: A Chinese Reading Shelf for Classic Computer Science Books
-  description: 二十六本计算机经典的中文译注，按主题排成一架书，一页直达。
+  description: 二十八本计算机经典的中文译注，按主题排成一架书，一页直达。
   url: https://juanniaoxx.github.io/CS-Books-Chinese/
   repo: https://github.com/juanniaoxx/CS-Books-Chinese
 
@@ -476,6 +476,45 @@ books:
       - {label: 第三卷, zh: 可靠性与并发, en: "Reliability and Concurrency", span: 第 7–9 章, count: 3}
       - {label: 第四卷, zh: 工程与性能, en: "Engineering and Performance", span: 第 10–12 章, count: 3}
 
+  - id: go-blueprints
+    dir: Go Programming Blueprints
+    title: Go 编程蓝图
+    en: Go Programming Blueprints
+    abbr: Go Blueprints
+    authors: Mat Ryer
+    edition: 第 2 版
+    publisher: Packt Publishing, 2016
+    category: go
+    pages: https://juanniaoxx-books.github.io/Go-Programming-Blueprints-Chinese/
+    repo: https://github.com/juanniaoxx-books/Go-Programming-Blueprints-Chinese
+    stats:
+      chapters: 11
+      sections: 74
+      words: 10.8
+      figures: 29
+      tables: 16
+      terms: 98
+    tagline: 从 WebSocket 聊天室到 Docker 部署，用 11 个可运行的项目走完 Go 服务端开发的完整流程。
+    tags: Go Golang WebSocket OAuth2 头像 命令行 分布式 NSQ MongoDB REST API 推荐 备份 App Engine Go kit gRPC Docker 微服务 部署
+    intro:
+      - 《Go Programming Blueprints》第 2 版以项目为章节，从浏览器里的实时聊天室出发，依次实现 OAuth2 登录、三种头像方案、域名发现命令行工具、NSQ 与 MongoDB 组成的投票流水线、RESTful API、Google Places 推荐服务、文件系统备份、App Engine 问答应用、Go kit 微服务，最后用 Docker 把服务部署到云端。
+      - 本译本将 11 章编为 3 / 3 / 3 / 2 的四卷，保留原书全部代码、命令输出、截图与表格；代码按原书第 2 版照录，未按现代 API 改写。原书前言、附录与索引未译。
+    audience: 已掌握 Go 基础语法、希望通过完整项目学习服务端开发的读者；也适合想系统梳理 Web、分布式系统与部署实践的工程师。
+    reading:
+      - 第 1–3 章从 WebSocket 聊天室开始，加入 OAuth2 用户账户与三种头像实现。
+      - 第 4–6 章进入命令行工具、NSQ/MongoDB 分布式投票系统与 RESTful API。
+      - 第 7–9 章实现推荐服务、文件系统备份与 App Engine 问答应用。
+      - 第 10–11 章用 Go kit 构建 gRPC/HTTP 微服务，并用 Docker 部署到 DigitalOcean。
+    extent: 正文第 1–11 章，分为四卷；省略原书前言、附录（Good Practices for a Stable Go Environment）与索引。
+    features:
+      - 11 章、4 卷，每卷 3 / 3 / 3 / 2 章；从聊天室到容器部署，完整保留 11 个项目的实现过程。
+      - 485 段代码与命令输出按原位置保留；29 幅截图与示意图、16 张表格全部收录。
+    volumes:
+      - {label: 第一卷, zh: 实时通信, en: "Real-time Communication", span: 第 1–3 章, count: 3}
+      - {label: 第二卷, zh: 分布式服务, en: "Distributed Services", span: 第 4–6 章, count: 3}
+      - {label: 第三卷, zh: 云端应用, en: "Cloud Applications", span: 第 7–9 章, count: 3}
+      - {label: 第四卷, zh: 微服务部署, en: "Microservices and Deployment", span: 第 10–11 章, count: 2}
+
   # -------------------------------------------------------- 数据、网络与算法
   - id: dbconcepts
     dir: 数据系统概念
@@ -829,6 +868,45 @@ books:
       - {label: 第 4 卷, zh: 工具, en: Tools, span: 第 16–25 章, count: 10}
       - {label: 第 5 卷, zh: 结语, en: Conclusion, span: 第 26 章, count: 1}
 
+  - id: pragmatic-programmer
+    dir: The_Progmatic
+    title: 程序员修炼之道
+    en: "The Pragmatic Programmer: Your Journey to Mastery, 20th Anniversary Edition"
+    abbr: Pragmatic
+    authors: Andrew Hunt、David Thomas
+    edition: 第 2 版（20 周年纪念版）
+    publisher: The Pragmatic Bookshelf
+    category: engineering
+    pages: https://juanniaoxx-books.github.io/The-Pragmatic-Programmer-Chinese/
+    repo: https://github.com/juanniaoxx-books/The-Pragmatic-Programmer-Chinese
+    stats:
+      chapters: 9
+      sections: 54
+      words: 13.5
+      figures: 19
+      tables: 4
+      terms: 148
+    tagline: 把务实当作方法：从个人态度、代码技艺到项目与团队，一套贯穿职业生涯的编程哲学。
+    tags: 软件工程 务实程序员 DRY 正交性 曳光弹 估算 调试 重构 并发 配置 团队
+    intro:
+      - 《程序员修炼之道》不是一本语法手册，也不是一套僵化的流程，而是把“务实”落到日常选择上的方法论：对自己的职业生涯负责，把知识当作投资组合，警惕重复与耦合，用契约、断言、曳光弹、原型和估算来应对真实世界的不确定性。
+      - 本译本译出第 1–9 章的全部 53 个课题与后记，按“根基—技艺—实践”三卷编排。原书挑战、练习、边栏与提示块均保留；19 幅插图依据原书内容重绘，4 张表格整理为可检索的 Markdown 表格，全部脚注与术语可查。
+    audience: 各阶段的软件工程师、技术负责人与计算机专业学生；想建立长期职业方法、提升代码设计与协作能力的读者；第一次读或重读这本书的人。
+    reading:
+      - 第 1–3 章是根基：务实的态度、设计与估算的方法，以及纯文本、Shell、编辑器、版本控制与调试等基本工具。
+      - 第 4–6 章是技艺：契约、断言、资源平衡、解耦、变换式编程、配置、继承与并发。
+      - 第 7–9 章是实践：编码时的判断、测试与重构、需求与敏捷，以及团队和交付。
+      - 每章可独立阅读；每章末的脚注与书末术语表适合边读边查。
+    extent: 第 1–9 章 53 个课题与后记；原书前言、参考文献与习题参考答案未译。
+    features:
+      - 3 卷 9 章 53 个课题 + 后记；按“根基—技艺—实践”重新编排，卷内保持原书课题顺序。
+      - 19 幅插图按上下文重绘；4 张表格保留为 Markdown 表格；代码块、边栏、提示块与挑战/练习完整保留。
+      - 98 条提示（原书 Tip 3–100）以提示块呈现；每章脚注集中在章末，术语表收录 148 条。
+    volumes:
+      - {label: 第 1 卷, zh: 根基, en: Foundations, span: 第 1–3 章, count: 3}
+      - {label: 第 2 卷, zh: 技艺, en: Craft, span: 第 4–6 章, count: 3}
+      - {label: 第 3 卷, zh: 实践, en: Practice, span: 第 7–9 章, count: 3}
+
   - id: design-patterns
     dir: 设计模式
     title: 设计模式
@@ -1087,3 +1165,6 @@ routes:
   - name: 数据与算法
     desc: 从数据库与数据系统，到网络协议栈，再到算法面试。
     books: [dbconcepts, ddia, hfsql, networking, ctci]
+  - name: Go 工程方向
+    desc: 从语言基础与并发模型，到工程实践与完整项目。
+    books: [goconcurrency, gopl, 100-go-mistakes, go-blueprints]
