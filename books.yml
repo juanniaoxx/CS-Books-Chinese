@@ -11,7 +11,7 @@ site:
   hero_title: 计算机经典
   hero_sub: 中文书库
   en: A Chinese Reading Shelf for Classic Computer Science Books
-  description: 三十本计算机经典的中文译注，按主题排成一架书，一页直达。
+  description: 三十一本计算机经典的中文译注，按主题排成一架书，一页直达。
   url: https://juanniaoxx.github.io/CS-Books-Chinese/
   repo: https://github.com/juanniaoxx/CS-Books-Chinese
 
@@ -832,6 +832,45 @@ books:
       - {label: 第二卷, zh: 连接与排序, en: "Joins, Clustering and Sorting", span: 第 4–6 章, count: 3}
       - {label: 第三卷, zh: 结果与修改, en: Partial Results and Modifications, span: 第 7–8 章, count: 2}
 
+  - id: high-performance-mysql
+    dir: high-performance-mysql
+    title: 高性能 MySQL
+    en: High Performance MySQL
+    abbr: High Performance MySQL
+    authors: Silvia Botros、Jeremy Tinley
+    edition: 第 4 版
+    publisher: O’Reilly Media，2022
+    category: data
+    pages: https://juanniaoxx-books.github.io/High-Performance-MySQL-Chinese/
+    repo: https://github.com/juanniaoxx-books/High-Performance-MySQL-Chinese
+    stats:
+      chapters: 13
+      sections: 77
+      words: 17.6
+      figures: 32
+      tables: 16
+      terms: 69
+    tagline: 从架构与监控到索引、查询、复制、备份与扩展，把 MySQL 大规模运行的工程方法讲透。
+    tags: MySQL 数据库 InnoDB 性能优化 索引 查询优化 备份 复制 高可用 分片 云数据库 合规
+    intro:
+      - 《High Performance MySQL》第 4 版以生产环境中的 MySQL 运维与扩展为主线：先建立服务器架构、并发控制、事务与 InnoDB 的基础认识，再讨论可靠性工程视角下的监控、Performance Schema、操作系统与硬件、服务器参数；随后进入模式设计、索引与查询优化，以及复制、备份恢复、分片扩展、云上部署与合规。
+      - 本译本译出第 1–13 章正文，按内容编为 5 / 3 / 3 / 2 四卷；保留 32 幅架构、拓扑与执行路径示意图和 16 张表格，并将原书 SQL、命令、配置片段与终端输出整理为 227 个可复制代码块。原书前言、附录 A（Upgrading MySQL）、附录 B（MySQL on Kubernetes）与索引未译。
+    audience: 已熟悉 SQL 与基本数据库概念、希望在实际生产环境中运行和扩展 MySQL 的开发者、DBA 与 SRE；需要理解 InnoDB、查询优化、复制与备份策略的工程师。
+    reading:
+      - 第 1–5 章建立基础：MySQL 架构与事务、面向可靠性工程的监控、Performance Schema、操作系统与硬件、服务器配置。
+      - 第 6–8 章进入模式设计、索引策略与查询优化，是日常性能调优的核心。
+      - 第 9–11 章覆盖复制、备份恢复与扩展策略；第 12–13 章讨论托管 MySQL、云上虚拟机与合规控制。
+    extent: 正文第 1–13 章，分为四卷；省略原书前言、附录 A（Upgrading MySQL）、附录 B（MySQL on Kubernetes）与索引。
+    features:
+      - 13 章 77 节、约 17.6 万字；按 5 / 3 / 3 / 2 章分为四卷，目录逐章列出全部小节。
+      - 32 幅示意图、16 张表格、227 个 SQL/命令/配置/输出代码块按原文顺序保留。
+      - 终端输出、执行计划与跨页表格已按原书版面还原；图表编号与交叉引用沿用原书。
+    volumes:
+      - {label: 第一卷, zh: 架构、观测与调优, en: "Architecture, Observability and Tuning", span: 第 1–5 章, count: 5}
+      - {label: 第二卷, zh: 模式、索引与查询, en: "Schema, Indexing and Queries", span: 第 6–8 章, count: 3}
+      - {label: 第三卷, zh: 复制、备份与扩展, en: "Replication, Backup and Scaling", span: 第 9–11 章, count: 3}
+      - {label: 第四卷, zh: 云端与合规, en: "Cloud and Compliance", span: 第 12–13 章, count: 2}
+
   - id: networking
     dir: 计算机网络自顶向下
     title: 计算机网络：自顶向下方法
@@ -1248,7 +1287,7 @@ routes:
     books: [primer, effective-cpp, templates, concurrency, stl]
   - name: 数据与算法
     desc: 从数据库与数据系统，到网络协议栈，再到算法面试。
-    books: [dbconcepts, ddia, hfsql, sql-performance-explained, networking, ctci]
+    books: [dbconcepts, ddia, hfsql, sql-performance-explained, high-performance-mysql, networking, ctci]
   - name: Go 工程方向
     desc: 从语言基础与并发模型，到工程实践、完整项目与运行时源码实现。
     books: [goconcurrency, gopl, 100-go-mistakes, go-blueprints, under-the-hood]

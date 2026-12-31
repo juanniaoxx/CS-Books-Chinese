@@ -10,22 +10,22 @@ hide:
   <h1>计算机经典<span class="hero-dot"> · </span><span class="hero-sub">中文书库</span></h1>
   <div class="cover-en">A Chinese Reading Shelf for Classic Computer Science Books</div>
   <div class="cover-rule"></div>
-  <p class="shelf-lead">三十本计算机经典的中文译注，按主题排成一架书，一页直达。</p>
+  <p class="shelf-lead">三十一本计算机经典的中文译注，按主题排成一架书，一页直达。</p>
   <div class="cover-stats">
-    <span><b>30</b> 本书</span>
-    <span><b>545</b> 章</span>
-    <span><b>846.4</b> 万字</span>
-    <span><b>4,050</b> 幅插图</span>
+    <span><b>31</b> 本书</span>
+    <span><b>558</b> 章</span>
+    <span><b>864.0</b> 万字</span>
+    <span><b>4,082</b> 幅插图</span>
   </div>
 </div>
 
 <div class="shelf-tools">
   <div class="shelf-filters" role="group" aria-label="按主题筛选">
-    <button type="button" class="shelf-chip is-on" data-filter="all">全部<i>30</i></button>
+    <button type="button" class="shelf-chip is-on" data-filter="all">全部<i>31</i></button>
     <button type="button" class="shelf-chip" data-filter="systems">系统与底层<i>5</i></button>
     <button type="button" class="shelf-chip" data-filter="cpp">C++ 语言与工程<i>5</i></button>
     <button type="button" class="shelf-chip" data-filter="go">Go 语言与并发<i>5</i></button>
-    <button type="button" class="shelf-chip" data-filter="data">数据、网络与算法<i>7</i></button>
+    <button type="button" class="shelf-chip" data-filter="data">数据、网络与算法<i>8</i></button>
     <button type="button" class="shelf-chip" data-filter="engineering">工程实践<i>3</i></button>
     <button type="button" class="shelf-chip" data-filter="math">数学基础<i>4</i></button>
     <button type="button" class="shelf-chip" data-filter="compilers">编译与语言<i>1</i></button>
@@ -408,9 +408,26 @@ hide:
         <a class="shelf-btn" href="https://github.com/juanniaoxx-books/SQL-Performance-Explained-Chinese" target="_blank" rel="noopener">GitHub</a>
       </div>
     </article>
-    <article class="book-card" data-cat="data" data-search="计算机网络：自顶向下方法 computer networking: a top-down approach computer networking james f. kurose、keith w. ross 计算机网络 协议 应用层 运输层 网络层 链路层 无线 网络安全 tcp ip 数据、网络与算法">
+    <article class="book-card" data-cat="data" data-search="高性能 mysql high performance mysql high performance mysql silvia botros、jeremy tinley mysql 数据库 innodb 性能优化 索引 查询优化 备份 复制 高可用 分片 云数据库 合规 数据、网络与算法">
       <div class="book-card-top">
         <span class="book-card-no">21</span>
+        <span class="book-card-abbr">High Performance MySQL</span>
+      </div>
+      <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/High-Performance-MySQL-Chinese/" target="_blank" rel="noopener">高性能 MySQL</a></h3>
+      <div class="book-card-en">High Performance MySQL</div>
+      <div class="book-card-by">Silvia Botros、Jeremy Tinley</div>
+      <p class="book-card-desc">从架构与监控到索引、查询、复制、备份与扩展，把 MySQL 大规模运行的工程方法讲透。</p>
+      <div class="book-card-stats">
+<span><b>13</b> 章</span><span><b>17.6</b> 万字</span><span><b>32</b> 幅图</span>      </div>
+      <div class="book-card-actions">
+        <a class="shelf-btn primary" href="https://juanniaoxx-books.github.io/High-Performance-MySQL-Chinese/" target="_blank" rel="noopener">开始阅读</a>
+        <a class="shelf-btn" href="https://juanniaoxx-books.github.io/High-Performance-MySQL-Chinese/contents/" target="_blank" rel="noopener">目录</a>
+        <a class="shelf-btn" href="https://github.com/juanniaoxx-books/High-Performance-MySQL-Chinese" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </article>
+    <article class="book-card" data-cat="data" data-search="计算机网络：自顶向下方法 computer networking: a top-down approach computer networking james f. kurose、keith w. ross 计算机网络 协议 应用层 运输层 网络层 链路层 无线 网络安全 tcp ip 数据、网络与算法">
+      <div class="book-card-top">
+        <span class="book-card-no">22</span>
         <span class="book-card-abbr">Computer Networking</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/ComputerNetwork_Top_to_Down_Chinese/" target="_blank" rel="noopener">计算机网络：自顶向下方法</a></h3>
@@ -427,7 +444,7 @@ hide:
     </article>
     <article class="book-card" data-cat="data" data-search="破解编程面试：189 道编程题与解答 cracking the coding interview, 6th edition ctci gayle laakmann mcdowell 算法 面试 数据结构 数组 链表 树 图 动态规划 系统设计 题解 ctci 数据、网络与算法">
       <div class="book-card-top">
-        <span class="book-card-no">22</span>
+        <span class="book-card-no">23</span>
         <span class="book-card-abbr">CTCI</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/CTCI-Chinese-Version/" target="_blank" rel="noopener">破解编程面试：189 道编程题与解答</a></h3>
@@ -452,7 +469,7 @@ hide:
   <div class="book-grid">
     <article class="book-card" data-cat="engineering" data-search="google 软件工程 software engineering at google: lessons learned from programming over time swe@google titus winters、tom manshreck、hyrum wright 软件工程 google 代码评审 测试 构建系统 持续集成 依赖管理 工程文化 可维护性 工程实践">
       <div class="book-card-top">
-        <span class="book-card-no">23</span>
+        <span class="book-card-no">24</span>
         <span class="book-card-abbr">SWE@Google</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Google-Software-Engineering-Chinese/" target="_blank" rel="noopener">Google 软件工程</a></h3>
@@ -469,7 +486,7 @@ hide:
     </article>
     <article class="book-card" data-cat="engineering" data-search="程序员修炼之道 the pragmatic programmer: your journey to mastery, 20th anniversary edition pragmatic andrew hunt、david thomas 软件工程 务实程序员 dry 正交性 曳光弹 估算 调试 重构 并发 配置 团队 工程实践">
       <div class="book-card-top">
-        <span class="book-card-no">24</span>
+        <span class="book-card-no">25</span>
         <span class="book-card-abbr">Pragmatic</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/The-Pragmatic-Programmer-Chinese/" target="_blank" rel="noopener">程序员修炼之道</a></h3>
@@ -486,7 +503,7 @@ hide:
     </article>
     <article class="book-card" data-cat="engineering" data-search="设计模式 design patterns: elements of reusable object-oriented software gof erich gamma、richard helm、ralph johnson、john vlissides 设计模式 面向对象 gof 创建型模式 结构型模式 行为型模式 可复用设计 软件架构 工程实践">
       <div class="book-card-top">
-        <span class="book-card-no">25</span>
+        <span class="book-card-no">26</span>
         <span class="book-card-abbr">GoF</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Design-Patterns-Chinese/" target="_blank" rel="noopener">设计模式</a></h3>
@@ -511,7 +528,7 @@ hide:
   <div class="book-grid">
     <article class="book-card" data-cat="math" data-search="具体数学 concrete mathematics: a foundation for computer science, second edition cm ronald l. graham、donald e. knuth、oren patashnik 具体数学 离散数学 递推 和式 二项式系数 生成函数 渐近性 组合数学 数学基础 graham knuth patashnik 数学基础">
       <div class="book-card-top">
-        <span class="book-card-no">26</span>
+        <span class="book-card-no">27</span>
         <span class="book-card-abbr">CM</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Concrete-Mathematics-Chinese/" target="_blank" rel="noopener">具体数学</a></h3>
@@ -528,7 +545,7 @@ hide:
     </article>
     <article class="book-card" data-cat="math" data-search="离散数学及其应用 discrete mathematics and its applications, eighth edition dmia kenneth h. rosen 离散数学 逻辑 集合 计数 概率 关系 图论 树 布尔代数 自动机 算法 kenneth rosen dmia 数学基础">
       <div class="book-card-top">
-        <span class="book-card-no">27</span>
+        <span class="book-card-no">28</span>
         <span class="book-card-abbr">DMIA</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Discrete-Mathematics-Chinese/" target="_blank" rel="noopener">离散数学及其应用</a></h3>
@@ -545,7 +562,7 @@ hide:
     </article>
     <article class="book-card" data-cat="math" data-search="计算理论入门 introduction to the theory of computation, third edition sipser michael sipser 计算理论 自动机 正则语言 上下文无关语言 图灵机 可计算性 可判定性 np完全性 复杂度 sipser 数学基础">
       <div class="book-card-top">
-        <span class="book-card-no">28</span>
+        <span class="book-card-no">29</span>
         <span class="book-card-abbr">Sipser</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Theory-of-Computation-Chinese/" target="_blank" rel="noopener">计算理论入门</a></h3>
@@ -562,7 +579,7 @@ hide:
     </article>
     <article class="book-card" data-cat="math" data-search="信息论入门 information theory, inference, and learning algorithms mackay david j. c. mackay 信息论 熵 数据压缩 信道编码 贝叶斯推断 机器学习 神经网络 稀疏图码 mackay 推断 数学基础">
       <div class="book-card-top">
-        <span class="book-card-no">29</span>
+        <span class="book-card-no">30</span>
         <span class="book-card-abbr">MacKay</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Information-Theory-Chinese/" target="_blank" rel="noopener">信息论入门</a></h3>
@@ -587,7 +604,7 @@ hide:
   <div class="book-grid">
     <article class="book-card" data-cat="compilers" data-search="编译器设计 engineering a compiler, third edition eac keith d. cooper、linda torczon 编译器 编译原理 词法分析 语法分析 中间表示 语法制导翻译 数据流分析 标量优化 指令选择 指令调度 寄存器分配 运行时优化 编译与语言">
       <div class="book-card-top">
-        <span class="book-card-no">30</span>
+        <span class="book-card-no">31</span>
         <span class="book-card-abbr">EaC</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Engineering-a-Compiler-Chinese/" target="_blank" rel="noopener">编译器设计</a></h3>
@@ -626,7 +643,7 @@ hide:
     <div class="route-card">
       <div class="route-name">数据与算法</div>
       <div class="route-chain">
-<a href="https://juanniaoxx-books.github.io/CMU15445_Book/" target="_blank" rel="noopener" title="数据库系统概念">DB Concepts</a><span>→</span><a href="https://juanniaoxx-books.github.io/DDIA-Chinese/" target="_blank" rel="noopener" title="数据密集型应用系统设计">DDIA</a><span>→</span><a href="https://juanniaoxx-books.github.io/Head-First-SQL-Chinese/" target="_blank" rel="noopener" title="深入浅出 SQL">Head First SQL</a><span>→</span><a href="https://juanniaoxx-books.github.io/SQL-Performance-Explained-Chinese/" target="_blank" rel="noopener" title="SQL 性能详解">SQL Performance</a><span>→</span><a href="https://juanniaoxx-books.github.io/ComputerNetwork_Top_to_Down_Chinese/" target="_blank" rel="noopener" title="计算机网络：自顶向下方法">Computer Networking</a><span>→</span><a href="https://juanniaoxx-books.github.io/CTCI-Chinese-Version/" target="_blank" rel="noopener" title="破解编程面试：189 道编程题与解答">CTCI</a>      </div>
+<a href="https://juanniaoxx-books.github.io/CMU15445_Book/" target="_blank" rel="noopener" title="数据库系统概念">DB Concepts</a><span>→</span><a href="https://juanniaoxx-books.github.io/DDIA-Chinese/" target="_blank" rel="noopener" title="数据密集型应用系统设计">DDIA</a><span>→</span><a href="https://juanniaoxx-books.github.io/Head-First-SQL-Chinese/" target="_blank" rel="noopener" title="深入浅出 SQL">Head First SQL</a><span>→</span><a href="https://juanniaoxx-books.github.io/SQL-Performance-Explained-Chinese/" target="_blank" rel="noopener" title="SQL 性能详解">SQL Performance</a><span>→</span><a href="https://juanniaoxx-books.github.io/High-Performance-MySQL-Chinese/" target="_blank" rel="noopener" title="高性能 MySQL">High Performance MySQL</a><span>→</span><a href="https://juanniaoxx-books.github.io/ComputerNetwork_Top_to_Down_Chinese/" target="_blank" rel="noopener" title="计算机网络：自顶向下方法">Computer Networking</a><span>→</span><a href="https://juanniaoxx-books.github.io/CTCI-Chinese-Version/" target="_blank" rel="noopener" title="破解编程面试：189 道编程题与解答">CTCI</a>      </div>
       <p>从数据库与数据系统，到网络协议栈，再到算法面试。</p>
     </div>
     <div class="route-card">
