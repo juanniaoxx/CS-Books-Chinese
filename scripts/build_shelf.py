@@ -53,6 +53,9 @@ def load_shelf() -> dict:
             book["scale"] = scale_text(book)
             book["catalog_scale"] = catalog_scale(book)
             book["page_base"] = book["pages"].rstrip("/") + "/"
+            # 大多数译本站点都有 contents/ 与 glossary/；外链站点可以单独给出实际地址。
+            book["contents_url"] = book.get("contents_url", book["page_base"] + "contents/")
+            book["glossary_url"] = book.get("glossary_url", book["page_base"] + "glossary/")
     by_id = {b["id"]: b for b in books}
     data["routes"] = [
         {"name": route["name"], "desc": route.get("desc", ""),

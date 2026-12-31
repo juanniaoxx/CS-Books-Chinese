@@ -18,7 +18,7 @@ hide:
 | 书名 | 作者 | 规模 | 入口 |
 | --- | --- | --- | --- |
 {% for book in category.books %}
-| **[{{ book.title }}]({{ book.page_base }})**<br><span class="catalog-en">{{ book.en }}</span> | {{ book.authors }} | {{ book.catalog_scale }} | [阅读]({{ book.page_base }}) · [目录]({{ book.page_base }}contents/) · [术语]({{ book.page_base }}glossary/) · [源码]({{ book.repo }}) |
+| **[{{ book.title }}]({{ book.page_base }})**<br><span class="catalog-en">{{ book.en }}</span> | {{ book.authors }} | {{ book.catalog_scale }} | [阅读]({{ book.page_base }}) · [目录]({{ book.contents_url }}) · [术语]({{ book.glossary_url }}) · [源码]({{ book.repo }}) |
 {% endfor %}
 
 {% endfor %}

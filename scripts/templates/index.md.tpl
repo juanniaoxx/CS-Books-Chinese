@@ -56,7 +56,7 @@ hide:
       </div>
       <div class="book-card-actions">
         <a class="shelf-btn primary" href="{{ book.page_base }}" target="_blank" rel="noopener">开始阅读</a>
-        <a class="shelf-btn" href="{{ book.page_base }}contents/" target="_blank" rel="noopener">目录</a>
+        <a class="shelf-btn" href="{{ book.contents_url }}" target="_blank" rel="noopener">目录</a>
         <a class="shelf-btn" href="{{ book.repo }}" target="_blank" rel="noopener">GitHub</a>
       </div>
     </article>
@@ -67,7 +67,7 @@ hide:
 
 <section class="shelf-routes">
   <div class="shelf-section-head">
-    <h2>三条阅读路线</h2>
+    <h2>{{ shelf.routes|length }} 条阅读路线</h2>
     <span>Reading Paths</span>
   </div>
   <div class="route-grid">

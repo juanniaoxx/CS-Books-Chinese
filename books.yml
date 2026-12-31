@@ -11,7 +11,7 @@ site:
   hero_title: 计算机经典
   hero_sub: 中文书库
   en: A Chinese Reading Shelf for Classic Computer Science Books
-  description: 二十八本计算机经典的中文译注，按主题排成一架书，一页直达。
+  description: 二十九本计算机经典的中文译注，按主题排成一架书，一页直达。
   url: https://juanniaoxx.github.io/CS-Books-Chinese/
   repo: https://github.com/juanniaoxx/CS-Books-Chinese
 
@@ -514,6 +514,52 @@ books:
       - {label: 第二卷, zh: 分布式服务, en: "Distributed Services", span: 第 4–6 章, count: 3}
       - {label: 第三卷, zh: 云端应用, en: "Cloud Applications", span: 第 7–9 章, count: 3}
       - {label: 第四卷, zh: 微服务部署, en: "Microservices and Deployment", span: 第 10–11 章, count: 2}
+
+  - id: under-the-hood
+    dir: Under the Hood
+    title: Go 语言原本
+    en: "Go Under the Hood: A study of Go's design & implementation"
+    abbr: Under the Hood
+    authors: Changkun Ou（欧长坤）
+    edition: 2026 修订版（基于 Go 1.26）
+    publisher: golang.design Initiative
+    category: go
+    pages: https://golang.design/under-the-hood/
+    contents_url: https://golang.design/under-the-hood/
+    glossary_url: https://golang.design/under-the-hood/zh-cn/glossary/
+    repo: https://github.com/golang-design/under-the-hood
+    stats:
+      chapters: 21
+      appendices: 1
+      sections: 118
+      words: 48.7
+      figures: 137
+      tables: 87
+      terms: 366
+    tagline: 一份不太简短的源码研究：掀开 Go 的引擎盖，从 Plan 9 汇编与 GMP 调度一路读到分配器、GC 和编译器。
+    tags: Go Golang 语言原本 源码研究 运行时 调度器 GMP goroutine channel 内存分配 垃圾回收 编译器 工具链 泛型 汇编 CSP
+    intro:
+      - 《Go 语言原本》沿着「问题、设计、演化、取舍、实现」的线索，把 Go 当成一台正在运转的语言机器来读：先看设计哲学、Plan 9 汇编与程序的生命周期，再进入类型系统、切片、map、函数与泛型，随后拆解 GMP 调度器、channel、同步原语与内存模型，最后落到内存分配器、垃圾回收器、栈管理、编译器流水线与可观测性工具。
+      - 全书以 Go 1.26 为基准重写校订，共六大部分 21 章，并加入 GPU、图形、AI 推理与 Agent 运行时等新主题。网页版由作者在 golang.design 持续维护，配有 102 张 Mermaid 示意图和 35 个交互可视化；书库直接链接官方在线版本，不复制也不改写原文。
+    audience: 有程序设计基础、想从源码层理解 Go 的语言特性、运行时、并发与编译器的开发者；准备深入学习 Go 内部机制的学生和工程师。
+    reading:
+      - 第 1–3 章建立全景：设计哲学与历史、Plan 9 汇编与调用约定、从编译到启动的程序生命周期。
+      - 第 4–8 章进入语言特性：类型系统、切片 / map / string、函数与 defer / panic、错误处理和泛型。
+      - 第 9–11 章讨论并发：goroutine 调度器、channel 与 select、同步原语和内存模型。
+      - 第 12–14 章拆解内存：分配器、垃圾回收器与执行栈管理；第 15–21 章覆盖编译器、工具链、模块与 GPU / AI 时代的 Go。
+    extent: 六大部分、21 章、118 节，另附附录 A 术语表（366 条）；官方网页版持续更新，正文以 Go 1.26 为基准。
+    features:
+      - 六大部分 21 章、118 节；从语言历史与汇编调用约定一直讲到运行时、编译器和异构计算。
+      - 102 张 Mermaid 示意图与 35 个交互可视化，按章节原位嵌入；保留 Go 1.26 源码与 Plan 9 汇编片段。
+      - 366 条术语的附录 A 术语表；全文可检索，随官方站点持续更新。
+      - 直接阅读作者维护的在线版本，包含 GPU、图形、AI 推理与 Agent 运行时等 Go 1.26 时代的新章节。
+    volumes:
+      - {label: 第一部分, zh: 全景与历史, en: "Overview and History", span: 第 1–3 章, count: 3}
+      - {label: 第二部分, zh: 语言特性的实现, en: "Language Features", span: 第 4–8 章, count: 5}
+      - {label: 第三部分, zh: 并发, en: "Concurrency", span: 第 9–11 章, count: 3}
+      - {label: 第四部分, zh: 内存, en: "Memory", span: 第 12–14 章, count: 3}
+      - {label: 第五部分, zh: 编译器与工具链, en: "Compiler and Toolchain", span: 第 15–17 章, count: 3}
+      - {label: 第六部分, zh: 异构计算与 AI 时代的 Go, en: "Heterogeneous Computing and Go in the AI Era", span: 第 18–21 章, count: 4}
 
   # -------------------------------------------------------- 数据、网络与算法
   - id: dbconcepts
@@ -1166,5 +1212,5 @@ routes:
     desc: 从数据库与数据系统，到网络协议栈，再到算法面试。
     books: [dbconcepts, ddia, hfsql, networking, ctci]
   - name: Go 工程方向
-    desc: 从语言基础与并发模型，到工程实践与完整项目。
-    books: [goconcurrency, gopl, 100-go-mistakes, go-blueprints]
+    desc: 从语言基础与并发模型，到工程实践、完整项目与运行时源码实现。
+    books: [goconcurrency, gopl, 100-go-mistakes, go-blueprints, under-the-hood]

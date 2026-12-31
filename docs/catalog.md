@@ -8,7 +8,7 @@ hide:
 
 # 全部书目
 
-<p class="page-lead">28 本书，按主题分为 7 组。每一行都给出在线阅读、完整目录、术语表与源码入口。</p>
+<p class="page-lead">29 本书，按主题分为 7 组。每一行都给出在线阅读、完整目录、术语表与源码入口。</p>
 
 ## 系统与底层
 
@@ -44,6 +44,7 @@ hide:
 | **[Go 语言圣经](https://juanniaoxx-books.github.io/Go-Programming-Language-Chinese/)**<br><span class="catalog-en">The Go Programming Language</span> | Alan A. A. Donovan、Brian W. Kernighan | 13 章 · 1 附录 · 16.9 万字<br>34 幅图 · 195 术语 | [阅读](https://juanniaoxx-books.github.io/Go-Programming-Language-Chinese/) · [目录](https://juanniaoxx-books.github.io/Go-Programming-Language-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/Go-Programming-Language-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/Go-Programming-Language-Chinese) |
 | **[100 个 Go 错误](https://juanniaoxx-books.github.io/100-Go-Mistakes-Chinese/)**<br><span class="catalog-en">100 Go Mistakes and How to Avoid Them</span> | Teiva Harsanyi | 12 章 · 14.3 万字<br>127 幅图 · 199 术语 | [阅读](https://juanniaoxx-books.github.io/100-Go-Mistakes-Chinese/) · [目录](https://juanniaoxx-books.github.io/100-Go-Mistakes-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/100-Go-Mistakes-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/100-Go-Mistakes-Chinese) |
 | **[Go 编程蓝图](https://juanniaoxx-books.github.io/Go-Programming-Blueprints-Chinese/)**<br><span class="catalog-en">Go Programming Blueprints</span> | Mat Ryer | 11 章 · 10.8 万字<br>29 幅图 · 98 术语 | [阅读](https://juanniaoxx-books.github.io/Go-Programming-Blueprints-Chinese/) · [目录](https://juanniaoxx-books.github.io/Go-Programming-Blueprints-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/Go-Programming-Blueprints-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/Go-Programming-Blueprints-Chinese) |
+| **[Go 语言原本](https://golang.design/under-the-hood/)**<br><span class="catalog-en">Go Under the Hood: A study of Go's design & implementation</span> | Changkun Ou（欧长坤） | 21 章 · 1 附录 · 48.7 万字<br>137 幅图 · 366 术语 | [阅读](https://golang.design/under-the-hood/) · [目录](https://golang.design/under-the-hood/) · [术语](https://golang.design/under-the-hood/zh-cn/glossary/) · [源码](https://github.com/golang-design/under-the-hood) |
 
 ## 数据、网络与算法
 
@@ -89,7 +90,7 @@ hide:
 
 
 <div class="shelf-foot">
-  <p>共 28 本 · 516 章 · 793.0 万字 · 3,887 幅插图。</p>
+  <p>共 29 本 · 537 章 · 841.7 万字 · 4,024 幅插图。</p>
   <p>译文仅供学习交流，原书版权归原作者与出版方所有。</p>
 </div>
 </div>

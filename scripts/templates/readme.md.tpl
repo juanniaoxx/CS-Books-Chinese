@@ -4,7 +4,7 @@
 
 中文译注 · {{ book.authors }} · {{ book.publisher }} · {{ book.edition }}
 
-[书库首页]({{ shelf.site.url }}) · [开始阅读]({{ book.page_base }}) · [完整目录]({{ book.page_base }}contents/) · [术语表]({{ book.page_base }}glossary/) · [GitHub 源码]({{ book.repo }})
+[书库首页]({{ shelf.site.url }}) · [开始阅读]({{ book.page_base }}) · [完整目录]({{ book.contents_url }}) · [术语表]({{ book.glossary_url }}) · [GitHub 源码]({{ book.repo }})
 
 > {{ book.tagline }}
 
@@ -58,7 +58,7 @@
 {% for feature in book.features %}
 - {{ feature }}
 {% endfor %}
-- 术语首次出现写作「中文（English）」，书末[术语表]({{ book.page_base }}glossary/)收录 {{ book.stats['terms'] }} 条。
+- 术语首次出现写作「中文（English）」，书末[术语表]({{ book.glossary_url }})收录 {{ book.stats['terms'] }} 条。
 - 全文可检索，支持浅色/深色模式、字号调节与阅读进度；{% if book.stats.get('figures') %}插图可点击放大；{% endif %}代码块可一键复制。
 
 ## 书库导航
