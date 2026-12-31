@@ -1,6 +1,6 @@
 # 计算机书库
 
-二十四本计算机经典教材的中文译注，收进同一架书。
+二十五本计算机经典教材的中文译注，收进同一架书。
 
 **在线阅读**：<https://juanniaoxx.github.io/CS-Books-Chinese/>　·　**全部书目**：<https://juanniaoxx.github.io/CS-Books-Chinese/catalog/>
 
@@ -16,11 +16,11 @@
 | C++ 语言与工程 | [C++ Primer 第 5 版](https://juanniaoxx-books.github.io/C-Primer_Chinese/) · [Effective C++ 双卷中文译注](https://juanniaoxx-books.github.io/Effective-morden-C-Chinese-Version/) · [C++ 模板：完整指南](https://juanniaoxx-books.github.io/Cpp_Templates-Chinese-Version/) · [C++ 并发编程实战](https://juanniaoxx-books.github.io/C-Concurrency-in-Action-Chinese-Version/) · [STL源码剖析](https://juanniaoxx-books.github.io/STL-/) |
 | Go 语言与并发 | [Go 并发编程](https://juanniaoxx-books.github.io/Concurrency-in-Go-Chinese/) · [Go 语言圣经](https://juanniaoxx-books.github.io/Go-Programming-Language-Chinese/) |
 | 数据、网络与算法 | [数据库系统概念](https://juanniaoxx-books.github.io/CMU15445_Book/) · [数据密集型应用系统设计](https://juanniaoxx-books.github.io/DDIA-Chinese/) · [算法导论](https://juanniaoxx-books.github.io/CLRS-Chinese/) · [深入浅出 SQL](https://juanniaoxx-books.github.io/Head-First-SQL-Chinese/) · [计算机网络：自顶向下方法](https://juanniaoxx-books.github.io/ComputerNetwork_Top_to_Down_Chinese/) · [破解编程面试：189 道编程题与解答](https://juanniaoxx-books.github.io/CTCI-Chinese-Version/) |
-| 工程实践 | [Google 软件工程](https://juanniaoxx-books.github.io/Google-Software-Engineering-Chinese/) |
+| 工程实践 | [Google 软件工程](https://juanniaoxx-books.github.io/Google-Software-Engineering-Chinese/) · [设计模式](https://juanniaoxx-books.github.io/Design-Patterns-Chinese/) |
 | 数学基础 | [具体数学](https://juanniaoxx-books.github.io/Concrete-Mathematics-Chinese/) · [离散数学及其应用](https://juanniaoxx-books.github.io/Discrete-Mathematics-Chinese/) · [计算理论入门](https://juanniaoxx-books.github.io/Theory-of-Computation-Chinese/) · [信息论入门](https://juanniaoxx-books.github.io/Information-Theory-Chinese/) |
 | 编译与语言 | [编译器设计](https://juanniaoxx-books.github.io/Engineering-a-Compiler-Chinese/) |
 
-共 478 章、约 740.6 万字、3,583 幅插图。
+共 484 章、约 754.4 万字、3,712 幅插图。
 
 ## 目录结构
 

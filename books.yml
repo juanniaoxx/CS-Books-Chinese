@@ -11,7 +11,7 @@ site:
   hero_title: 计算机经典
   hero_sub: 中文书库
   en: A Chinese Reading Shelf for Classic Computer Science Books
-  description: 二十四本计算机经典的中文译注，按主题排成一架书，一页直达。
+  description: 二十五本计算机经典的中文译注，按主题排成一架书，一页直达。
   url: https://juanniaoxx.github.io/CS-Books-Chinese/
   repo: https://github.com/juanniaoxx/CS-Books-Chinese
 
@@ -788,6 +788,46 @@ books:
       - {label: 第 3 卷, zh: 流程, en: Processes, span: 第 8–15 章, count: 8}
       - {label: 第 4 卷, zh: 工具, en: Tools, span: 第 16–25 章, count: 10}
       - {label: 第 5 卷, zh: 结语, en: Conclusion, span: 第 26 章, count: 1}
+
+  - id: design-patterns
+    dir: 设计模式
+    title: 设计模式
+    en: "Design Patterns: Elements of Reusable Object-Oriented Software"
+    abbr: GoF
+    authors: Erich Gamma、Richard Helm、Ralph Johnson、John Vlissides
+    edition: 1994
+    publisher: Addison-Wesley
+    category: engineering
+    pages: https://juanniaoxx-books.github.io/Design-Patterns-Chinese/
+    repo: https://github.com/juanniaoxx-books/Design-Patterns-Chinese
+    stats:
+      chapters: 6
+      sections: 48
+      words: 13.8
+      figures: 129
+      tables: 5
+      terms: 85
+    tagline: 把面向对象设计的经验写成 23 个模式：从抽象工厂到访问者，一套可复用设计的共同语言。
+    tags: 设计模式 面向对象 GoF 创建型模式 结构型模式 行为型模式 可复用设计 软件架构
+    intro:
+      - 《设计模式》把面向对象软件设计中反复出现的问题与经过验证的解法，凝练成 23 个有名称、有结构、有适用条件的模式。全书先说明对象、类、接口、继承与组合如何支撑可复用设计，再用 Lexi 文档编辑器案例把原则落到架构，随后进入创建型、结构型和行为型三类模式目录。
+      - 本译本译出第 1–6 章正文，按「设计模式序论—创建型模式—结构型模式—行为型模式—结语」分为五卷。23 个模式各自成节，保留意图、别名、动机、适用性、结构、参与者、协作、效果、实现、示例代码、已知应用与相关模式等全部栏目；全书 129 幅插图、5 张表格、267 个代码块与 85 条术语均可检索。
+    audience: 面向对象程序员、软件设计师与架构师；准备学习 GoF 设计模式或重读经典的开发者；希望从记住模式名字进一步理解模式动机、协作与取舍的读者。
+    reading:
+      - 第 1 章建立设计模式的共同词汇，说明抽象、封装、继承、组合与委托如何解决设计问题；第 2 章以 Lexi 为主线，提前使用并串联多种模式。
+      - 第 3–5 章是模式目录：创建型 5 个、结构型 7 个、行为型 11 个；可顺序通读，也可沿相关模式在目录间跳转。
+      - 每个模式先读意图与适用性，再看结构、参与者与协作，最后读示例代码与已知应用；章首导读和书末术语表适合配合查阅。
+    extent: 第 1–6 章正文、脚注、全部图表与示例代码；原书前言、附录 A–C、参考文献与索引未译。
+    features:
+      - 5 卷 6 章、48 节；23 个模式各自成节，创建型、结构型、行为型三卷目录层级一致。
+      - 129 幅插图、5 张表格与 267 个代码块按原书顺序保留；图注、脚注与代码围栏完整。
+      - 代码块可复制（C++ 244、Smalltalk 20、文法/伪码 3）；命令行、类名、函数名与变量名保留原文。
+    volumes:
+      - {label: 第 1 卷, zh: 设计模式序论, en: Introduction and Case Study, span: 第 1–2 章, count: 2}
+      - {label: 第 2 卷, zh: 创建型模式, en: Creational Patterns, span: 第 3 章, count: 1}
+      - {label: 第 3 卷, zh: 结构型模式, en: Structural Patterns, span: 第 4 章, count: 1}
+      - {label: 第 4 卷, zh: 行为型模式, en: Behavioral Patterns, span: 第 5 章, count: 1}
+      - {label: 第 5 卷, zh: 结语, en: Conclusion, span: 第 6 章, count: 1}
 
   - id: concrete
     dir: 具体数学

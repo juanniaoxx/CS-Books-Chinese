@@ -8,7 +8,7 @@ hide:
 
 # 全部书目
 
-<p class="page-lead">24 本书，按主题分为 7 组。每一行都给出在线阅读、完整目录、术语表与源码入口。</p>
+<p class="page-lead">25 本书，按主题分为 7 组。每一行都给出在线阅读、完整目录、术语表与源码入口。</p>
 
 ## 系统与底层
 
@@ -63,6 +63,7 @@ hide:
 | 书名 | 作者 | 规模 | 入口 |
 | --- | --- | --- | --- |
 | **[Google 软件工程](https://juanniaoxx-books.github.io/Google-Software-Engineering-Chinese/)**<br><span class="catalog-en">Software Engineering at Google: Lessons Learned from Programming Over Time</span> | Titus Winters、Tom Manshreck、Hyrum Wright | 26 章 · 33.4 万字<br>41 幅图 · 62 术语 | [阅读](https://juanniaoxx-books.github.io/Google-Software-Engineering-Chinese/) · [目录](https://juanniaoxx-books.github.io/Google-Software-Engineering-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/Google-Software-Engineering-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/Google-Software-Engineering-Chinese) |
+| **[设计模式](https://juanniaoxx-books.github.io/Design-Patterns-Chinese/)**<br><span class="catalog-en">Design Patterns: Elements of Reusable Object-Oriented Software</span> | Erich Gamma、Richard Helm、Ralph Johnson、John Vlissides | 6 章 · 13.8 万字<br>129 幅图 · 85 术语 | [阅读](https://juanniaoxx-books.github.io/Design-Patterns-Chinese/) · [目录](https://juanniaoxx-books.github.io/Design-Patterns-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/Design-Patterns-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/Design-Patterns-Chinese) |
 
 ## 数学基础
 
@@ -85,7 +86,7 @@ hide:
 
 
 <div class="shelf-foot">
-  <p>共 24 本 · 478 章 · 740.6 万字 · 3,583 幅插图。</p>
+  <p>共 25 本 · 484 章 · 754.4 万字 · 3,712 幅插图。</p>
   <p>译文仅供学习交流，原书版权归原作者与出版方所有。</p>
 </div>
 </div>
