@@ -11,7 +11,7 @@ site:
   hero_title: 计算机经典
   hero_sub: 中文书库
   en: A Chinese Reading Shelf for Classic Computer Science Books
-  description: 三十二本计算机经典的中文译注，按主题排成一架书，一页直达。
+  description: 三十三本计算机经典的中文译注，按主题排成一架书，一页直达。
   url: https://juanniaoxx.github.io/CS-Books-Chinese/
   repo: https://github.com/juanniaoxx/CS-Books-Chinese
 
@@ -912,6 +912,47 @@ books:
       - {label: 第 IV 部分, zh: 查询执行, en: "Query Execution", span: 第 16–23 章, count: 8}
       - {label: 第 V 部分, zh: 索引类型, en: "Types of Indexes", span: 第 24–29 章 + 结语, count: 7}
 
+  - id: tcp-ip-illustrated-vol1
+    dir: TCP IP卷一
+    title: TCP/IP 协议卷一
+    en: "TCP/IP Illustrated, Volume 1: The Protocols"
+    abbr: TCP/IP Illustrated
+    authors: Kevin R. Fall、W. Richard Stevens
+    edition: 第 2 版
+    publisher: Addison-Wesley，2012
+    category: data
+    pages: https://juanniaoxx-books.github.io/TCP-IP-Illustrated-Vol1-Chinese/
+    repo: https://github.com/juanniaoxx-books/TCP-IP-Illustrated-Vol1-Chinese
+    stats:
+      chapters: 18
+      sections: 187
+      words: 43.8
+      figures: 357
+      tables: 73
+      terms: 148
+    tagline: 从体系结构与 IP 地址，到 ICMP、DNS 与 TCP 的可靠传输、拥塞控制和安全机制，沿着协议栈读透 TCP/IP。
+    tags: TCP/IP 计算机网络 协议 分组 IP TCP UDP DNS ARP ICMP NAT 安全
+    intro:
+      - 《TCP/IP 协议卷一》第 2 版以 TCP/IP 协议族为主线，从体系结构与链路层讲起，逐层讨论 IP 地址、IP 首部与寻址、DHCP、防火墙与 NAT、ICMP、广播与本地组播、UDP 与 IP 分片、DNS，以及 TCP 的连接管理、超时重传、窗口管理、拥塞控制、保活，最后进入 EAP、IPsec、TLS、DNSSEC 与 DKIM。
+      - 本译本译出第 1–18 章正文，按内容编为五卷；保留 350 幅带编号插图、4 幅续图与 3 幅公式图（图 3-9 以表格呈现），以及 73 张表格和 255 个代码块。原书前言、附录与索引未译。
+    audience: 具备基本计算机网络与操作系统知识、希望系统理解 TCP/IP 协议栈细节与安全问题的学生、网络工程师、系统与安全开发者。
+    reading:
+      - 第一卷（第 1–4 章）建立协议体系结构、IP 地址、链路层与 ARP 的基础。
+      - 第二卷（第 5–7 章）进入 IP、DHCP 与自动配置、防火墙与 NAT。
+      - 第三卷（第 8–11 章）涵盖 ICMP、组播、UDP 与 IP 分片，以及 DNS 名称解析。
+      - 第四、五卷（第 12–18 章）深入 TCP 连接、重传、流控、拥塞控制、保活以及 EAP、IPsec、TLS、DNSSEC 与 DKIM。
+    extent: 正文第 1–18 章，分为五卷；省略原书前言、附录与索引。
+    features:
+      - 18 章 187 节、约 43.8 万字；按 4 / 3 / 4 / 4 / 3 章分为五卷，目录逐章列出全部编号小节。
+      - 350 幅带编号插图、4 幅续图与 3 幅公式图；图 3-9 以表格呈现；73 张表格；255 个命令、抓包输出与协议字段代码块按原文顺序保留。
+      - 原书抓包输出、终端会话与协议字段布局已从段落或伪表格恢复为完整代码块；图片与图注逐幅核对，缺图与编号错位已依照 PDF 修复。
+    volumes:
+      - {label: 第一卷, zh: 基础与链路层, en: "Foundations and Link Layer", span: 第 1–4 章, count: 4}
+      - {label: 第二卷, zh: 网络层与配置, en: "Network Layer and Configuration", span: 第 5–7 章, count: 3}
+      - {label: 第三卷, zh: 控制报文与传输基础, en: "Control Messages and Transport Basics", span: 第 8–11 章, count: 4}
+      - {label: 第四卷, zh: TCP 连接与流控, en: "TCP Connections and Flow Control", span: 第 12–15 章, count: 4}
+      - {label: 第五卷, zh: TCP 高级机制与安全, en: "Advanced TCP and Security", span: 第 16–18 章, count: 3}
+
   - id: networking
     dir: 计算机网络自顶向下
     title: 计算机网络：自顶向下方法
@@ -1328,7 +1369,7 @@ routes:
     books: [primer, effective-cpp, templates, concurrency, stl]
   - name: 数据与算法
     desc: 从数据库与数据系统，到网络协议栈，再到算法面试。
-    books: [dbconcepts, ddia, hfsql, sql-performance-explained, high-performance-mysql, postgresql-14-internals, networking, ctci]
+    books: [dbconcepts, ddia, hfsql, sql-performance-explained, high-performance-mysql, postgresql-14-internals, tcp-ip-illustrated-vol1, networking, ctci]
   - name: Go 工程方向
     desc: 从语言基础与并发模型，到工程实践、完整项目与运行时源码实现。
     books: [goconcurrency, gopl, 100-go-mistakes, go-blueprints, under-the-hood]
