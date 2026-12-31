@@ -11,7 +11,7 @@ site:
   hero_title: 计算机经典
   hero_sub: 中文书库
   en: A Chinese Reading Shelf for Classic Computer Science Books
-  description: 三十一本计算机经典的中文译注，按主题排成一架书，一页直达。
+  description: 三十二本计算机经典的中文译注，按主题排成一架书，一页直达。
   url: https://juanniaoxx.github.io/CS-Books-Chinese/
   repo: https://github.com/juanniaoxx/CS-Books-Chinese
 
@@ -871,6 +871,47 @@ books:
       - {label: 第三卷, zh: 复制、备份与扩展, en: "Replication, Backup and Scaling", span: 第 9–11 章, count: 3}
       - {label: 第四卷, zh: 云端与合规, en: "Cloud and Compliance", span: 第 12–13 章, count: 2}
 
+  - id: postgresql-14-internals
+    dir: Postgresql internals
+    title: PostgreSQL 14 内部原理
+    en: PostgreSQL 14 Internals
+    abbr: PostgreSQL Internals
+    authors: Egor Rogov
+    edition: 2023 年版
+    publisher: Postgres Professional，2023
+    category: data
+    pages: https://juanniaoxx-books.github.io/PostgreSQL-14-Internals-Chinese/
+    repo: https://github.com/juanniaoxx-books/PostgreSQL-14-Internals-Chinese
+    stats:
+      chapters: 29
+      sections: 145
+      words: 14.2
+      figures: 128
+      tables: 10
+      terms: 83
+    tagline: 从页与元组到查询执行与索引类型，拆开 PostgreSQL 14 的存储、MVCC、WAL、锁与优化器。
+    tags: PostgreSQL 数据库 MVCC WAL 缓冲区 锁 查询优化 索引 B树 GiST GIN BRIN 存储引擎
+    intro:
+      - 《PostgreSQL 14 Internals》从 PostgreSQL 如何在页和元组上实现 MVCC 讲起，依次拆解隔离级别、快照与可见性、页清理、VACUUM、冻结与重建；再进入缓冲区缓存、预写日志、各类锁、查询执行与统计信息、连接和排序算法；最后逐类讨论 B 树、哈希、GiST、SP-GiST、GIN 与 BRIN 索引。
+      - 本译本译出导论、第 I–V 部分共 29 章以及结语，保留 145 个小节、128 幅示意图、10 张表格和 922 个 SQL/终端输出代码块。原书 About This Book、索引等前言与附录内容未译。
+    audience: 想理解 PostgreSQL 存储、MVCC、WAL、锁、查询优化器与索引内部机制的数据库工程师、DBA 和系统开发者。
+    reading:
+      - 导论与第 I 部分建立基础：数据组织、页与元组、隔离级别、快照可见性、页清理、VACUUM、冻结与重建。
+      - 第 II–III 部分讨论缓冲区缓存、WAL 与锁；第 IV 部分进入查询执行、统计信息和连接/排序算法。
+      - 第 V 部分逐个剖析六类索引，最后以结语收束。
+    extent: 导论、第 I–V 部分 29 章与结语；省略 About This Book、索引等前言与附录内容。
+    features:
+      - 29 章与结语、145 节、约 14.2 万字；按原书导论与 Part I–V 编排为六个内容部分。
+      - 128 幅存储、MVCC、WAL、锁、执行器与索引示意图，10 张表格，922 个 SQL/终端输出代码块完整保留。
+      - 图、代码与表格均按原书顺序；脚注按篇内出现顺序重编号，保留全部链接。
+    volumes:
+      - {label: 导论, zh: 概述, en: "Data Organization, Processes and the Client-Server Protocol", span: 第 1 章, count: 1}
+      - {label: 第 I 部分, zh: 隔离与 MVCC, en: "Isolation and MVCC", span: 第 2–8 章, count: 7}
+      - {label: 第 II 部分, zh: 缓冲区缓存与 WAL, en: "Buffer Cache and WAL", span: 第 9–11 章, count: 3}
+      - {label: 第 III 部分, zh: 锁, en: "Locks", span: 第 12–15 章, count: 4}
+      - {label: 第 IV 部分, zh: 查询执行, en: "Query Execution", span: 第 16–23 章, count: 8}
+      - {label: 第 V 部分, zh: 索引类型, en: "Types of Indexes", span: 第 24–29 章 + 结语, count: 7}
+
   - id: networking
     dir: 计算机网络自顶向下
     title: 计算机网络：自顶向下方法
@@ -1287,7 +1328,7 @@ routes:
     books: [primer, effective-cpp, templates, concurrency, stl]
   - name: 数据与算法
     desc: 从数据库与数据系统，到网络协议栈，再到算法面试。
-    books: [dbconcepts, ddia, hfsql, sql-performance-explained, high-performance-mysql, networking, ctci]
+    books: [dbconcepts, ddia, hfsql, sql-performance-explained, high-performance-mysql, postgresql-14-internals, networking, ctci]
   - name: Go 工程方向
     desc: 从语言基础与并发模型，到工程实践、完整项目与运行时源码实现。
     books: [goconcurrency, gopl, 100-go-mistakes, go-blueprints, under-the-hood]
