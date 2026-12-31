@@ -8,7 +8,7 @@ hide:
 
 # 全部书目
 
-<p class="page-lead">25 本书，按主题分为 7 组。每一行都给出在线阅读、完整目录、术语表与源码入口。</p>
+<p class="page-lead">26 本书，按主题分为 7 组。每一行都给出在线阅读、完整目录、术语表与源码入口。</p>
 
 ## 系统与底层
 
@@ -42,6 +42,7 @@ hide:
 | --- | --- | --- | --- |
 | **[Go 并发编程](https://juanniaoxx-books.github.io/Concurrency-in-Go-Chinese/)**<br><span class="catalog-en">Concurrency in Go</span> | Katherine Cox-Buday | 6 章 · 8.0 万字<br>20 幅图 · 153 术语 | [阅读](https://juanniaoxx-books.github.io/Concurrency-in-Go-Chinese/) · [目录](https://juanniaoxx-books.github.io/Concurrency-in-Go-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/Concurrency-in-Go-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/Concurrency-in-Go-Chinese) |
 | **[Go 语言圣经](https://juanniaoxx-books.github.io/Go-Programming-Language-Chinese/)**<br><span class="catalog-en">The Go Programming Language</span> | Alan A. A. Donovan、Brian W. Kernighan | 13 章 · 1 附录 · 16.9 万字<br>34 幅图 · 195 术语 | [阅读](https://juanniaoxx-books.github.io/Go-Programming-Language-Chinese/) · [目录](https://juanniaoxx-books.github.io/Go-Programming-Language-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/Go-Programming-Language-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/Go-Programming-Language-Chinese) |
+| **[100 个 Go 错误](https://juanniaoxx-books.github.io/100-Go-Mistakes-Chinese/)**<br><span class="catalog-en">100 Go Mistakes and How to Avoid Them</span> | Teiva Harsanyi | 12 章 · 14.3 万字<br>127 幅图 · 199 术语 | [阅读](https://juanniaoxx-books.github.io/100-Go-Mistakes-Chinese/) · [目录](https://juanniaoxx-books.github.io/100-Go-Mistakes-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/100-Go-Mistakes-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/100-Go-Mistakes-Chinese) |
 
 ## 数据、网络与算法
 
@@ -86,7 +87,7 @@ hide:
 
 
 <div class="shelf-foot">
-  <p>共 25 本 · 484 章 · 754.4 万字 · 3,712 幅插图。</p>
+  <p>共 26 本 · 496 章 · 768.7 万字 · 3,839 幅插图。</p>
   <p>译文仅供学习交流，原书版权归原作者与出版方所有。</p>
 </div>
 </div>

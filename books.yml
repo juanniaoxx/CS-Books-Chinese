@@ -11,7 +11,7 @@ site:
   hero_title: 计算机经典
   hero_sub: 中文书库
   en: A Chinese Reading Shelf for Classic Computer Science Books
-  description: 二十五本计算机经典的中文译注，按主题排成一架书，一页直达。
+  description: 二十六本计算机经典的中文译注，按主题排成一架书，一页直达。
   url: https://juanniaoxx.github.io/CS-Books-Chinese/
   repo: https://github.com/juanniaoxx/CS-Books-Chinese
 
@@ -435,6 +435,46 @@ books:
       - {label: 第二卷, zh: 抽象建模, en: "Abstractions and Organization", span: 第 4–7 章, count: 4}
       - {label: 第三卷, zh: 并发工程, en: "Concurrency and Engineering", span: 第 8–11 章, count: 4}
       - {label: 第四卷, zh: 进阶演进, en: "Advanced Topics and Evolution", span: 第 12–13 章与附录 A, count: 3}
+
+  - id: 100-go-mistakes
+    dir: 100Mistake Go
+    title: 100 个 Go 错误
+    en: 100 Go Mistakes and How to Avoid Them
+    abbr: 100 Go Mistakes
+    authors: Teiva Harsanyi
+    edition: 第一版（2022）
+    publisher: Manning Publications, 2022
+    category: go
+    pages: https://juanniaoxx-books.github.io/100-Go-Mistakes-Chinese/
+    repo: https://github.com/juanniaoxx-books/100-Go-Mistakes-Chinese
+    stats:
+      chapters: 12
+      sections: 103
+      words: 14.3
+      figures: 127
+      tables: 7
+      terms: 199
+    tagline: 用 100 个真实开发中的错误，把 Go 的代码组织、数据类型、并发、测试与性能细节讲透。
+    tags: Go Golang 错误 最佳实践 代码组织 接口 泛型 并发 测试 性能优化
+    intro:
+      - 《100 Go Mistakes and How to Avoid Them》用 100 个真实开发中的错误，串起 Go 语言在代码组织、数据类型、控制流、字符串、函数、错误处理、并发、标准库、测试与性能优化上的关键细节。每个错误都先给出会出问题的写法，再解释原因，最后给出修复方式与取舍。
+      - 本译本将 12 章编为 4 卷，每卷 3 章，保留全部代码、代码旁注、图与表格；原书前言、附录与索引未译。
+    audience: 已经会写 Go、希望把代码写得更地道、更可靠的开发者；准备 Go 面试或系统复习语言细节的读者。
+    reading:
+      - 第 1–3 章从 Go 的易学难精讲起，进入代码组织与数据类型。
+      - 第 4–6 章讨论控制结构、字符串、函数与方法。
+      - 第 7–9 章进入错误管理与并发；第 10–12 章是标准库、测试与性能优化。
+    extent: 正文第 1–12 章，分为四卷；省略原书前言、附录、参考文献与索引。
+    features:
+      - "12 章、4 卷，每卷 3 章；100 个错误各自成节并保留原书 #1–#100 编号。"
+      - 127 幅插图、7 张表格全部保留；代码、输出与 585 条代码旁注按原位置整理。
+      - 术语首次出现写作「中文（English）」，书末术语表收录 199 条。
+      - 全文可检索，支持浅色/深色模式、字号调节与阅读进度；插图可点击放大。
+    volumes:
+      - {label: 第一卷, zh: 语言基石, en: "Foundations: Go, Code, and Data", span: 第 1–3 章, count: 3}
+      - {label: 第二卷, zh: 语言机制, en: "Language Mechanics", span: 第 4–6 章, count: 3}
+      - {label: 第三卷, zh: 可靠性与并发, en: "Reliability and Concurrency", span: 第 7–9 章, count: 3}
+      - {label: 第四卷, zh: 工程与性能, en: "Engineering and Performance", span: 第 10–12 章, count: 3}
 
   # -------------------------------------------------------- 数据、网络与算法
   - id: dbconcepts
