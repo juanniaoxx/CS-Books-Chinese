@@ -11,7 +11,7 @@ site:
   hero_title: 计算机经典
   hero_sub: 中文书库
   en: A Chinese Reading Shelf for Classic Computer Science Books
-  description: 三十四本计算机经典的中文译注，按主题排成一架书，一页直达。
+  description: 三十五本计算机经典的中文译注，按主题排成一架书，一页直达。
   url: https://juanniaoxx.github.io/CS-Books-Chinese/
   repo: https://github.com/juanniaoxx/CS-Books-Chinese
 
@@ -610,6 +610,46 @@ books:
       - {label: 第三卷, zh: 不健全性与泛型, en: "Unsoundness and Generics", span: 第 5–6 章, count: 2}
       - {label: 第四卷, zh: 实战技巧与类型声明, en: "Recipes and Type Declarations", span: 第 7–8 章, count: 2}
       - {label: 第五卷, zh: 代码运行与项目迁移, en: "Running Code and Migration", span: 第 9–10 章, count: 2}
+  - id: programming-typescript
+    dir: Programming TypeScript
+    title: TypeScript 编程
+    en: "Programming TypeScript: Making Your JavaScript Applications Scale"
+    abbr: Programming TypeScript
+    authors: Boris Cherny
+    edition: 第一版
+    publisher: O’Reilly Media，2019
+    category: typescript
+    pages: https://juanniaoxx-books.github.io/Programming-TypeScript-Chinese/
+    repo: https://github.com/juanniaoxx-books/Programming-TypeScript-Chinese
+    stats:
+      chapters: 13
+      sections: 72
+      words: 9.2
+      figures: 17
+      tables: 13
+      terms: 151
+    tagline: 从编译器、类型系统与泛型到异步、模块、JavaScript 互操作和构建发布，用 13 章串起 TypeScript 工程实践。
+    tags: TypeScript JavaScript 编译器 类型系统 泛型 异步 模块 互操作 工程化
+    intro:
+      - 《Programming TypeScript》从编译器与类型系统的基础讲起，依次覆盖函数、类与接口、高级类型、错误处理、异步编程、前后端框架、模块、JavaScript 互操作，以及构建、运行与发布。
+      - 本译本完整译出献词、前言与第 1–13 章，保留全部章末小结与练习、496 个代码块、17 幅图与 13 张表，按 4/3/3/3 章编为四卷。原书附录 A–G 与索引未译；图 2-1 因原 PDF 缺图而按正文重绘，并在章内加译注。
+    audience: 希望系统掌握 TypeScript、从 JavaScript 迁往类型化工程，或准备深入类型系统与工程化实践的前端、后端和全栈开发者。
+    reading:
+      - 第一卷（第 1–4 章）从编译器与类型系统讲起，进入类型全解和函数。
+      - 第二卷（第 5–7 章）覆盖类与接口、高级类型和错误处理。
+      - 第三卷（第 8–10 章）讨论异步编程、并发、前后端框架与模块。
+      - 第四卷（第 11–13 章）进入 JavaScript 互操作、构建运行与结语。
+    extent: 献词、前言与第 1–13 章正文、章末小结和练习；省略原书附录 A–G、索引与末页出版说明。
+    features:
+      - 13 章 13 个主题，约 9.2 万字，按 4/3/3/3 章编为四卷；章末小结与练习全部保留。
+      - 17 幅插图、13 张表、496 个 TypeScript/JavaScript 代码块与 47 条脚注按原文顺序保留。
+      - 涵盖编译器流水线、类型系统、泛型、异步、框架、模块、JavaScript 互操作与 NPM 发布。
+      - 图 2-1 的原 PDF 仅有图题，本译本按正文步骤重绘，并在章内以译注说明。
+    volumes:
+      - {label: 第一卷, zh: 入门、类型与函数, en: "Getting Started, Types, and Functions", span: 第 1–4 章, count: 4}
+      - {label: 第二卷, zh: 类、高级类型与错误处理, en: "Classes, Advanced Types, and Error Handling", span: 第 5–7 章, count: 3}
+      - {label: 第三卷, zh: 异步、框架与模块, en: "Async, Frameworks, and Modules", span: 第 8–10 章, count: 3}
+      - {label: 第四卷, zh: 互操作、构建与收尾, en: "Interop, Build, and Conclusion", span: 第 11–13 章, count: 3}
 
   # -------------------------------------------------------- 数据、网络与算法
   - id: dbconcepts
@@ -1423,3 +1463,6 @@ routes:
   - name: Go 工程方向
     desc: 从语言基础与并发模型，到工程实践、完整项目与运行时源码实现。
     books: [goconcurrency, gopl, 100-go-mistakes, go-blueprints, under-the-hood]
+  - name: TypeScript 方向
+    desc: 从类型系统与工程实践，到 JavaScript 互操作和大型项目迁移。
+    books: [effective-typescript, programming-typescript]

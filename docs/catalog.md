@@ -8,7 +8,7 @@ hide:
 
 # 全部书目
 
-<p class="page-lead">34 本书，按主题分为 8 组。每一行都给出在线阅读、完整目录、术语表与源码入口。</p>
+<p class="page-lead">35 本书，按主题分为 8 组。每一行都给出在线阅读、完整目录、术语表与源码入口。</p>
 
 ## 系统与底层
 
@@ -53,6 +53,7 @@ hide:
 | 书名 | 作者 | 规模 | 入口 |
 | --- | --- | --- | --- |
 | **[Effective TypeScript（第 2 版）](https://juanniaoxx-books.github.io/Effective-TypeScript-Chinese/)**<br><span class="catalog-en">Effective TypeScript: 83 Specific Ways to Improve Your TypeScript</span> | Dan Vanderkam | 10 章 · 12.6 万字<br>47 幅图 · 126 术语 | [阅读](https://juanniaoxx-books.github.io/Effective-TypeScript-Chinese/) · [目录](https://juanniaoxx-books.github.io/Effective-TypeScript-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/Effective-TypeScript-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/Effective-TypeScript-Chinese) |
+| **[TypeScript 编程](https://juanniaoxx-books.github.io/Programming-TypeScript-Chinese/)**<br><span class="catalog-en">Programming TypeScript: Making Your JavaScript Applications Scale</span> | Boris Cherny | 13 章 · 9.2 万字<br>17 幅图 · 151 术语 | [阅读](https://juanniaoxx-books.github.io/Programming-TypeScript-Chinese/) · [目录](https://juanniaoxx-books.github.io/Programming-TypeScript-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/Programming-TypeScript-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/Programming-TypeScript-Chinese) |
 
 ## 数据、网络与算法
 
@@ -102,7 +103,7 @@ hide:
 
 
 <div class="shelf-foot">
-  <p>共 34 本 · 615 章 · 934.6 万字 · 4,614 幅插图。</p>
+  <p>共 35 本 · 628 章 · 943.8 万字 · 4,631 幅插图。</p>
   <p>译文仅供学习交流，原书版权归原作者与出版方所有。</p>
 </div>
 </div>

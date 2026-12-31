@@ -1,6 +1,6 @@
 # 计算机书库
 
-三十四本计算机经典教材的中文译注，收进同一架书。
+三十五本计算机经典教材的中文译注，收进同一架书。
 
 **在线阅读**：<https://juanniaoxx.github.io/CS-Books-Chinese/>　·　**全部书目**：<https://juanniaoxx.github.io/CS-Books-Chinese/catalog/>
 
@@ -15,13 +15,13 @@
 | 系统与底层 | [操作系统：三个简单部分](https://juanniaoxx-books.github.io/OSTEP_Chinese/) · [UNIX 环境高级编程](https://juanniaoxx-books.github.io/APUN-Chinese/) · [Linux/UNIX 系统编程接口](https://juanniaoxx-books.github.io/Linux-UNIX-/) · [深入理解计算机系统](https://juanniaoxx-books.github.io/CSAPP-Chinese/) · [计算机程序的构造和解释](https://juanniaoxx-books.github.io/SICP-Chinese/) |
 | C++ 语言与工程 | [C++ Primer 第 5 版](https://juanniaoxx-books.github.io/C-Primer_Chinese/) · [Effective C++ 双卷中文译注](https://juanniaoxx-books.github.io/Effective-morden-C-Chinese-Version/) · [C++ 模板：完整指南](https://juanniaoxx-books.github.io/Cpp_Templates-Chinese-Version/) · [C++ 并发编程实战](https://juanniaoxx-books.github.io/C-Concurrency-in-Action-Chinese-Version/) · [STL源码剖析](https://juanniaoxx-books.github.io/STL-/) |
 | Go 语言与并发 | [Go 并发编程](https://juanniaoxx-books.github.io/Concurrency-in-Go-Chinese/) · [Go 语言圣经](https://juanniaoxx-books.github.io/Go-Programming-Language-Chinese/) · [100 个 Go 错误](https://juanniaoxx-books.github.io/100-Go-Mistakes-Chinese/) · [Go 编程蓝图](https://juanniaoxx-books.github.io/Go-Programming-Blueprints-Chinese/) · [Go 语言原本](https://golang.design/under-the-hood/) |
-| TypeScript 与 JavaScript | [Effective TypeScript（第 2 版）](https://juanniaoxx-books.github.io/Effective-TypeScript-Chinese/) |
+| TypeScript 与 JavaScript | [Effective TypeScript（第 2 版）](https://juanniaoxx-books.github.io/Effective-TypeScript-Chinese/) · [TypeScript 编程](https://juanniaoxx-books.github.io/Programming-TypeScript-Chinese/) |
 | 数据、网络与算法 | [数据库系统概念](https://juanniaoxx-books.github.io/CMU15445_Book/) · [数据密集型应用系统设计](https://juanniaoxx-books.github.io/DDIA-Chinese/) · [算法导论](https://juanniaoxx-books.github.io/CLRS-Chinese/) · [深入浅出 SQL](https://juanniaoxx-books.github.io/Head-First-SQL-Chinese/) · [SQL 性能详解](https://juanniaoxx-books.github.io/SQL-Performance-Explained-Chinese/) · [高性能 MySQL](https://juanniaoxx-books.github.io/High-Performance-MySQL-Chinese/) · [PostgreSQL 14 内部原理](https://juanniaoxx-books.github.io/PostgreSQL-14-Internals-Chinese/) · [TCP/IP 协议卷一](https://juanniaoxx-books.github.io/TCP-IP-Illustrated-Vol1-Chinese/) · [计算机网络：自顶向下方法](https://juanniaoxx-books.github.io/ComputerNetwork_Top_to_Down_Chinese/) · [破解编程面试：189 道编程题与解答](https://juanniaoxx-books.github.io/CTCI-Chinese-Version/) |
 | 工程实践 | [Google 软件工程](https://juanniaoxx-books.github.io/Google-Software-Engineering-Chinese/) · [程序员修炼之道](https://juanniaoxx-books.github.io/The-Pragmatic-Programmer-Chinese/) · [设计模式](https://juanniaoxx-books.github.io/Design-Patterns-Chinese/) |
 | 数学基础 | [具体数学](https://juanniaoxx-books.github.io/Concrete-Mathematics-Chinese/) · [离散数学及其应用](https://juanniaoxx-books.github.io/Discrete-Mathematics-Chinese/) · [计算理论入门](https://juanniaoxx-books.github.io/Theory-of-Computation-Chinese/) · [信息论入门](https://juanniaoxx-books.github.io/Information-Theory-Chinese/) |
 | 编译与语言 | [编译器设计](https://juanniaoxx-books.github.io/Engineering-a-Compiler-Chinese/) |
 
-共 615 章、约 934.6 万字、4,614 幅插图。
+共 628 章、约 943.8 万字、4,631 幅插图。
 
 ## 目录结构
 
