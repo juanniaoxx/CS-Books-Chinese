@@ -1449,6 +1449,47 @@ books:
       - {label: 第 2 卷, zh: 中端与优化, en: Middle End and Optimization, span: 第 5–10 章, count: 6}
       - {label: 第 3 卷, zh: 后端与运行时, en: Back End and Runtime, span: 第 11–14 章, count: 4}
 
+  - id: compilers-dragon
+    dir: 编译原理
+    title: 编译原理（第 2 版）
+    en: "Compilers: Principles, Techniques, and Tools, Second Edition"
+    abbr: Compilers
+    authors: Alfred V. Aho、Monica S. Lam、Ravi Sethi、Jeffrey D. Ullman
+    edition: 第 2 版
+    publisher: Pearson/Addison-Wesley，2007
+    category: compilers
+    pages: https://juanniaoxx-books.github.io/Compilers-Principles-Techniques-Tools-Chinese/
+    repo: https://github.com/juanniaoxx-books/Compilers-Principles-Techniques-Tools-Chinese
+    stats:
+      chapters: 12
+      sections: 119
+      words: 43.5
+      figures: 528
+      tables: 74
+      terms: 202
+    tagline: 从词法分析、语法分析与语法制导翻译，到中间代码、代码生成、优化、并行与过程间分析——“龙书”第 2 版的完整中文译注。
+    tags: 编译原理 编译器 龙书 词法分析 语法分析 语法制导翻译 中间代码生成 运行环境 代码生成 数据流分析 指令级并行 并行优化 过程间分析
+    intro:
+      - 《Compilers》第 2 版（“龙书”）从编译器的基本结构讲起，系统覆盖词法分析、语法分析、语法制导翻译、中间代码生成、运行环境、代码生成、机器无关优化、指令级并行、并行与局部性优化，直到过程间分析。它既给出经典算法，也把算法放回真实的编译器构造语境中。
+      - 本译本完整译出前言与第 1–12 章，保留各节练习、章末小结与参考文献；528 幅插图、74 张表、637 个代码块和 67 条脚注按原书顺序保留。扫描版 OCR 缺失的段落、公式与插图已据 PDF 逐处补回，并附 202 条中英编译术语。原书附录 A、B 与索引未译。
+    audience: 计算机专业本科生、研究生，以及学习编译原理、程序分析与编译器构造的读者；也适合希望系统重读“龙书”并核对算法细节的工程师。
+    reading:
+      - 第一卷（第 1–3 章）从编译器结构与编程语言基础出发，进入词法分析、正则表达式与有限自动机。
+      - 第二卷（第 4–6 章）以自顶向下和自底向上方法讲语法分析，再落到语法制导定义/翻译与中间代码生成。
+      - 第三卷（第 7–9 章）覆盖运行环境与垃圾回收、代码生成、寄存器分配及机器无关优化。
+      - 第四卷（第 10–12 章）进入指令级并行、面向并行性与局部性的循环变换，以及过程间分析与指针分析。
+    extent: 前言、第 1–12 章正文、各节练习、章末小结与参考文献；省略原书附录 A、B 与索引。
+    features:
+      - 12 章 119 节，约 43.5 万字，按 3/3/3/3 章编为四卷；章首导语、练习、小结与参考文献全部保留。
+      - 528 幅插图、74 张表、637 个代码块与 67 条脚注按原书顺序编排；扫描 OCR 漏掉的插图与文本已据 PDF 补回。
+      - 从 DFA/NFA、LL/LR 分析、SDD/SDT，到三地址码、寄存器分配、数据流分析、软件流水线与过程间指针分析，覆盖编译原理核心方法。
+      - 附 202 条中英编译术语表，支持中英文反查；公式以 LaTeX 排版并由 MathJax 渲染。
+    volumes:
+      - {label: 第一卷, zh: 引论与词法分析, en: "Introduction and Lexical Analysis", span: 第 1–3 章, count: 3}
+      - {label: 第二卷, zh: 语法分析与中间代码生成, en: "Syntax Analysis and Intermediate-Code Generation", span: 第 4–6 章, count: 3}
+      - {label: 第三卷, zh: 运行环境、代码生成与优化, en: "Run-Time Environments, Code Generation, and Optimization", span: 第 7–9 章, count: 3}
+      - {label: 第四卷, zh: 并行性与过程间分析, en: "Parallelism and Interprocedural Analysis", span: 第 10–12 章, count: 3}
+
 # ---------------------------------------------------------------- 阅读路线
 routes:
   - name: 系统方向
