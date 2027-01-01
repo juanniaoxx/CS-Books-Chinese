@@ -8,7 +8,7 @@ hide:
 
 # 全部书目
 
-<p class="page-lead">36 本书，按主题分为 8 组。每一行都给出在线阅读、完整目录、术语表与源码入口。</p>
+<p class="page-lead">37 本书，按主题分为 9 组。每一行都给出在线阅读、完整目录、术语表与源码入口。</p>
 
 ## 系统与底层
 
@@ -102,9 +102,17 @@ hide:
 | **[编译器设计](https://juanniaoxx-books.github.io/Engineering-a-Compiler-Chinese/)**<br><span class="catalog-en">Engineering a Compiler, Third Edition</span> | Keith D. Cooper、Linda Torczon | 14 章 · 38.8 万字<br>383 幅图 · 912 术语 | [阅读](https://juanniaoxx-books.github.io/Engineering-a-Compiler-Chinese/) · [目录](https://juanniaoxx-books.github.io/Engineering-a-Compiler-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/Engineering-a-Compiler-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/Engineering-a-Compiler-Chinese) |
 | **[编译原理（第 2 版）](https://juanniaoxx-books.github.io/Compilers-Principles-Techniques-Tools-Chinese/)**<br><span class="catalog-en">Compilers: Principles, Techniques, and Tools, Second Edition</span> | Alfred V. Aho、Monica S. Lam、Ravi Sethi、Jeffrey D. Ullman | 12 章 · 43.5 万字<br>528 幅图 · 202 术语 | [阅读](https://juanniaoxx-books.github.io/Compilers-Principles-Techniques-Tools-Chinese/) · [目录](https://juanniaoxx-books.github.io/Compilers-Principles-Techniques-Tools-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/Compilers-Principles-Techniques-Tools-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/Compilers-Principles-Techniques-Tools-Chinese) |
 
+## Python 语言与工程
+
+<p class="toc-vol-en">Python Language & Engineering · Python 数据类型、协议、并发、异步与元编程</p>
+
+| 书名 | 作者 | 规模 | 入口 |
+| --- | --- | --- | --- |
+| **[流畅的 Python（第 2 版）](https://juanniaoxx-books.github.io/Fluent-Python-Chinese/)**<br><span class="catalog-en">Fluent Python: Clear, Concise, and Effective Programming, Second Edition</span> | Luciano Ramalho | 24 章 · 33.1 万字<br>63 幅图 · 220 术语 | [阅读](https://juanniaoxx-books.github.io/Fluent-Python-Chinese/) · [目录](https://juanniaoxx-books.github.io/Fluent-Python-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/Fluent-Python-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/Fluent-Python-Chinese) |
+
 
 <div class="shelf-foot">
-  <p>共 36 本 · 640 章 · 987.3 万字 · 5,159 幅插图。</p>
+  <p>共 37 本 · 664 章 · 1020.4 万字 · 5,222 幅插图。</p>
   <p>译文仅供学习交流，原书版权归原作者与出版方所有。</p>
 </div>
 </div>

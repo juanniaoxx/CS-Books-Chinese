@@ -12,16 +12,16 @@ hide:
   <div class="cover-rule"></div>
   <p class="shelf-lead">三十五本计算机经典的中文译注，按主题排成一架书，一页直达。</p>
   <div class="cover-stats">
-    <span><b>36</b> 本书</span>
-    <span><b>640</b> 章</span>
-    <span><b>987.3</b> 万字</span>
-    <span><b>5,159</b> 幅插图</span>
+    <span><b>37</b> 本书</span>
+    <span><b>664</b> 章</span>
+    <span><b>1020.4</b> 万字</span>
+    <span><b>5,222</b> 幅插图</span>
   </div>
 </div>
 
 <div class="shelf-tools">
   <div class="shelf-filters" role="group" aria-label="按主题筛选">
-    <button type="button" class="shelf-chip is-on" data-filter="all">全部<i>36</i></button>
+    <button type="button" class="shelf-chip is-on" data-filter="all">全部<i>37</i></button>
     <button type="button" class="shelf-chip" data-filter="systems">系统与底层<i>5</i></button>
     <button type="button" class="shelf-chip" data-filter="cpp">C++ 语言与工程<i>5</i></button>
     <button type="button" class="shelf-chip" data-filter="go">Go 语言与并发<i>5</i></button>
@@ -30,6 +30,7 @@ hide:
     <button type="button" class="shelf-chip" data-filter="engineering">工程实践<i>3</i></button>
     <button type="button" class="shelf-chip" data-filter="math">数学基础<i>4</i></button>
     <button type="button" class="shelf-chip" data-filter="compilers">编译与语言<i>2</i></button>
+    <button type="button" class="shelf-chip" data-filter="python">Python 语言与工程<i>1</i></button>
   </div>
   <label class="shelf-search">
     <span class="shelf-search-icon" aria-hidden="true"></span>
@@ -711,6 +712,31 @@ hide:
         <a class="shelf-btn primary" href="https://juanniaoxx-books.github.io/Compilers-Principles-Techniques-Tools-Chinese/" target="_blank" rel="noopener">开始阅读</a>
         <a class="shelf-btn" href="https://juanniaoxx-books.github.io/Compilers-Principles-Techniques-Tools-Chinese/contents/" target="_blank" rel="noopener">目录</a>
         <a class="shelf-btn" href="https://github.com/juanniaoxx-books/Compilers-Principles-Techniques-Tools-Chinese" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </article>
+  </div>
+</section>
+<section class="shelf-section" data-cat="python">
+  <div class="shelf-section-head">
+    <h2>Python 语言与工程</h2>
+    <span>Python Language & Engineering</span>
+  </div>
+  <div class="book-grid">
+    <article class="book-card" data-cat="python" data-search="流畅的 python（第 2 版） fluent python: clear, concise, and effective programming, second edition fluent python luciano ramalho python 数据模型 序列 字典 数据类型 类型提示 装饰器 闭包 并发 异步 元编程 python 语言与工程">
+      <div class="book-card-top">
+        <span class="book-card-no">37</span>
+        <span class="book-card-abbr">Fluent Python</span>
+      </div>
+      <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Fluent-Python-Chinese/" target="_blank" rel="noopener">流畅的 Python（第 2 版）</a></h3>
+      <div class="book-card-en">Fluent Python: Clear, Concise, and Effective Programming, Second Edition</div>
+      <div class="book-card-by">Luciano Ramalho</div>
+      <p class="book-card-desc">把 Python 写得更 Python：从数据模型、序列与函数，到协议、类型、并发、异步和类元编程。</p>
+      <div class="book-card-stats">
+<span><b>24</b> 章</span><span><b>33.1</b> 万字</span><span><b>63</b> 幅图</span>      </div>
+      <div class="book-card-actions">
+        <a class="shelf-btn primary" href="https://juanniaoxx-books.github.io/Fluent-Python-Chinese/" target="_blank" rel="noopener">开始阅读</a>
+        <a class="shelf-btn" href="https://juanniaoxx-books.github.io/Fluent-Python-Chinese/contents/" target="_blank" rel="noopener">目录</a>
+        <a class="shelf-btn" href="https://github.com/juanniaoxx-books/Fluent-Python-Chinese" target="_blank" rel="noopener">GitHub</a>
       </div>
     </article>
   </div>

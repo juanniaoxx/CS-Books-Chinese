@@ -48,6 +48,10 @@ categories:
     zh: 编译与语言
     en: Compilers & Language Implementation
     note: 编译原理、程序分析、代码生成与语言实现
+  - id: python
+    zh: Python 语言与工程
+    en: Python Language & Engineering
+    note: Python 数据类型、协议、并发、异步与元编程
 
 books:
   # ---------------------------------------------------------------- 系统与底层
@@ -1489,6 +1493,51 @@ books:
       - {label: 第二卷, zh: 语法分析与中间代码生成, en: "Syntax Analysis and Intermediate-Code Generation", span: 第 4–6 章, count: 3}
       - {label: 第三卷, zh: 运行环境、代码生成与优化, en: "Run-Time Environments, Code Generation, and Optimization", span: 第 7–9 章, count: 3}
       - {label: 第四卷, zh: 并行性与过程间分析, en: "Parallelism and Interprocedural Analysis", span: 第 10–12 章, count: 3}
+
+  - id: fluent-python
+    dir: Fluent Python
+    title: 流畅的 Python（第 2 版）
+    en: "Fluent Python: Clear, Concise, and Effective Programming, Second Edition"
+    abbr: Fluent Python
+    authors: Luciano Ramalho
+    edition: 第 2 版
+    publisher: O’Reilly Media，2022
+    category: python
+    pages: https://juanniaoxx-books.github.io/Fluent-Python-Chinese/
+    repo: https://github.com/juanniaoxx-books/Fluent-Python-Chinese
+    stats:
+      chapters: 24
+      sections: 247
+      words: 33.1
+      figures: 63
+      tables: 25
+      terms: 220
+    tagline: 把 Python 写得更 Python：从数据模型、序列与函数，到协议、类型、并发、异步和类元编程。
+    tags: Python 数据模型 序列 字典 数据类型 类型提示 装饰器 闭包 并发 异步 元编程
+    intro:
+      - 《Fluent Python》第 2 版（Clear, Concise, and Effective Programming）从 Python 数据模型出发，系统讨论序列、字典与集合、文本、数据类、对象引用、函数与类型提示、装饰器、类与协议、运算符、迭代器、并发、异步、动态属性和类元编程。它关注的不只是语法，更是如何写出地道的 Python 代码。
+      - 本译本完整译出前言、第 1–24 章、后记、关于作者与版记，保留 63 幅插图、25 张表、1,055 个代码块和 325 条脚注；按主题编为六卷，每卷四章，并附 220 条中英术语。排版转换中丢失的代码行、缩进、脚注和表内容已对照原书补齐。原书索引未译。
+    audience: 已掌握 Python 基础语法、希望写出更符合 Python 风格的程序与工程的开发者；也适合希望重新系统理解数据模型、协议、类型、并发与元编程的读者。
+    reading:
+      - 第一卷（第 1–4 章）从数据模型、序列、字典/集合和 Unicode 文本讲起。
+      - 第二卷（第 5–8 章）覆盖数据类、对象引用、链函数与类型提示。
+      - 第三卷（第 9–12 章）讨论装饰器与闭包、设计模式、Pythonic 对象和序列的特殊方法。
+      - 第四卷（第 13–16 章）进入接口/协议/ABC、继承、类型提示进阶与运算符重载。
+      - 第五卷（第 17–20 章）讨论迭代器/生成器、with/match/else、并发模型与并发执行器。
+      - 第六卷（第 21–24 章）讨论异步编程、动态属性、属性描述符与类元编程。
+    extent: 前言、第 1–24 章、后记、关于作者与版记；原书索引未译。
+    features:
+      - 24 章 247 节，约 33.1 万字，按主题编为六卷，每卷四章。
+      - 63 幅插图、25 张表、1,055 个代码块和 325 条脚注按原书顺序保留。
+      - 覆盖数据模型、序列/映射/集合、类型提示、装饰器、协议与 ABC、迭代器、并发/异步、描述符与元类等核心主题。
+      - 220 条中英术语对照；代码、终端会话与脚注均按原书核对。
+    volumes:
+      - {label: 第一卷, zh: 数据模型与内置类型, en: "The Data Model and Built-In Types", span: 第 1–4 章, count: 4}
+      - {label: 第二卷, zh: 数据类、对象与函数, en: "Data Classes, Objects, and Functions", span: 第 5–8 章, count: 4}
+      - {label: 第三卷, zh: 装饰器、设计模式与 Pythonic 对象, en: "Decorators, Design Patterns, and Pythonic Objects", span: 第 9–12 章, count: 4}
+      - {label: 第四卷, zh: 接口、继承与运算符, en: "Interfaces, Inheritance, and Operators", span: 第 13–16 章, count: 4}
+      - {label: 第五卷, zh: 迭代、控制流与并发, en: "Iteration, Control Flow, and Concurrency", span: 第 17–20 章, count: 4}
+      - {label: 第六卷, zh: 异步编程与元编程, en: "Async Programming and Metaprogramming", span: 第 21–24 章, count: 4}
 
 # ---------------------------------------------------------------- 阅读路线
 routes:

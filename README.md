@@ -1,6 +1,6 @@
 # 计算机书库
 
-三十六本计算机经典教材的中文译注，收进同一架书。
+三十七本计算机经典教材的中文译注，收进同一架书。
 
 **在线阅读**：<https://juanniaoxx.github.io/CS-Books-Chinese/>　·　**全部书目**：<https://juanniaoxx.github.io/CS-Books-Chinese/catalog/>
 
@@ -20,8 +20,9 @@
 | 工程实践 | [Google 软件工程](https://juanniaoxx-books.github.io/Google-Software-Engineering-Chinese/) · [程序员修炼之道](https://juanniaoxx-books.github.io/The-Pragmatic-Programmer-Chinese/) · [设计模式](https://juanniaoxx-books.github.io/Design-Patterns-Chinese/) |
 | 数学基础 | [具体数学](https://juanniaoxx-books.github.io/Concrete-Mathematics-Chinese/) · [离散数学及其应用](https://juanniaoxx-books.github.io/Discrete-Mathematics-Chinese/) · [计算理论入门](https://juanniaoxx-books.github.io/Theory-of-Computation-Chinese/) · [信息论入门](https://juanniaoxx-books.github.io/Information-Theory-Chinese/) |
 | 编译与语言 | [编译器设计](https://juanniaoxx-books.github.io/Engineering-a-Compiler-Chinese/) · [编译原理（第 2 版）](https://juanniaoxx-books.github.io/Compilers-Principles-Techniques-Tools-Chinese/) |
+| Python 语言与工程 | [流畅的 Python（第 2 版）](https://juanniaoxx-books.github.io/Fluent-Python-Chinese/) |
 
-共 640 章、约 987.3 万字、5,159 幅插图。
+共 664 章、约 1,020.4 万字、5,222 幅插图。
 
 ## 目录结构
 
