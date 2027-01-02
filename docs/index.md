@@ -12,19 +12,19 @@ hide:
   <div class="cover-rule"></div>
   <p class="shelf-lead">三十五本计算机经典的中文译注，按主题排成一架书，一页直达。</p>
   <div class="cover-stats">
-    <span><b>38</b> 本书</span>
-    <span><b>689</b> 章</span>
-    <span><b>1044.1</b> 万字</span>
+    <span><b>39</b> 本书</span>
+    <span><b>705</b> 章</span>
+    <span><b>1046.2</b> 万字</span>
     <span><b>5,322</b> 幅插图</span>
   </div>
 </div>
 
 <div class="shelf-tools">
   <div class="shelf-filters" role="group" aria-label="按主题筛选">
-    <button type="button" class="shelf-chip is-on" data-filter="all">全部<i>38</i></button>
+    <button type="button" class="shelf-chip is-on" data-filter="all">全部<i>39</i></button>
     <button type="button" class="shelf-chip" data-filter="systems">系统与底层<i>5</i></button>
     <button type="button" class="shelf-chip" data-filter="cpp">C++ 语言与工程<i>5</i></button>
-    <button type="button" class="shelf-chip" data-filter="go">Go 语言与并发<i>5</i></button>
+    <button type="button" class="shelf-chip" data-filter="go">Go 语言与并发<i>6</i></button>
     <button type="button" class="shelf-chip" data-filter="typescript">TypeScript 与 JavaScript<i>2</i></button>
     <button type="button" class="shelf-chip" data-filter="data">数据、网络与算法<i>11</i></button>
     <button type="button" class="shelf-chip" data-filter="engineering">工程实践<i>3</i></button>
@@ -317,6 +317,23 @@ hide:
         <a class="shelf-btn" href="https://github.com/golang-design/under-the-hood" target="_blank" rel="noopener">GitHub</a>
       </div>
     </article>
+    <article class="book-card" data-cat="go" data-search="effective go：地道 go 编程指南 effective go effective go the go authors go golang gofmt 命名 注释 接口 嵌入 并发 goroutine 通道 错误处理 官方文档 地道 go 语言与并发">
+      <div class="book-card-top">
+        <span class="book-card-no">16</span>
+        <span class="book-card-abbr">Effective Go</span>
+      </div>
+      <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Effective-Go-Chinese/" target="_blank" rel="noopener">Effective Go：地道 Go 编程指南</a></h3>
+      <div class="book-card-en">Effective Go</div>
+      <div class="book-card-by">The Go Authors</div>
+      <p class="book-card-desc">把 Go 写得清晰、地道、像 Go：从 gofmt、命名与注释，到接口、嵌入、并发和错误处理。</p>
+      <div class="book-card-stats">
+<span><b>16</b> 章</span><span><b>2.1</b> 万字</span>      </div>
+      <div class="book-card-actions">
+        <a class="shelf-btn primary" href="https://juanniaoxx-books.github.io/Effective-Go-Chinese/" target="_blank" rel="noopener">开始阅读</a>
+        <a class="shelf-btn" href="https://juanniaoxx-books.github.io/Effective-Go-Chinese/contents/" target="_blank" rel="noopener">目录</a>
+        <a class="shelf-btn" href="https://github.com/juanniaoxx-books/Effective-Go-Chinese" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </article>
   </div>
 </section>
 <section class="shelf-section" data-cat="typescript">
@@ -327,7 +344,7 @@ hide:
   <div class="book-grid">
     <article class="book-card" data-cat="typescript" data-search="effective typescript（第 2 版） effective typescript: 83 specific ways to improve your typescript effective typescript dan vanderkam typescript javascript 类型系统 类型推断 类型设计 泛型 类型安全 声明文件 源码映射 迁移 typescript 与 javascript">
       <div class="book-card-top">
-        <span class="book-card-no">16</span>
+        <span class="book-card-no">17</span>
         <span class="book-card-abbr">Effective TypeScript</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Effective-TypeScript-Chinese/" target="_blank" rel="noopener">Effective TypeScript（第 2 版）</a></h3>
@@ -344,7 +361,7 @@ hide:
     </article>
     <article class="book-card" data-cat="typescript" data-search="typescript 编程 programming typescript: making your javascript applications scale programming typescript boris cherny typescript javascript 编译器 类型系统 泛型 异步 模块 互操作 工程化 typescript 与 javascript">
       <div class="book-card-top">
-        <span class="book-card-no">17</span>
+        <span class="book-card-no">18</span>
         <span class="book-card-abbr">Programming TypeScript</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Programming-TypeScript-Chinese/" target="_blank" rel="noopener">TypeScript 编程</a></h3>
@@ -369,7 +386,7 @@ hide:
   <div class="book-grid">
     <article class="book-card" data-cat="data" data-search="数据库系统概念 database system concepts db concepts abraham silberschatz、henry f. korth、s. sudarshan 数据库 关系模型 sql 范式 索引 查询优化 事务 并发控制 恢复 分布式 区块链 数据、网络与算法">
       <div class="book-card-top">
-        <span class="book-card-no">18</span>
+        <span class="book-card-no">19</span>
         <span class="book-card-abbr">DB Concepts</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/CMU15445_Book/" target="_blank" rel="noopener">数据库系统概念</a></h3>
@@ -386,7 +403,7 @@ hide:
     </article>
     <article class="book-card" data-cat="data" data-search="数据密集型应用系统设计 designing data-intensive applications ddia martin kleppmann 分布式系统 数据系统 复制 分区 事务 一致性 共识 批处理 流处理 架构 数据、网络与算法">
       <div class="book-card-top">
-        <span class="book-card-no">19</span>
+        <span class="book-card-no">20</span>
         <span class="book-card-abbr">DDIA</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/DDIA-Chinese/" target="_blank" rel="noopener">数据密集型应用系统设计</a></h3>
@@ -403,7 +420,7 @@ hide:
     </article>
     <article class="book-card" data-cat="data" data-search="算法导论 introduction to algorithms, fourth edition clrs thomas h. cormen、charles e. leiserson、ronald l. rivest、clifford stein 算法 数据结构 排序 分治 动态规划 贪心 摊还分析 红黑树 b树 图算法 最短路径 最大流 匹配 clrs 数据、网络与算法">
       <div class="book-card-top">
-        <span class="book-card-no">20</span>
+        <span class="book-card-no">21</span>
         <span class="book-card-abbr">CLRS</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/CLRS-Chinese/" target="_blank" rel="noopener">算法导论</a></h3>
@@ -420,7 +437,7 @@ hide:
     </article>
     <article class="book-card" data-cat="data" data-search="深入浅出 sql head first sql head first sql lynn beighley sql 数据库 mysql 查询 表设计 连接 子查询 事务 安全 head first 数据、网络与算法">
       <div class="book-card-top">
-        <span class="book-card-no">21</span>
+        <span class="book-card-no">22</span>
         <span class="book-card-abbr">Head First SQL</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Head-First-SQL-Chinese/" target="_blank" rel="noopener">深入浅出 SQL</a></h3>
@@ -437,7 +454,7 @@ hide:
     </article>
     <article class="book-card" data-cat="data" data-search="sql 性能详解 sql performance explained sql performance markus winand sql 数据库 索引 执行计划 查询优化 b树 mysql oracle postgresql sqlserver 性能调优 数据、网络与算法">
       <div class="book-card-top">
-        <span class="book-card-no">22</span>
+        <span class="book-card-no">23</span>
         <span class="book-card-abbr">SQL Performance</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/SQL-Performance-Explained-Chinese/" target="_blank" rel="noopener">SQL 性能详解</a></h3>
@@ -454,7 +471,7 @@ hide:
     </article>
     <article class="book-card" data-cat="data" data-search="高性能 mysql high performance mysql high performance mysql silvia botros、jeremy tinley mysql 数据库 innodb 性能优化 索引 查询优化 备份 复制 高可用 分片 云数据库 合规 数据、网络与算法">
       <div class="book-card-top">
-        <span class="book-card-no">23</span>
+        <span class="book-card-no">24</span>
         <span class="book-card-abbr">High Performance MySQL</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/High-Performance-MySQL-Chinese/" target="_blank" rel="noopener">高性能 MySQL</a></h3>
@@ -471,7 +488,7 @@ hide:
     </article>
     <article class="book-card" data-cat="data" data-search="postgresql 14 内部原理 postgresql 14 internals postgresql internals egor rogov postgresql 数据库 mvcc wal 缓冲区 锁 查询优化 索引 b树 gist gin brin 存储引擎 数据、网络与算法">
       <div class="book-card-top">
-        <span class="book-card-no">24</span>
+        <span class="book-card-no">25</span>
         <span class="book-card-abbr">PostgreSQL Internals</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/PostgreSQL-14-Internals-Chinese/" target="_blank" rel="noopener">PostgreSQL 14 内部原理</a></h3>
@@ -488,7 +505,7 @@ hide:
     </article>
     <article class="book-card" data-cat="data" data-search="tcp/ip 协议卷一 tcp/ip illustrated, volume 1: the protocols tcp/ip illustrated kevin r. fall、w. richard stevens tcp/ip 计算机网络 协议 分组 ip tcp udp dns arp icmp nat 安全 数据、网络与算法">
       <div class="book-card-top">
-        <span class="book-card-no">25</span>
+        <span class="book-card-no">26</span>
         <span class="book-card-abbr">TCP/IP Illustrated</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/TCP-IP-Illustrated-Vol1-Chinese/" target="_blank" rel="noopener">TCP/IP 协议卷一</a></h3>
@@ -505,7 +522,7 @@ hide:
     </article>
     <article class="book-card" data-cat="data" data-search="计算机网络：自顶向下方法 computer networking: a top-down approach computer networking james f. kurose、keith w. ross 计算机网络 协议 应用层 运输层 网络层 链路层 无线 网络安全 tcp ip 数据、网络与算法">
       <div class="book-card-top">
-        <span class="book-card-no">26</span>
+        <span class="book-card-no">27</span>
         <span class="book-card-abbr">Computer Networking</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/ComputerNetwork_Top_to_Down_Chinese/" target="_blank" rel="noopener">计算机网络：自顶向下方法</a></h3>
@@ -522,7 +539,7 @@ hide:
     </article>
     <article class="book-card" data-cat="data" data-search="破解编程面试：189 道编程题与解答 cracking the coding interview, 6th edition ctci gayle laakmann mcdowell 算法 面试 数据结构 数组 链表 树 图 动态规划 系统设计 题解 ctci 数据、网络与算法">
       <div class="book-card-top">
-        <span class="book-card-no">27</span>
+        <span class="book-card-no">28</span>
         <span class="book-card-abbr">CTCI</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/CTCI-Chinese-Version/" target="_blank" rel="noopener">破解编程面试：189 道编程题与解答</a></h3>
@@ -539,7 +556,7 @@ hide:
     </article>
     <article class="book-card" data-cat="data" data-search="编程面试的要素：内行指南（c++ 版） elements of programming interviews: the insiders’ guide epi c++ adnan aziz、tsung-hsien lee、amit prakash c++ 数据结构 算法 面试 系统设计 动态规划 图 并行计算 题解 epi 数据、网络与算法">
       <div class="book-card-top">
-        <span class="book-card-no">28</span>
+        <span class="book-card-no">29</span>
         <span class="book-card-abbr">EPI C++</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Elements-of-Programming-Interviews-Chinese/" target="_blank" rel="noopener">编程面试的要素：内行指南（C++ 版）</a></h3>
@@ -564,7 +581,7 @@ hide:
   <div class="book-grid">
     <article class="book-card" data-cat="engineering" data-search="google 软件工程 software engineering at google: lessons learned from programming over time swe@google titus winters、tom manshreck、hyrum wright 软件工程 google 代码评审 测试 构建系统 持续集成 依赖管理 工程文化 可维护性 工程实践">
       <div class="book-card-top">
-        <span class="book-card-no">29</span>
+        <span class="book-card-no">30</span>
         <span class="book-card-abbr">SWE@Google</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Google-Software-Engineering-Chinese/" target="_blank" rel="noopener">Google 软件工程</a></h3>
@@ -581,7 +598,7 @@ hide:
     </article>
     <article class="book-card" data-cat="engineering" data-search="程序员修炼之道 the pragmatic programmer: your journey to mastery, 20th anniversary edition pragmatic andrew hunt、david thomas 软件工程 务实程序员 dry 正交性 曳光弹 估算 调试 重构 并发 配置 团队 工程实践">
       <div class="book-card-top">
-        <span class="book-card-no">30</span>
+        <span class="book-card-no">31</span>
         <span class="book-card-abbr">Pragmatic</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/The-Pragmatic-Programmer-Chinese/" target="_blank" rel="noopener">程序员修炼之道</a></h3>
@@ -598,7 +615,7 @@ hide:
     </article>
     <article class="book-card" data-cat="engineering" data-search="设计模式 design patterns: elements of reusable object-oriented software gof erich gamma、richard helm、ralph johnson、john vlissides 设计模式 面向对象 gof 创建型模式 结构型模式 行为型模式 可复用设计 软件架构 工程实践">
       <div class="book-card-top">
-        <span class="book-card-no">31</span>
+        <span class="book-card-no">32</span>
         <span class="book-card-abbr">GoF</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Design-Patterns-Chinese/" target="_blank" rel="noopener">设计模式</a></h3>
@@ -623,7 +640,7 @@ hide:
   <div class="book-grid">
     <article class="book-card" data-cat="math" data-search="具体数学 concrete mathematics: a foundation for computer science, second edition cm ronald l. graham、donald e. knuth、oren patashnik 具体数学 离散数学 递推 和式 二项式系数 生成函数 渐近性 组合数学 数学基础 graham knuth patashnik 数学基础">
       <div class="book-card-top">
-        <span class="book-card-no">32</span>
+        <span class="book-card-no">33</span>
         <span class="book-card-abbr">CM</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Concrete-Mathematics-Chinese/" target="_blank" rel="noopener">具体数学</a></h3>
@@ -640,7 +657,7 @@ hide:
     </article>
     <article class="book-card" data-cat="math" data-search="离散数学及其应用 discrete mathematics and its applications, eighth edition dmia kenneth h. rosen 离散数学 逻辑 集合 计数 概率 关系 图论 树 布尔代数 自动机 算法 kenneth rosen dmia 数学基础">
       <div class="book-card-top">
-        <span class="book-card-no">33</span>
+        <span class="book-card-no">34</span>
         <span class="book-card-abbr">DMIA</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Discrete-Mathematics-Chinese/" target="_blank" rel="noopener">离散数学及其应用</a></h3>
@@ -657,7 +674,7 @@ hide:
     </article>
     <article class="book-card" data-cat="math" data-search="计算理论入门 introduction to the theory of computation, third edition sipser michael sipser 计算理论 自动机 正则语言 上下文无关语言 图灵机 可计算性 可判定性 np完全性 复杂度 sipser 数学基础">
       <div class="book-card-top">
-        <span class="book-card-no">34</span>
+        <span class="book-card-no">35</span>
         <span class="book-card-abbr">Sipser</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Theory-of-Computation-Chinese/" target="_blank" rel="noopener">计算理论入门</a></h3>
@@ -674,7 +691,7 @@ hide:
     </article>
     <article class="book-card" data-cat="math" data-search="信息论入门 information theory, inference, and learning algorithms mackay david j. c. mackay 信息论 熵 数据压缩 信道编码 贝叶斯推断 机器学习 神经网络 稀疏图码 mackay 推断 数学基础">
       <div class="book-card-top">
-        <span class="book-card-no">35</span>
+        <span class="book-card-no">36</span>
         <span class="book-card-abbr">MacKay</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Information-Theory-Chinese/" target="_blank" rel="noopener">信息论入门</a></h3>
@@ -699,7 +716,7 @@ hide:
   <div class="book-grid">
     <article class="book-card" data-cat="compilers" data-search="编译器设计 engineering a compiler, third edition eac keith d. cooper、linda torczon 编译器 编译原理 词法分析 语法分析 中间表示 语法制导翻译 数据流分析 标量优化 指令选择 指令调度 寄存器分配 运行时优化 编译与语言">
       <div class="book-card-top">
-        <span class="book-card-no">36</span>
+        <span class="book-card-no">37</span>
         <span class="book-card-abbr">EaC</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Engineering-a-Compiler-Chinese/" target="_blank" rel="noopener">编译器设计</a></h3>
@@ -716,7 +733,7 @@ hide:
     </article>
     <article class="book-card" data-cat="compilers" data-search="编译原理（第 2 版） compilers: principles, techniques, and tools, second edition compilers alfred v. aho、monica s. lam、ravi sethi、jeffrey d. ullman 编译原理 编译器 龙书 词法分析 语法分析 语法制导翻译 中间代码生成 运行环境 代码生成 数据流分析 指令级并行 并行优化 过程间分析 编译与语言">
       <div class="book-card-top">
-        <span class="book-card-no">37</span>
+        <span class="book-card-no">38</span>
         <span class="book-card-abbr">Compilers</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Compilers-Principles-Techniques-Tools-Chinese/" target="_blank" rel="noopener">编译原理（第 2 版）</a></h3>
@@ -741,7 +758,7 @@ hide:
   <div class="book-grid">
     <article class="book-card" data-cat="python" data-search="流畅的 python（第 2 版） fluent python: clear, concise, and effective programming, second edition fluent python luciano ramalho python 数据模型 序列 字典 数据类型 类型提示 装饰器 闭包 并发 异步 元编程 python 语言与工程">
       <div class="book-card-top">
-        <span class="book-card-no">38</span>
+        <span class="book-card-no">39</span>
         <span class="book-card-abbr">Fluent Python</span>
       </div>
       <h3 class="book-card-title"><a href="https://juanniaoxx-books.github.io/Fluent-Python-Chinese/" target="_blank" rel="noopener">流畅的 Python（第 2 版）</a></h3>
@@ -786,7 +803,7 @@ hide:
     <div class="route-card">
       <div class="route-name">Go 工程方向</div>
       <div class="route-chain">
-<a href="https://juanniaoxx-books.github.io/Concurrency-in-Go-Chinese/" target="_blank" rel="noopener" title="Go 并发编程">Go Concurrency</a><span>→</span><a href="https://juanniaoxx-books.github.io/Go-Programming-Language-Chinese/" target="_blank" rel="noopener" title="Go 语言圣经">GoPL</a><span>→</span><a href="https://juanniaoxx-books.github.io/100-Go-Mistakes-Chinese/" target="_blank" rel="noopener" title="100 个 Go 错误">100 Go Mistakes</a><span>→</span><a href="https://juanniaoxx-books.github.io/Go-Programming-Blueprints-Chinese/" target="_blank" rel="noopener" title="Go 编程蓝图">Go Blueprints</a><span>→</span><a href="https://golang.design/under-the-hood/" target="_blank" rel="noopener" title="Go 语言原本">Under the Hood</a>      </div>
+<a href="https://juanniaoxx-books.github.io/Concurrency-in-Go-Chinese/" target="_blank" rel="noopener" title="Go 并发编程">Go Concurrency</a><span>→</span><a href="https://juanniaoxx-books.github.io/Go-Programming-Language-Chinese/" target="_blank" rel="noopener" title="Go 语言圣经">GoPL</a><span>→</span><a href="https://juanniaoxx-books.github.io/Effective-Go-Chinese/" target="_blank" rel="noopener" title="Effective Go：地道 Go 编程指南">Effective Go</a><span>→</span><a href="https://juanniaoxx-books.github.io/100-Go-Mistakes-Chinese/" target="_blank" rel="noopener" title="100 个 Go 错误">100 Go Mistakes</a><span>→</span><a href="https://juanniaoxx-books.github.io/Go-Programming-Blueprints-Chinese/" target="_blank" rel="noopener" title="Go 编程蓝图">Go Blueprints</a><span>→</span><a href="https://golang.design/under-the-hood/" target="_blank" rel="noopener" title="Go 语言原本">Under the Hood</a>      </div>
       <p>从语言基础与并发模型，到工程实践、完整项目与运行时源码实现。</p>
     </div>
     <div class="route-card">

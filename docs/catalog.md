@@ -8,7 +8,7 @@ hide:
 
 # 全部书目
 
-<p class="page-lead">38 本书，按主题分为 9 组。每一行都给出在线阅读、完整目录、术语表与源码入口。</p>
+<p class="page-lead">39 本书，按主题分为 9 组。每一行都给出在线阅读、完整目录、术语表与源码入口。</p>
 
 ## 系统与底层
 
@@ -45,6 +45,7 @@ hide:
 | **[100 个 Go 错误](https://juanniaoxx-books.github.io/100-Go-Mistakes-Chinese/)**<br><span class="catalog-en">100 Go Mistakes and How to Avoid Them</span> | Teiva Harsanyi | 12 章 · 14.3 万字<br>127 幅图 · 199 术语 | [阅读](https://juanniaoxx-books.github.io/100-Go-Mistakes-Chinese/) · [目录](https://juanniaoxx-books.github.io/100-Go-Mistakes-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/100-Go-Mistakes-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/100-Go-Mistakes-Chinese) |
 | **[Go 编程蓝图](https://juanniaoxx-books.github.io/Go-Programming-Blueprints-Chinese/)**<br><span class="catalog-en">Go Programming Blueprints</span> | Mat Ryer | 11 章 · 10.8 万字<br>29 幅图 · 98 术语 | [阅读](https://juanniaoxx-books.github.io/Go-Programming-Blueprints-Chinese/) · [目录](https://juanniaoxx-books.github.io/Go-Programming-Blueprints-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/Go-Programming-Blueprints-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/Go-Programming-Blueprints-Chinese) |
 | **[Go 语言原本](https://golang.design/under-the-hood/)**<br><span class="catalog-en">Go Under the Hood: A study of Go's design & implementation</span> | Changkun Ou（欧长坤） | 21 章 · 1 附录 · 48.7 万字<br>137 幅图 · 366 术语 | [阅读](https://golang.design/under-the-hood/) · [目录](https://golang.design/under-the-hood/) · [术语](https://golang.design/under-the-hood/zh-cn/glossary/) · [源码](https://github.com/golang-design/under-the-hood) |
+| **[Effective Go：地道 Go 编程指南](https://juanniaoxx-books.github.io/Effective-Go-Chinese/)**<br><span class="catalog-en">Effective Go</span> | The Go Authors | 16 章 · 2.1 万字<br>110 术语 | [阅读](https://juanniaoxx-books.github.io/Effective-Go-Chinese/) · [目录](https://juanniaoxx-books.github.io/Effective-Go-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/Effective-Go-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/Effective-Go-Chinese) |
 
 ## TypeScript 与 JavaScript
 
@@ -113,7 +114,7 @@ hide:
 
 
 <div class="shelf-foot">
-  <p>共 38 本 · 689 章 · 1044.1 万字 · 5,322 幅插图。</p>
+  <p>共 39 本 · 705 章 · 1046.2 万字 · 5,322 幅插图。</p>
   <p>译文仅供学习交流，原书版权归原作者与出版方所有。</p>
 </div>
 </div>

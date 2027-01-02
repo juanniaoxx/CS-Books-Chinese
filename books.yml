@@ -1604,6 +1604,63 @@ books:
         span: 第 21–25 章
         count: 5
 
+  - id: effective-go
+    dir: Effective Go
+    title: "Effective Go：地道 Go 编程指南"
+    en: Effective Go
+    abbr: Effective Go
+    authors: The Go Authors
+    edition: Go 官方文档（2009）
+    publisher: go.dev
+    category: go
+    pages: https://juanniaoxx-books.github.io/Effective-Go-Chinese/
+    repo: https://github.com/juanniaoxx-books/Effective-Go-Chinese
+    stats:
+      chapters: 16
+      sections: 43
+      words: 2.1
+      figures: 0
+      tables: 0
+      terms: 110
+    tagline: 把 Go 写得清晰、地道、像 Go：从 gofmt、命名与注释，到接口、嵌入、并发和错误处理。
+    tags: Go Golang gofmt 命名 注释 接口 嵌入 并发 goroutine 通道 错误处理 官方文档 地道
+    intro:
+      - "《Effective Go》是 The Go Authors 为 Go 语言撰写的官方实践指南，原文自 2009 年一直放在 go.dev。它用 16 个一级小节串起格式化、注释、命名、分号、控制结构、函数、数据、初始化、方法、接口、空白标识符、嵌入、并发、错误与 Web 服务器，讨论怎样写出清晰、地道、让 Go 程序员一眼读懂的代码。"
+      - "本译本是原文的完整中文译注，按主题编为四卷，每卷四章。译文保留原文的 43 个小节、153 个 Go 代码块和全部 29 条正文链接；代码注释译成中文，程序结构、标识符与字符串保持原样。原文正文没有插图与表格，本译本不补造图、表。"
+    audience: "已掌握 Go 基础语法、希望把代码写得更地道、更贴近 Go 风格的开发者；也适合准备 Go 面试、复习语言惯例和细读 Go 官方文档的读者。"
+    reading:
+      - 第一卷（第 1–4 章）从格式化、注释与命名讲起，讨论 Go 对代码外观与可读性的约定。
+      - 第二卷（第 5–8 章）进入分号、控制结构、函数与数据：new/make、复合字面量、切片、映射与 append。
+      - 第三卷（第 9–12 章）覆盖初始化、方法、接口与空白标识符，讲清值与指针接收者、类型断言和接口检查。
+      - 第四卷（第 13–16 章）讨论嵌入、goroutine 与通道、panic/recover，最后用一个完整的 Web 服务器收束。
+    extent: "原文 16 个一级小节、43 个二级小节，编为 4 卷 × 4 章；正文无插图与表格，153 个 Go 代码块与 29 条正文链接全部保留。"
+    features:
+      - "4 卷各 4 章，目录对称；16 章、43 个小节，章序遵循 go.dev 原文。"
+      - "153 个 Go 代码块全部保留，代码只翻译注释，程序结构、标识符、字符串与缩进未改。"
+      - "原文正文无插图、无表格，不补造图文；29 条正文链接全部保留，其中 6 条代码内链接也完整还原。"
+      - "110 条中英术语对照；全文可检索，代码块可复制，支持浅色 / 深色模式与字号调节。"
+    volumes:
+      - label: 第一卷
+        zh: 语言风格与命名
+        en: Language Style and Naming
+        span: 第 1–4 章
+        count: 4
+      - label: 第二卷
+        zh: 语法、函数与数据
+        en: Syntax, Functions, and Data
+        span: 第 5–8 章
+        count: 4
+      - label: 第三卷
+        zh: 初始化、方法与接口
+        en: Initialization, Methods, and Interfaces
+        span: 第 9–12 章
+        count: 4
+      - label: 第四卷
+        zh: 嵌入、并发与错误处理
+        en: Embedding, Concurrency, and Error Handling
+        span: 第 13–16 章
+        count: 4
+
 routes:
   - name: 系统方向
     desc: 先理解操作系统为什么这样设计，再落到系统调用与接口手册。
@@ -1616,7 +1673,7 @@ routes:
     books: [dbconcepts, ddia, hfsql, sql-performance-explained, high-performance-mysql, postgresql-14-internals, tcp-ip-illustrated-vol1, networking, ctci, epi-cpp]
   - name: Go 工程方向
     desc: 从语言基础与并发模型，到工程实践、完整项目与运行时源码实现。
-    books: [goconcurrency, gopl, 100-go-mistakes, go-blueprints, under-the-hood]
+    books: [goconcurrency, gopl, effective-go, 100-go-mistakes, go-blueprints, under-the-hood]
   - name: TypeScript 方向
     desc: 从类型系统与工程实践，到 JavaScript 互操作和大型项目迁移。
     books: [effective-typescript, programming-typescript]
