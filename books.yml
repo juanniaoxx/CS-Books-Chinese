@@ -1540,6 +1540,70 @@ books:
       - {label: 第六卷, zh: 异步编程与元编程, en: "Async Programming and Metaprogramming", span: 第 21–24 章, count: 4}
 
 # ---------------------------------------------------------------- 阅读路线
+  - id: epi-cpp
+    dir: ELP
+    title: 编程面试的要素：内行指南（C++ 版）
+    en: "Elements of Programming Interviews: The Insiders’ Guide"
+    abbr: EPI C++
+    authors: Adnan Aziz、Tsung-Hsien Lee、Amit Prakash
+    edition: C++ 版
+    publisher: ElementsOfProgrammingInterviews.com，2015
+    category: data
+    pages: https://juanniaoxx-books.github.io/Elements-of-Programming-Interviews-Chinese/
+    repo: https://github.com/juanniaoxx-books/Elements-of-Programming-Interviews-Chinese
+    stats:
+      chapters: 25
+      sections: 347
+      words: 23.7
+      figures: 100
+      tables: 10
+      terms: 209
+      questions: 278
+    tagline: 用 278 道题系统准备 C++ 面试：从问题求解与复杂度，到数组、树、图、动态规划、系统设计与工程工具。
+    tags: C++ 数据结构 算法 面试 系统设计 动态规划 图 并行计算 题解 EPI
+    intro:
+      - "《Elements of Programming Interviews: The Insiders’ Guide》（2015，C++ 版）由 Adnan Aziz、Tsung-Hsien Lee 与 Amit Prakash 合著。全书以真实面试为主线：第 1–4 章讨论准备、沟通、主持面试、问题求解与复杂度，之后用 278 道编号问题覆盖数组、字符串、链表、栈与队列、二叉树、堆、散列表、排序、查找、递归、动态规划、贪心、图、并行计算，以及设计、C++ 语言、面向对象与常用工具。"
+      - 本译本完整译出引言、第 1–25 章、记号说明、致谢与作者简介，保留 100 幅插图（含第 12 章章首一幅未编号的搜索引擎架构图）、10 张编号表和全部 C++ 代码；按主题编为五卷，每卷五章，并附中英术语。原书目录、索引与版权页未译。
+    audience: 准备软件工程岗位面试、尤其是 C++ 算法面试的读者；需要按专题系统复习数据结构、算法、复杂度与系统设计的读者。
+    reading:
+      - 第一卷（第 1–5 章）打基础：面试准备、策略、主持面试、问题求解、基本类型。
+      - 第二卷（第 6–10 章）练熟线性结构与树：数组、字符串、链表、栈与队列、二叉树。
+      - 第三卷（第 11–15 章）攻克查找与排序：堆、查找、散列表、排序、二叉搜索树。
+      - 第四卷（第 16–20 章）进入算法设计：递归、动态规划、贪心与不变量、图、并行计算。
+      - 第五卷（第 21–25 章）处理综合问题：设计问题、语言问题、面向对象设计、常用工具、荣誉题。
+    extent: 引言、第 1–25 章、记号说明、致谢与作者简介；原书目录、索引与版权页未译。
+    features:
+      - 25 章、278 道编号题，按主题编为五卷，每卷五章；每题保留提示、解答、C++ 代码与变体。
+      - 100 幅插图（99 幅编号图 + 第 12 章章首未编号架构图）、10 张编号表，均按原书顺序保留。
+      - C++ 代码逐行对照扫描页核对，保留缩进、空行、模板与注释位置；数学符号采用 Unicode，便于检索。
+      - 中英术语对照；卷前题献、引言，卷后记号说明、致谢与作者简介均完整译出。
+    volumes:
+      - label: 第一卷
+        zh: 面试准备与基本类型
+        en: Interview Foundations and Primitive Types
+        span: 第 1–5 章
+        count: 5
+      - label: 第二卷
+        zh: 数组、字符串、链表与二叉树
+        en: Arrays, Strings, Linked Lists, and Binary Trees
+        span: 第 6–10 章
+        count: 5
+      - label: 第三卷
+        zh: 堆、查找、散列表、排序与二叉搜索树
+        en: Heaps, Searching, Hash Tables, Sorting, and Binary Search Trees
+        span: 第 11–15 章
+        count: 5
+      - label: 第四卷
+        zh: 递归、动态规划、贪心算法、图与并行计算
+        en: Recursion, Dynamic Programming, Greedy Algorithms, Graphs, and Parallel Computing
+        span: 第 16–20 章
+        count: 5
+      - label: 第五卷
+        zh: 设计、语言、面向对象、工具与荣誉题
+        en: Design, Language, Object-Oriented Design, Tools, and Honors
+        span: 第 21–25 章
+        count: 5
+
 routes:
   - name: 系统方向
     desc: 先理解操作系统为什么这样设计，再落到系统调用与接口手册。
@@ -1549,7 +1613,7 @@ routes:
     books: [primer, effective-cpp, templates, concurrency, stl]
   - name: 数据与算法
     desc: 从数据库与数据系统，到网络协议栈，再到算法面试。
-    books: [dbconcepts, ddia, hfsql, sql-performance-explained, high-performance-mysql, postgresql-14-internals, tcp-ip-illustrated-vol1, networking, ctci]
+    books: [dbconcepts, ddia, hfsql, sql-performance-explained, high-performance-mysql, postgresql-14-internals, tcp-ip-illustrated-vol1, networking, ctci, epi-cpp]
   - name: Go 工程方向
     desc: 从语言基础与并发模型，到工程实践、完整项目与运行时源码实现。
     books: [goconcurrency, gopl, 100-go-mistakes, go-blueprints, under-the-hood]

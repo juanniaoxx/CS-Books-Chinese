@@ -8,7 +8,7 @@ hide:
 
 # 全部书目
 
-<p class="page-lead">37 本书，按主题分为 9 组。每一行都给出在线阅读、完整目录、术语表与源码入口。</p>
+<p class="page-lead">38 本书，按主题分为 9 组。每一行都给出在线阅读、完整目录、术语表与源码入口。</p>
 
 ## 系统与底层
 
@@ -71,6 +71,7 @@ hide:
 | **[TCP/IP 协议卷一](https://juanniaoxx-books.github.io/TCP-IP-Illustrated-Vol1-Chinese/)**<br><span class="catalog-en">TCP/IP Illustrated, Volume 1: The Protocols</span> | Kevin R. Fall、W. Richard Stevens | 18 章 · 43.8 万字<br>357 幅图 · 148 术语 | [阅读](https://juanniaoxx-books.github.io/TCP-IP-Illustrated-Vol1-Chinese/) · [目录](https://juanniaoxx-books.github.io/TCP-IP-Illustrated-Vol1-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/TCP-IP-Illustrated-Vol1-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/TCP-IP-Illustrated-Vol1-Chinese) |
 | **[计算机网络：自顶向下方法](https://juanniaoxx-books.github.io/ComputerNetwork_Top_to_Down_Chinese/)**<br><span class="catalog-en">Computer Networking: A Top-Down Approach</span> | James F. Kurose、Keith W. Ross | 8 章 · 32.1 万字<br>264 幅图 · 496 术语 | [阅读](https://juanniaoxx-books.github.io/ComputerNetwork_Top_to_Down_Chinese/) · [目录](https://juanniaoxx-books.github.io/ComputerNetwork_Top_to_Down_Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/ComputerNetwork_Top_to_Down_Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/ComputerNetwork_Top_to_Down_Chinese) |
 | **[破解编程面试：189 道编程题与解答](https://juanniaoxx-books.github.io/CTCI-Chinese-Version/)**<br><span class="catalog-en">Cracking the Coding Interview, 6th Edition</span> | Gayle Laakmann McDowell | 29 章 · 28.6 万字<br>97 幅图 · 460 术语 · 189 题 | [阅读](https://juanniaoxx-books.github.io/CTCI-Chinese-Version/) · [目录](https://juanniaoxx-books.github.io/CTCI-Chinese-Version/contents/) · [术语](https://juanniaoxx-books.github.io/CTCI-Chinese-Version/glossary/) · [源码](https://github.com/juanniaoxx-books/CTCI-Chinese-Version) |
+| **[编程面试的要素：内行指南（C++ 版）](https://juanniaoxx-books.github.io/Elements-of-Programming-Interviews-Chinese/)**<br><span class="catalog-en">Elements of Programming Interviews: The Insiders’ Guide</span> | Adnan Aziz、Tsung-Hsien Lee、Amit Prakash | 25 章 · 23.7 万字<br>100 幅图 · 209 术语 · 278 题 | [阅读](https://juanniaoxx-books.github.io/Elements-of-Programming-Interviews-Chinese/) · [目录](https://juanniaoxx-books.github.io/Elements-of-Programming-Interviews-Chinese/contents/) · [术语](https://juanniaoxx-books.github.io/Elements-of-Programming-Interviews-Chinese/glossary/) · [源码](https://github.com/juanniaoxx-books/Elements-of-Programming-Interviews-Chinese) |
 
 ## 工程实践
 
@@ -112,7 +113,7 @@ hide:
 
 
 <div class="shelf-foot">
-  <p>共 37 本 · 664 章 · 1020.4 万字 · 5,222 幅插图。</p>
+  <p>共 38 本 · 689 章 · 1044.1 万字 · 5,322 幅插图。</p>
   <p>译文仅供学习交流，原书版权归原作者与出版方所有。</p>
 </div>
 </div>
